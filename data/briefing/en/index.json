@@ -1,6 +1,6 @@
 {
   "language": "en",
-  "last_updated": "2026-11-29T16:48:07.694519",
+  "last_updated": "2026-11-30T04:12:10.622811",
   "available_dates": [
     "2026-11-30",
     "2026-11-29",
@@ -3604,6 +3604,18 @@
         "period_label": "Afternoon"
       }
     ],
+    "2026-11-30": [
+      {
+        "period": "afternoon",
+        "file": "2026-11-30-afternoon.json",
+        "period_label": "Afternoon"
+      },
+      {
+        "period": "morning",
+        "file": "2026-11-30-morning.json",
+        "period_label": "Morning"
+      }
+    ],
     "2026-09-08": [
       {
         "period": "morning",
@@ -3709,13 +3721,6 @@
       {
         "period": "morning",
         "file": "2026-05-03-morning.json",
-        "period_label": "Morning"
-      }
-    ],
-    "2026-11-30": [
-      {
-        "period": "morning",
-        "file": "2026-11-30-morning.json",
         "period_label": "Morning"
       }
     ],
@@ -4419,6 +4424,6 @@
       }
     ]
   },
-  "latest": "2026-11-30-morning",
-  "total_briefings": 674
+  "latest": "2026-11-30-afternoon",
+  "total_briefings": 675
 }
