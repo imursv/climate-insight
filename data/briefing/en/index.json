@@ -1,6 +1,6 @@
 {
   "language": "en",
-  "last_updated": "2026-11-30T21:00:35.194774",
+  "last_updated": "2026-12-01T12:08:20.749152",
   "available_dates": [
     "2026-12-01",
     "2026-11-30",
@@ -1411,6 +1411,18 @@
         "period": "afternoon",
         "file": "2026-05-13-afternoon.json",
         "period_label": "Afternoon"
+      }
+    ],
+    "2026-12-01": [
+      {
+        "period": "afternoon",
+        "file": "2026-12-01-afternoon.json",
+        "period_label": "Afternoon"
+      },
+      {
+        "period": "morning",
+        "file": "2026-12-01-morning.json",
+        "period_label": "Morning"
       }
     ],
     "2026-08-26": [
@@ -4087,13 +4099,6 @@
         "period_label": "Morning"
       }
     ],
-    "2026-12-01": [
-      {
-        "period": "morning",
-        "file": "2026-12-01-morning.json",
-        "period_label": "Morning"
-      }
-    ],
     "2026-09-11": [
       {
         "period": "morning",
@@ -4432,6 +4437,6 @@
       }
     ]
   },
-  "latest": "2026-12-01-morning",
-  "total_briefings": 676
+  "latest": "2026-12-01-afternoon",
+  "total_briefings": 677
 }
