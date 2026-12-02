@@ -1,6 +1,7 @@
 {
-  "last_updated": "2026-12-01T12:03:01.340992",
+  "last_updated": "2026-12-02T05:37:33.375355",
   "available_dates": [
+    "2026-12-02",
     "2026-12-01",
     "2026-11-30",
     "2026-11-29",
@@ -89,23 +90,22 @@
     "2026-09-07",
     "2026-09-06",
     "2026-09-05",
-    "2026-09-04",
-    "2026-09-03"
+    "2026-09-04"
   ],
   "statistics": {
-    "total_articles": 15812,
+    "total_articles": 15834,
     "date_range": {
-      "start": "2026-09-03",
-      "end": "2026-12-01"
+      "start": "2026-09-04",
+      "end": "2026-12-02"
     },
     "sources_distribution": {
-      "korean": 11140,
-      "international": 4672
+      "korean": 11163,
+      "international": 4671
     },
     "sentiment_distribution": {
-      "positive": 8675,
-      "negative": 3313,
-      "neutral": 1947
+      "positive": 8717,
+      "negative": 3297,
+      "neutral": 1962
     }
   }
 }
