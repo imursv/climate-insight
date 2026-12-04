@@ -1,0 +1,3196 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T16:50:34.273423",
+  "briefing": {
+    "opening": "Good day. Welcome to the Daily Climate Briefing for December 4, 2026.",
+    "sections": [
+      {
+        "title": "⚠️ Compound Climate Shocks and Financial Risks: Warnings from the Bank of Korea and the Financial Supervisory Service",
+        "content": "According to a joint climate change stress test conducted by the Bank of Korea, the Financial Supervisory Service, and the Korea Meteorological Administration, a scenario combining severe weather events and stringent carbon regulations could reduce South Korea's gross domestic product (GDP) by up to 2.5% and raise consumer prices by 0.96 percentage points by 2028 [2, 29, 31, 33]. In addition, climate shocks such as severe heat waves and flooding are estimated to inflict approximately 31.4 trillion KRW in additional losses on the domestic financial sector by 2030 [3, 13, 21, 22]. In terms of asset soundness, the impact on non-life insurers and regional banks was particularly pronounced, prompting financial authorities to reinforce cooperative frameworks to address climate risks [21, 24, 107].",
+        "tone": "urgent"
+      },
+      {
+        "title": "🔴 Global Temperatures Surpass Critical Tipping Point as Climate Disasters Accelerate",
+        "content": "Global average temperatures have exceeded pre-industrial levels by more than 2 degrees Celsius for over two weeks, unleashing a cascade of devastating heat waves and torrential rains worldwide [5]. Domestically, wildfires and torrential downpours have placed long-preserved national heritage structures at grave risk, including the total destruction by fire of Gounsa Temple in North Gyeongsang Province [27, 84]. Globally, extreme climate crises—ranging from glacial collapse in Nepal and severe droughts across Central Africa to wildfires in the Amazon—are simultaneously threatening both human survival and ecosystems [125].",
+        "tone": "urgent"
+      },
+      {
+        "title": "🌱 Renewables Overtake Coal Power Amid Grid Infrastructure Challenges",
+        "content": "Even as international climate negotiations face headwinds, global renewable energy generation has reached a historic milestone by surpassing that of coal-fired power [78]. Domestically, while the climate-related budget has reached 25 trillion KRW and financial support for renewable energy is projected to exceed 1 trillion KRW by 2027, resolving transmission bottlenecks caused by the surge in solar power generation has emerged as an urgent priority [52, 66, 67]. Furthermore, to address the sharp rise in power consumption and emissions from data centers driven by the rapid expansion of artificial intelligence (AI), new technologies integrating surplus renewable energy are being actively pursued [54, 69].",
+        "tone": "neutral"
+      },
+      {
+        "title": "🌍 Fractures in Global Climate Policy and Controversy Over Fossil Fuel Reversal",
+        "content": "Climate policy arenas around the world are increasingly marked by friction and backsliding as targets clash with immediate economic interests. The Canadian government has officially abandoned its 2030 greenhouse gas reduction targets to expedite infrastructure investment [120]. In Australia, amid severe heat wave warnings, authorities approved the expansion of the massive Hunter Valley coal mine, drawing fierce backlash from the scientific community [123]. Meanwhile, the International Energy Agency (IEA) observed that while electrification is accelerating amidst geopolitical shocks, policy uncertainty and conflicts surrounding entrenched fossil fuel interests persist [119, 126].",
+        "tone": "urgent"
+      },
+      {
+        "title": "🌱 Proactive Carbon Neutrality Initiatives by Local Governments and Corporations at Home and Abroad",
+        "content": "Despite these challenges, local governments and leading corporations are mobilizing concrete emissions reduction roadmaps. The city of Gimhae has unveiled its carbon neutrality vision aiming for a 39.8% reduction in greenhouse gas emissions by 2030, while municipal governments such as Gwangju's Nam-gu have significantly expanded related fiscal investments [38, 40, 50, 51]. In the corporate sector, major companies including Lotte Chilsung Beverage, HS Hyosung Advanced Materials, and NH Investment & Securities have consecutively earned the top 'A' score in the global Carbon Disclosure Project (CDP) climate change assessment, bolstering their competitiveness across supply chains [14, 15, 20, 23].",
+        "tone": "positive"
+      }
+    ],
+    "closing": "Climate risk has now moved beyond abstract environmental indicators, materializing as direct losses to the financial sector and the national economy. Decisive infrastructure investments and steadfast mitigation policies remain the only viable solutions to mitigate the impending economic shocks. This concludes today's briefing."
+  },
+  "articles": [
+    {
+      "id": "1",
+      "title": "“Climate Change Could Cause 62 Trillion Won in Financial Sector Losses by 2030” - The Dong-A Ilbo",
+      "original_title": "“기후변화로 2030년까지 금융권 62조원 손실 발생 가능” - 동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XOWVRc1o2b3A2S0pJOEdIbTJFSmR4Y1kySWFqbEZEc2Q4dVFiTlNpS1hkRU9XSXoyQVpubkRhT0FlazFrV0FuX0Jpak0yZHJFanZqcEdNSjd3azZ0bmp6VU9sc2pDdDBTajF6bW5pczR3bGRMdXfSAWZBVV95cUxQX204MUp5T2drTVY4TF81bEc0d2JQenJhbG5aVUdtQjNRdi1jamRNY2xhaTNhOHR0VG0xNVlnY1dtNGgxQmdQMkpaSnhheUs2V2RvYzM4akhYekRsekx2bDJjQzFPQlE?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T07:09:00",
+      "description": "“Climate Change Could Cause 62 Trillion Won in Financial Sector Losses by 2030” The Dong-A Ilbo",
+      "summary": {
+        "phenomenon": "Not mentioned in the article.",
+        "cause": "Climate change.",
+        "outlook": "The financial sector could potentially incur 62 trillion won in losses by 2030."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate change",
+        "Financial sector",
+        "Losses",
+        "Year 2030",
+        "62 trillion won"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "“기후변화로 2030년까지 금융권 62조원 손실 발생 가능” 동아일보"
+    },
+    {
+      "id": "2",
+      "title": "Bank of Korea Warns on Climate Change: “Overlapping Extreme Heatwaves and Floods Could Cut GDP by up to 2.5%” - Maeil Business Market",
+      "original_title": "한은 기후변화 경고…“극한 폭염·홍수 겹치면 GDP 최대 2.5%↓” - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NVDVzaTA3ZXZvREZCZW1QSmZZa0N4aXdBeU5wSzRlRHhybnVHekR1aUZIcW5ZX0sxYkJJWURwaXA0QmU1ZmI5enpUUzdyNmgwRXc?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T06:14:57",
+      "description": "Bank of Korea Warns on Climate Change: “Overlapping Extreme Heatwaves and Floods Could Cut GDP by up to 2.5%” Maeil Business Market",
+      "summary": {
+        "phenomenon": "The Bank of Korea issued a warning regarding climate change risks.",
+        "cause": "Compounding climate events involving extreme heatwaves and floods.",
+        "outlook": "Gross domestic product (GDP) is projected to decrease by up to 2.5%."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Bank of Korea",
+        "Climate change",
+        "Heatwave",
+        "Flood",
+        "GDP"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "한은 기후변화 경고…“극한 폭염·홍수 겹치면 GDP 최대 2.5%↓” 매일경제 마켓"
+    },
+    {
+      "id": "3",
+      "title": "Stress Tests on 39 Financial Institutions: “Financial Sector Losses Estimated at 31.4 Trillion Won Under Climate Change” - Newsworks",
+      "original_title": "39개 금융사 테스트해 봤더니…\"기후변화 시 금융권 손실 31.4조 추산\" - 뉴스웍스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ta3BRQ2YwYUNxT0dQVi1SRVVLZG0zdUZldGZUUnpmaWlZd3I1REJGU0wxV25IQWpzdllrZGh3QS1fcWlORHR0VmJHRWw2bnJkelFKRTV5eVJIYXdpbzJQVkNtYTVfSGc2Q0dOU3g5a9IBc0FVX3lxTFB3SGx0R3Y3Q055WnpETHFMbXNRY2NZckItRU1oQ2poZmtwVVBLd1BZdWZpc05kMlhZVFhCSmJDbEVUQVJycDN5TFhqUVNkV1k0cjMwUlJCOXVSWER5d1V2Nm1qbVJhM2NvSVlWQ0MxOVE1MEE?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T05:00:00",
+      "description": "Stress Tests on 39 Financial Institutions: “Financial Sector Losses Estimated at 31.4 Trillion Won Under Climate Change” Newsworks",
+      "summary": {
+        "phenomenon": "Climate change stress tests were conducted on 39 financial institutions.",
+        "cause": "Climate change.",
+        "outlook": "Financial sector losses under climate change are estimated at 31.4 trillion won."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate change",
+        "Financial sector",
+        "Losses",
+        "Financial institutions",
+        "Stress test"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "39개 금융사 테스트해 봤더니…\"기후변화 시 금융권 손실 31.4조 추산\" 뉴스웍스"
+    },
+    {
+      "id": "4",
+      "title": "Koh Young Technology Earns 'A' in Climate Change Assessment… Reduces Greenhouse Gas Emissions by 5% Last Year - Chosunbiz",
+      "original_title": "고영테크놀러지, 기후변화 평가 ‘A’… 지난해 온실가스 5% 줄여 - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOS1JqUjhRc3JJOHQzV0lEbm9XODZOMkJ1dHYySFBQaHZBRzNXNDloU29iNTFyNVpqTmZ2Y2t3dGlGc2VxdlVlSFZGVEJIQXM3cFBDUVhGX1BQdVdKS2dWM2d3NHRzQnVheU9wSU0yVEJvd3dTU2MwV2czdjBRVlluUlln0gGWAUFVX3lxTFA1NnM0UWNsYWc5T2VRRnlpbDZ4WFhNZ1VTV1BlTWY1RlBGOXRNNkU5Q1AtMzJVY0lzZ0U0YlFMMFMwaXMzeEQ5TTVReTd4SWJ3TTdrT2VrNEV5aUsyY2F0bUxsMUZFcExBS1N0eFpWRWcwakVFdFYwQ0ZGOWo4VERWckpvdFVyeEZIZEc4amk3SXpNNkhUdw?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T05:01:00",
+      "description": "Koh Young Technology Earns 'A' in Climate Change Assessment… Reduces Greenhouse Gas Emissions by 5% Last Year Chosunbiz",
+      "summary": {
+        "phenomenon": "Koh Young Technology received an 'A' grade in a climate change assessment and reduced its greenhouse gas emissions by 5% last year.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Koh Young Technology",
+        "Climate change",
+        "Greenhouse gas",
+        "Reduction",
+        "Assessment"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "고영테크놀러지, 기후변화 평가 ‘A’… 지난해 온실가스 5% 줄여 Chosunbiz"
+    },
+    {
+      "id": "5",
+      "title": "Earth Breaches the '2-Degree Threshold' for Over Two Weeks… Worldwide Surge in Extreme Heat and Torrential Rain - The Hankyoreh",
+      "original_title": "보름 넘게 ‘2도 선 넘은’ 지구…세계 폭염·폭우 속출 - 한겨레",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTaXozNDRWdVRFMXRWS0kweHBEVjg2bko4N0IwUlRESGozcnpFM3ZIZ1pLMmhPYlMyQ3ZTYnkwenhvQWZnQUxKUVJRZVNVS3JMSHpKaXZoUElNbE9MQTBSdVlVUXp2RXhSY3lXci12bG96Zw?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T10:34:00",
+      "description": "Earth Breaches the '2-Degree Threshold' for Over Two Weeks… Worldwide Surge in Extreme Heat and Torrential Rain The Hankyoreh",
+      "summary": {
+        "phenomenon": "The global average temperature exceeded the 2-degree threshold for over half a month, triggering widespread heatwaves and torrential downpours across the globe.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "2-degree threshold",
+        "Global warming",
+        "Heatwave",
+        "Torrential rain",
+        "Climate crisis"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "보름 넘게 ‘2도 선 넘은’ 지구…세계 폭염·폭우 속출 한겨레"
+    },
+    {
+      "id": "6",
+      "title": "Pyeongtaek City Distributes 1,249 'Improved Sluice Gates' to Tackle Climate Change - Maeil Ilbo",
+      "original_title": "평택시, 기후변화 대응 위해 '개량물꼬' 1249대 보급 - 매일일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9EOTEyWlphX1hLanpyQVNjbzJqV1k3M1UzZU5UQ3FvZm52NFlFR2s2TnJ4eEdBVURPRWY1S2puTEJIMHZBb3V6Ul9pcTR0MF9PX3AwRHFyekFrVHJTT3J6V0VRdWI?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T07:14:29",
+      "description": "Pyeongtaek City Distributes 1,249 'Improved Sluice Gates' to Tackle Climate Change Maeil Ilbo",
+      "summary": {
+        "phenomenon": "Pyeongtaek City distributed 1,249 'improved sluice gates.'",
+        "cause": "To adapt to and mitigate the impacts of climate change.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Pyeongtaek City",
+        "Climate change response",
+        "Improved sluice gate",
+        "Distribution",
+        "Agriculture"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "평택시, 기후변화 대응 위해 '개량물꼬' 1249대 보급 매일일보"
+    },
+    {
+      "id": "7",
+      "title": "Tencent Launches 'CarbonX 3.0' for Field Application of AI-Powered Climate Solutions - TechWorld",
+      "original_title": "텐센트, AI 기반 기후변화 대응 솔루션 현장 적용 위한 ‘카본엑스 3.0’ 출범 - 테크월드",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1pUlVKVGY2aVlWT0ZSVmNLbWtORXhhR3VrVkZNNXgyelQ0dmRuYl9CN3lUWUlud2pFZmViZVZFQzVVY3FlVmpxcjhscWRZS2tSOXphWHJReFVpZV9BQUYwUG1FeEJyS0dH?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T02:40:00",
+      "description": "Tencent Launches 'CarbonX 3.0' for Field Application of AI-Powered Climate Solutions TechWorld",
+      "summary": {
+        "phenomenon": "Tencent launched 'CarbonX 3.0' to deploy AI-based climate change response solutions in real-world settings.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Tencent",
+        "AI",
+        "Climate change response",
+        "CarbonX 3.0",
+        "Solution"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "텐센트, AI 기반 기후변화 대응 솔루션 현장 적용 위한 ‘카본엑스 3.0’ 출범 테크월드"
+    },
+    {
+      "id": "8",
+      "title": "Subsea Internet Cables Threatened by Climate Change… Driven by Shifts in Trawler Fishing Grounds - Kang Chan-soo's Eco-File",
+      "original_title": "기후변화에 해저 인터넷망이 위협받는다…트롤어업 장소 이동 탓 - 강찬수의 에코파일",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XaFdMMTdJRW9pcFZ1WVVSc1VOVUpzLXJkeWt6bmk5VE5xejVSQi1xU3RXRTlLeW1wUDVnbWxOUVJRUF90SnJHTkViY1RyUEI5aGI0ZFY1aGhEbTg?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T08:20:16",
+      "description": "Subsea Internet Cables Threatened by Climate Change… Driven by Shifts in Trawler Fishing Grounds Kang Chan-soo's Eco-File",
+      "summary": {
+        "phenomenon": "Subsea internet cable networks are facing increasing threats.",
+        "cause": "Trawler fishing grounds have relocated due to climate change.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate change",
+        "Subsea internet cable",
+        "Trawl fishing",
+        "Threat",
+        "Shifting fishing grounds"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "기후변화에 해저 인터넷망이 위협받는다…트롤어업 장소 이동 탓 강찬수의 에코파일"
+    },
+    {
+      "id": "9",
+      "title": "Climate Change Projected to Cause 31 Trillion Won in Losses for Domestic Financial Sector by 2030 - Newstree",
+      "original_title": "기후변화로 2030년까지 국내 금융권 손실액 ‘31조원’ - 뉴스;트리",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBweko5VXZvSVRFZXpWdjRMaC1OSTRnaV9lZk9nY1otTE1DNkdFZGlYLWxzRkp5SERPT3JxWEtmNWZoNG9DM2RKU0tIcEcxd2NWTnZiY0lfOVhpNTZ5VElEQy1R?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T09:13:32",
+      "description": "Climate Change Projected to Cause 31 Trillion Won in Losses for Domestic Financial Sector by 2030 Newstree",
+      "summary": {
+        "phenomenon": "Not mentioned in the article.",
+        "cause": "Climate change.",
+        "outlook": "Losses in the domestic financial sector are projected to reach 31 trillion won by 2030."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate change",
+        "Financial sector",
+        "Loss amount",
+        "31 trillion won",
+        "Year 2030"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "기후변화로 2030년까지 국내 금융권 손실액 ‘31조원’ 뉴스;트리"
+    },
+    {
+      "id": "10",
+      "title": "Woosuk University Dept. of Hydrogen Mobility and Korea Climate Change Institute Hold Community Sharing and Cooperation Seminar - News21",
+      "original_title": "우석대학교 수소모빌리티학과–한국기후변화연구소, 지역사회 공유·협력 세미나 개최 - 뉴스21 통신",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uUWZHTm5xNWxEUXVKWndwUjJvdWoyZzNCelZvcDRjRkdvb3U5d2hPLXhET3VFM0NQWjU0ejVRdnpRYTZieUZJbTU3Q19tY1YxZ0RidGJR?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T07:20:41",
+      "description": "Woosuk University Dept. of Hydrogen Mobility and Korea Climate Change Institute Hold Community Sharing and Cooperation Seminar News21",
+      "summary": {
+        "phenomenon": "The Department of Hydrogen Mobility at Woosuk University and the Korea Climate Change Institute held a community sharing and cooperation seminar.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Woosuk University",
+        "Hydrogen mobility",
+        "Korea Climate Change Institute",
+        "Local community",
+        "Seminar"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "우석대학교 수소모빌리티학과–한국기후변화연구소, 지역사회 공유·협력 세미나 개최 뉴스21 통신"
+    },
+    {
+      "id": "11",
+      "title": "Shinsung E&G Secures 'B' Rating in CDP Climate Change Assessment for Second Consecutive Year - Solar Today",
+      "original_title": "신성이엔지, 2년 연속 CDP 기후변화 ‘B 등급’ 획득 - 솔라투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0VFVYTEFrMXhCRE9OQ2lydHc3czRqenRBVTlzR0xfVGQ0V2FGa082Y3hmQ015c25MVmJFM3BjeUd3RjlRVGpKYkkzRU0wTTQ5ZGJvcWV0bUZ5d0lvWHZ2T3Y5LXduOUlleXcxQ1NQLXQ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T04:35:41",
+      "description": "Shinsung E&G Secures 'B' Rating in CDP Climate Change Assessment for Second Consecutive Year - Solar Today",
+      "summary": {
+        "phenomenon": "Shinsung E&G has obtained a 'B' rating in the CDP (Carbon Disclosure Project) Climate Change category for two consecutive years.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Shinsung E&G",
+        "CDP",
+        "climate change",
+        "B rating",
+        "carbon disclosure"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "신성이엔지, 2년 연속 CDP 기후변화 ‘B 등급’ 획득 솔라투데이"
+    },
+    {
+      "id": "12",
+      "title": "Lotte Chilsung Receives Excellent Rating in CDP Climate Change and Water Security Assessments - News Post",
+      "original_title": "롯데칠성, CDP 기후변화·수자원 평가서 우수 등급 - 뉴스포스트",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83blM3MkZNajlxX1NKSjJrcmtiV1U5cUZ2bWFCMWNEMG1qWi1DTjVUckFaQ2FmVjBtbFR3d0cyS1FDcjdZb1UxTnRSZ3IyeXh5clY3NGoyM0ZZY2ZyRWRmbDNaT1RfQ3JiX3c?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T08:37:27",
+      "description": "Lotte Chilsung Receives Excellent Rating in CDP Climate Change and Water Security Assessments - News Post",
+      "summary": {
+        "phenomenon": "Lotte Chilsung has been awarded an excellent rating in the CDP Climate Change and Water Security evaluations.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Lotte Chilsung",
+        "CDP",
+        "climate change",
+        "water resources",
+        "excellent rating"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "롯데칠성, CDP 기후변화·수자원 평가서 우수 등급 뉴스포스트"
+    },
+    {
+      "id": "13",
+      "title": "Financial Sector's Additional Losses from Climate Change Estimated at 31.4 Trillion Won - Shin-A Ilbo",
+      "original_title": "기후변화에 금융권 추가 손실 31.4조 추산 - 신아일보",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE14cFYxdmdxYkhJV3JqZDRjVTBSRE5vNzg0Y0pjQzFFdERIVTZ5Szc4aGYtOEg2T0N1SE9Hb3NXM1JNYTRJN2s3NUNZYkJFRlJWdDEybThWRW4ybVhNMGxYWmJLUVdGUndqRHNDU0QtZUU?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T05:00:00",
+      "description": "Financial Sector's Additional Losses from Climate Change Estimated at 31.4 Trillion Won - Shin-A Ilbo",
+      "summary": {
+        "phenomenon": "Climate change is estimated to inflict an additional 31.4 trillion KRW in losses on the financial sector.",
+        "cause": "Estimated to be driven by the impacts of climate change, though specific causes and context were not detailed in the article.",
+        "outlook": "The financial sector is projected to incur 31.4 trillion KRW in additional losses going forward due to climate change."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "climate change",
+        "financial sector",
+        "additional losses",
+        "31.4 trillion won",
+        "estimate"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "기후변화에 금융권 추가 손실 31.4조 추산 신아일보"
+    },
+    {
+      "id": "14",
+      "title": "HS Hyosung Advanced Materials Earns Top Rating in 2026 CDP Climate Change and Water Security Assessments - KPI News",
+      "original_title": "HS효성첨단소재, 2026 CDP 평가 기후변화·수자원 관리 최고 등급 - KPI뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4TGpwRHMydnRxSDlacDg0SUFNVHNvYkd1MTUtUEc3NHdyQ3FkaXRBNVBpT3o3alREd25pSzR1ZDBPQ3hmYTh4cFN4YTVGVmlyLU51SjRCZ9IBU0FVX3lxTE9MX20wQTd6Um1nVG5UNjdNUWc1UE1SQzVCN0p4bkJhM3JaWkpKX0g4WVpLSkVPclNZdUQ5ekJCM0lSMjBiS2tlQ0l1dXVSSjRmSThN?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T09:32:13",
+      "description": "HS Hyosung Advanced Materials Earns Top Rating in 2026 CDP Climate Change and Water Security Assessments - KPI News",
+      "summary": {
+        "phenomenon": "HS Hyosung Advanced Materials achieved the highest rating in both climate change and water resource management in the 2026 CDP assessment.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "HS Hyosung Advanced Materials",
+        "CDP evaluation",
+        "climate change",
+        "water resource management",
+        "top rating"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "HS효성첨단소재, 2026 CDP 평가 기후변화·수자원 관리 최고 등급 KPI뉴스"
+    },
+    {
+      "id": "15",
+      "title": "Lotte Chilsung Beverage Earns 'A' in CDP Climate Change Assessment, Highly Rated for Water Security - Maeil Business Newspaper",
+      "original_title": "롯데칠성음료, CDP 평가서 기후변화 ‘A’…수자원도 고평가 - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zY3dLY2VYUGNhNWNNYV9kdGhZSXViWHVWTjFUY3V1RVh1V1ZDRk5PQVFZbHdwbWtjLXQ5T1NiYXBseUZtUWItSWNpTFhUcGFrZlFNeQ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T08:04:48",
+      "description": "Lotte Chilsung Beverage Earns 'A' in CDP Climate Change Assessment, Highly Rated for Water Security - Maeil Business Newspaper",
+      "summary": {
+        "phenomenon": "Lotte Chilsung Beverage secured an 'A' grade in the CDP Climate Change category and also received strong recognition for its water resource management.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Lotte Chilsung Beverage",
+        "CDP",
+        "climate change",
+        "water resources",
+        "A rating"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "롯데칠성음료, CDP 평가서 기후변화 ‘A’…수자원도 고평가 매일경제"
+    },
+    {
+      "id": "16",
+      "title": "Agriculture and Fisheries Hit by Heatwaves, Steel by Carbon Regulations: Climate Change Divides the Industrial Economy - Focus Times",
+      "original_title": "폭염엔 '농림어업', 탄소규제엔 '철강'…기후변화가 가르는 산업경제 - 포커스타임즈",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02UV9zeFhKYmtzTnh4N3pLQ3R1WW5OTDRQQldTZnRidTBvNWFDX1hzOHZac0dyY3o1UHJPazVEY3JTaWh3NFc4VHdobHlNdlExR2RXSk9pRmc?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T07:35:31",
+      "description": "Agriculture and Fisheries Hit by Heatwaves, Steel by Carbon Regulations: Climate Change Divides the Industrial Economy - Focus Times",
+      "summary": {
+        "phenomenon": "The impacts of climate change diverge significantly across sectors, with agriculture, forestry, and fisheries bearing the brunt of heatwaves while the steel industry faces challenges from carbon regulations.",
+        "cause": "Driven by climate phenomena such as heatwaves alongside the implementation of carbon regulations, though detailed scientific causes were not outlined in the article.",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "climate change",
+        "heatwave",
+        "carbon regulations",
+        "industrial economy",
+        "agriculture, forestry, and fisheries"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "폭염엔 '농림어업', 탄소규제엔 '철강'…기후변화가 가르는 산업경제 포커스타임즈"
+    },
+    {
+      "id": "17",
+      "title": "NH Investment & Securities Earns Top Rating in CDP Climate Change Response Evaluation for Second Consecutive Year - License News",
+      "original_title": "NH투자증권, CDP 기후변화 대응 평가 2년 연속 최고 등급 획득 - 라이센스뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94blZwTGd6MlRHQ2pSTGFlSS1fTDBfUjlyeW1Ja3pfQjJMcTBvXzdmemtVTEVLbExoWk9CcW4taGtDTjc1NFRQd0V3RVpPMlVoV2dJSzRhRklMMnZJODdic2NMQlYxd0VPdnZR?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T01:41:47",
+      "description": "NH Investment & Securities Earns Top Rating in CDP Climate Change Response Evaluation for Second Consecutive Year - License News",
+      "summary": {
+        "phenomenon": "NH Investment & Securities has secured the highest rating in the CDP Climate Change response assessment for two consecutive years.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "NH Investment & Securities",
+        "CDP",
+        "climate change response",
+        "top rating",
+        "ESG evaluation"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "NH투자증권, CDP 기후변화 대응 평가 2년 연속 최고 등급 획득 라이센스뉴스"
+    },
+    {
+      "id": "18",
+      "title": "NH Investment & Securities Achieves Top Rating in CDP Climate Change Response Evaluation for Second Consecutive Year - 1conomy News",
+      "original_title": "NH투자증권, CDP 기후변화 대응 평가 2년 연속 최고등급 - 1코노미뉴스",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02ZFNITklfR1Yzc05zRlZKLVZxa1hUemIyRE9iLXF2T2RCemZ5aDZpUEpfbzljQ01keF8zRlF2QmwzNUV4SVl6Tk9SV2p2dWFOTkxQZXhkc2tqSTJPZlEzVmM2Q0I3Ylh5ejg0eTg3UE8?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T02:42:50",
+      "description": "NH Investment & Securities Achieves Top Rating in CDP Climate Change Response Evaluation for Second Consecutive Year - 1conomy News",
+      "summary": {
+        "phenomenon": "NH Investment & Securities recorded the highest rating in the CDP Climate Change response evaluation for the second consecutive year.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "NH Investment & Securities",
+        "CDP",
+        "climate change response",
+        "top rating",
+        "ESG evaluation"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "NH투자증권, CDP 기후변화 대응 평가 2년 연속 최고등급 1코노미뉴스"
+    },
+    {
+      "id": "19",
+      "title": "International Research Cooperation Strengthened for Carbon Neutrality and Climate Crisis Adaptation - Environment Daily",
+      "original_title": "탄소중립·기후위기 적응, 국제 연구 협력 강화 - 환경일보",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pU2Nlbm0xeW9hRzB3bDFadU52SEE1R2htU2FxUkUzLU5VZDcwU2NUV19tMXl6eXFNMENVZHJ6QlN6alpGRDZTNFBJRXFRdWJ3OTVmc0l4WFBIUFQxRXd3RVBxTDJpSnJ5?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T05:04:20",
+      "description": "International Research Cooperation Strengthened for Carbon Neutrality and Climate Crisis Adaptation - Environment Daily",
+      "summary": {
+        "phenomenon": "International research collaboration is intensifying to support carbon neutrality and climate crisis adaptation.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "carbon neutrality",
+        "climate crisis",
+        "climate adaptation",
+        "international cooperation",
+        "research collaboration"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "탄소중립·기후위기 적응, 국제 연구 협력 강화 환경일보"
+    },
+    {
+      "id": "20",
+      "title": "NH Investment & Securities Earns Top Rating in CDP Climate Change Evaluation for Second Year, Bolstering Disclosure Credibility - Polinews",
+      "original_title": "NH투자증권, CDP 기후변화 대응 평가 2년 연속 최고 등급…정보공개 신뢰성 강화 - 폴리뉴스 Polinews",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4xLS1aaDdCNWZHMVhXWGJ1WmFlNGZIQ2hoQ0NXMm9jMXpqWVNKdE9yb1lxNk4zRnJ6VmlDSXRJOExRei1ZVkZLdDk4UGVYbnFFaGpCY3lwbERaSjlzWGNGUHpsOHBta1BWVV9SSmFB?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T04:17:15",
+      "description": "NH Investment & Securities Earns Top Rating in CDP Climate Change Evaluation for Second Year, Bolstering Disclosure Credibility - Polinews",
+      "summary": {
+        "phenomenon": "NH Investment & Securities has earned the highest rating in the CDP Climate Change response evaluation for two consecutive years.",
+        "cause": "Not mentioned in the article",
+        "outlook": "The reliability and credibility of the firm's climate change-related disclosures are expected to strengthen."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "NH Investment & Securities",
+        "CDP",
+        "climate change response",
+        "top rating",
+        "information disclosure"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "NH투자증권, CDP 기후변화 대응 평가 2년 연속 최고 등급…정보공개 신뢰성 강화 폴리뉴스 Polinews"
+    },
+    {
+      "id": "21",
+      "title": "Concerns over 31 Trillion Won in Additional Financial Sector Losses from Climate Crisis: KMA, BOK, and FSS Launch Joint Response - Energy Economic News",
+      "original_title": "기후위기에 금융권 31조원 추가 손실 우려…기상청·한은·금감원 공동 대응 - 에너지경제신문",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fOWI1eG1vYjBwSjMtcG8weFNJZFVya0FGR3QwM0Q4OTg5TWtic3BCcDhuSmJkX25INDdiYzFTbTB6bF8zUlgzbFNmMmFqVjdXakdpOEFYbjMwVFk?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T05:00:00",
+      "description": "Concerns over 31 Trillion Won in Additional Financial Sector Losses from Climate Crisis: KMA, BOK, and FSS Launch Joint Response Energy Economic News",
+      "summary": {
+        "phenomenon": "Amid a joint response by the Korea Meteorological Administration (KMA), the Bank of Korea (BOK), and the Financial Supervisory Service (FSS), concerns have been raised that the financial sector could incur an additional 31 trillion won in losses due to the climate crisis.",
+        "cause": "Not mentioned in the article",
+        "outlook": "The financial sector is projected to incur approximately 31 trillion won in additional losses as a result of the climate crisis."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate crisis",
+        "Financial sector",
+        "Additional losses",
+        "Joint response",
+        "Bank of Korea"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "기후위기에 금융권 31조원 추가 손실 우려…기상청·한은·금감원 공동 대응 에너지경제신문"
+    },
+    {
+      "id": "22",
+      "title": "Additional Financial Sector Losses from Climate Change Estimated at 31.4 Trillion Won: FSS, BOK, and KMA Pool Capabilities - Asia Today",
+      "original_title": "기후변화에 금융권 추가 손실 31.4조원 추산…금감원·한은·기상청 역량 결집 - 아시아투데이",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0ZEpObDNyMVFFcHFUY2gzMDhSNFZXQUVhRHNROUxWcTRjQkk0Z2g5UnBUYzgtdnhtYXBEejlTNmFoaXo0aWhaU1ZYVnctd2x4N3dkWENhTWJ4SF8xOVQ5UmxLWV9seHRRSVRnVTFB?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T05:56:32",
+      "description": "Additional Financial Sector Losses from Climate Change Estimated at 31.4 Trillion Won: FSS, BOK, and KMA Pool Capabilities Asia Today",
+      "summary": {
+        "phenomenon": "As the Financial Supervisory Service, the Bank of Korea, and the Korea Meteorological Administration consolidate their capabilities, additional financial sector losses resulting from climate change have been estimated at 31.4 trillion won.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Additional losses in the financial sector driven by the impacts of climate change are estimated to reach 31.4 trillion won."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate change",
+        "Financial sector",
+        "Loss estimate",
+        "Financial Supervisory Service",
+        "Bank of Korea"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "기후변화에 금융권 추가 손실 31.4조원 추산…금감원·한은·기상청 역량 결집 아시아투데이"
+    },
+    {
+      "id": "23",
+      "title": "NH Investment & Securities Earns 'A' in CDP Climate Change Assessment for Second Consecutive Year... 'Top 4% Globally' - Newslock",
+      "original_title": "NH투자증권, CDP 기후변화 대응 평가 2년 연속 A...\"전세계 상위4%\" - 뉴스락",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IaWF2dmdscXZjY1J5NVdvai1yaFZzOUNLMlo1MWxKbUlydkFkRjlvM2tvajRDMkdTQklZQXlzR2ZIZFVMR0dDTnl4RjVsWnM2VTA0V3BqRml6RmtaTVE4VjhoWHBlNmt4T0lZVQ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T07:32:45",
+      "description": "NH Investment & Securities Earns 'A' in CDP Climate Change Assessment for Second Consecutive Year... 'Top 4% Globally' Newslock",
+      "summary": {
+        "phenomenon": "NH Investment & Securities has ranked in the top 4% globally after receiving an 'A' grade for the second consecutive year in the Carbon Disclosure Project (CDP) climate change response evaluation.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "NH Investment & Securities",
+        "CDP",
+        "Climate change response",
+        "Grade A",
+        "Top 4%"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "NH투자증권, CDP 기후변화 대응 평가 2년 연속 A...\"전세계 상위4%\" 뉴스락"
+    },
+    {
+      "id": "24",
+      "title": "Financial Soundness Shaken by Climate Change: Non-Life Insurers and Regional Banks Face Pronounced Impact - Financial Post",
+      "original_title": "기후변화에 흔들리는 금융 건전성…손보사·지방은행 충격 두드러져 - 파이낸셜포스트",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LLWI4SVVJTnU3RE5mVEhVcGFGek5kNW16dDFzZzVnR1BLVDExSnNhS0Nwa3VxM19NeGdlVFg3Y2JNcDNLWGJ5ZGpvV1FXcTB6dEcxQmQwdi0yREFxMG9EX2xJYURqa3c2ZEo4VDNGeVNfNDRr?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T07:54:22",
+      "description": "Financial Soundness Shaken by Climate Change: Non-Life Insurers and Regional Banks Face Pronounced Impact Financial Post",
+      "summary": {
+        "phenomenon": "Financial soundness is destabilizing due to climate change, with non-life insurance companies and regional banks experiencing particularly pronounced impacts.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate change",
+        "Financial soundness",
+        "Non-life insurers",
+        "Regional banks",
+        "Impact"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "기후변화에 흔들리는 금융 건전성…손보사·지방은행 충격 두드러져 파이낸셜포스트"
+    },
+    {
+      "id": "25",
+      "title": "NH Investment & Securities Receives Highest Rating in CDP Climate Change Assessment for Two Consecutive Years - Weekly Seoul",
+      "original_title": "NH투자증권, CDP 기후변화 평가 2년 연속 최고등급 - 위클리서울",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HMFR1cHRJTTExSHpBTWxySnRCM1dqWEZONzZwVm84TEtQLUdpcWhqTXkxZUJ1WU9uSHRCU18zdEZVYmVndVZJZ1JCNEVaME9FTzU0aXVoY05GX2FFbkJpOWswSnY5MjI3MHE5cHlB?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T01:56:18",
+      "description": "NH Investment & Securities Receives Highest Rating in CDP Climate Change Assessment for Two Consecutive Years Weekly Seoul",
+      "summary": {
+        "phenomenon": "NH Investment & Securities has achieved the highest rating in the CDP climate change assessment for two consecutive years.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "NH Investment & Securities",
+        "CDP",
+        "Climate change",
+        "Top rating",
+        "Assessment"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "NH투자증권, CDP 기후변화 평가 2년 연속 최고등급 위클리서울"
+    },
+    {
+      "id": "26",
+      "title": "NH Investment & Securities Receives Top 'A' Grade in CDP Climate Change Assessment for Two Consecutive Years - Today Economic",
+      "original_title": "NH투자증권, CDP 기후변화 평가 2년 연속 최고 ‘A’ 등급 - 투데이e코노믹",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LdE0tUFY1UnU3UnJjXzNYRjRsVnlxY2JiTE13QTZZaldkRy0wb1h0YWlGaDVOYlRCN3lUS2F1VWpaY3p5ZnFBOWF2dDlfcXB0RW1PN1JNSkFyX093ZFFJRHlwcUQ5Z00?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T05:06:23",
+      "description": "NH Investment & Securities Receives Top 'A' Grade in CDP Climate Change Assessment for Two Consecutive Years Today Economic",
+      "summary": {
+        "phenomenon": "NH Investment & Securities has been awarded the highest rating, an 'A' grade, in the CDP climate change assessment for two consecutive years.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "NH Investment & Securities",
+        "CDP",
+        "Climate change",
+        "Grade A",
+        "Assessment"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "NH투자증권, CDP 기후변화 평가 2년 연속 최고 ‘A’ 등급 투데이e코노믹"
+    },
+    {
+      "id": "27",
+      "title": "[Wrap-up News] Collapsing from Wind and Rain, Reduced to Ashes by Wildfires: National Heritage Also Shaken by Climate Crisis - Kyunghyang Shinmun",
+      "original_title": "[정리뉴스] 비바람에 무너지고 산불로 잿더미…기후위기에 국가유산도 흔들린다 - 경향신문",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnQWdmMEZFazVLeGNCTE9jWEdORk9nZmlFU0NOcU5TbDZxSEhsWWtjU3hZVGJ2cnRFUVk1Q2NTWU1tWmZyX3NZOTdNdzBjdXdEQkE1WV84M05vd9IBX0FVX3lxTFBtYk50MWpKX1RaT3N3Y2Vmc1lKemVQX0s1UVhCSllRV084X1FJdGFieHlRd3JrMm5VVER5Ti1pY1FYNVBEMm9YUXJaQ25mUzdMakt5N1E1TUd6OTFUVENJ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T06:42:00",
+      "description": "[Wrap-up News] Collapsing from Wind and Rain, Reduced to Ashes by Wildfires: National Heritage Also Shaken by Climate Crisis Kyunghyang Shinmun",
+      "summary": {
+        "phenomenon": "National cultural heritage is sustaining severe damage from the climate crisis, including destruction from rainstorms and destruction by wildfires.",
+        "cause": "Extreme weather events such as windstorms and wildfires driven by the climate crisis were identified as the causes, though detailed scientific context was not specified in the article.",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate crisis",
+        "National heritage",
+        "Wildfires",
+        "Natural disasters",
+        "Damage"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "[정리뉴스] 비바람에 무너지고 산불로 잿더미…기후위기에 국가유산도 흔들린다 경향신문"
+    },
+    {
+      "id": "28",
+      "title": "NH Investment & Securities Receives Grade A in CDP Climate Change Assessment for Two Consecutive Years - Pinpoint News",
+      "original_title": "NH투자증권, CDP 기후변화 평가 2년 연속 A등급 - 핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5UdmZDVDdUVkxLbWpiRkVmZElaeWhjX0RSZVQwZGRwMXlDS1l5dHp1aGEtVG1DNEZGSkdsNDB3TGlfX2V2RG4yemZVcVhzdFUyV3pyYjdLTjhkMFZkbTRCMlBHU01lTUllTWxtd29WcHMzWnfSAXdBVV95cUxOSF94N1VxUFowZ3ZwcmktUmU1LWxROF9idC1MdmlIYlBKQmxmejMxNThuSjZFeEpYbldzMDRGUl83anZ1SURHb0Fwc24zcktseTZ1eVZsek9JclEzZVRNVklrTzhRY3pNWm1FYlU0bzV4dnFPMnIzWQ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T05:57:33",
+      "description": "NH Investment & Securities Receives Grade A in CDP Climate Change Assessment for Two Consecutive Years Pinpoint News",
+      "summary": {
+        "phenomenon": "NH Investment & Securities has received an 'A' grade in the CDP climate change assessment for two consecutive years.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "NH Investment & Securities",
+        "CDP",
+        "Climate change",
+        "Grade A",
+        "Assessment"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "NH투자증권, CDP 기후변화 평가 2년 연속 A등급 핀포인트뉴스"
+    },
+    {
+      "id": "29",
+      "title": "\"Overlap of Abnormal Climate and Carbon Regulation Could Reduce 2028 GDP by 2.5% and Raise Inflation by 0.96%p\" - Yonhap News",
+      "original_title": "\"이상기후·탄소규제 겹치면 2028년 GDP 2.5%↓·물가 0.96%p↑\" - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oMkEwcE8tN3R5d0kzT0F1eWYwVXlxZnU5eFVKTndZWFV5dldNTU1QSEw5VENScm9KZUNldWd2SHdfb1hjdVB1czhLaG5nZGxWYjRmQWtrMmRLbmfSAWBBVV95cUxQWFdVbkVibXE0bXloSkhpRElDaVlZTGRmcEwyckFmdVk3ejNjNWZTQ1UtZ0RCSFFlZ3M4N0lCWm5na2lrenZodWYyQ253aWlKSkRMS1MxcVdfWEpXQ2Z6Uno?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T05:00:02",
+      "description": "\"Overlap of Abnormal Climate and Carbon Regulation Could Reduce 2028 GDP by 2.5% and Raise Inflation by 0.96%p\" Yonhap News",
+      "summary": {
+        "phenomenon": "The results of an economic impact analysis assuming the concurrent occurrence of extreme climate conditions and carbon regulations have been released.",
+        "cause": "This is the outcome of the combined impacts of abnormal weather phenomena and tightened carbon regulations.",
+        "outlook": "If both factors coincide, gross domestic product (GDP) in 2028 is projected to contract by 2.5%, while inflation is expected to increase by 0.96 percentage points."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Abnormal climate",
+        "Carbon regulation",
+        "GDP",
+        "Inflation",
+        "Economic crisis"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "\"이상기후·탄소규제 겹치면 2028년 GDP 2.5%↓·물가 0.96%p↑\" 연합뉴스"
+    },
+    {
+      "id": "30",
+      "title": "Lotte Chilsung Beverage Earns Climate Change 'A' Grade in Global Environmental Assessment… Carbon Neutrality Steps Draw Attention - Mirae Kyungje",
+      "original_title": "롯데칠성음료, 글로벌 환경평가서 기후변화 A등급…탄소중립 행보 주목 - 미래경제",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZRGRVVVNtbGR4NlRBMXdwei1iSFhtTFRpdGp1RTZCM1JEZHJwWlNhY1NfUzdBSDI4ZE5USDRrOE9qOW1ZVXBoRGFueVJOUE0zM2pFNTVmdnZnY1BmUVo3bGgzV2t4Q2JCN0dIaw?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T05:30:00",
+      "description": "Lotte Chilsung Beverage Earns Climate Change 'A' Grade in Global Environmental Assessment… Carbon Neutrality Steps Draw Attention Mirae Kyungje",
+      "summary": {
+        "phenomenon": "Lotte Chilsung Beverage received an 'A' grade in the climate change response category of a global environmental assessment.",
+        "cause": "The company's carbon neutrality initiatives were cited as the background, though specific details and causes were not detailed in the article.",
+        "outlook": "Attention is focused on Lotte Chilsung Beverage's future trajectory toward carbon neutrality."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Lotte Chilsung Beverage",
+        "Environmental assessment",
+        "Climate change",
+        "Grade A",
+        "Carbon neutrality"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "롯데칠성음료, 글로벌 환경평가서 기후변화 A등급…탄소중립 행보 주목 미래경제"
+    },
+    {
+      "id": "31",
+      "title": "Bank of Korea: \"If Severe Extreme Weather Overlaps with Carbon Regulations, 2028 GDP Will Fall by 2.5%\" - The Chosun Ilbo",
+      "original_title": "한은 \"극심한 이상기후에 탄소 규제까지 겹치면 2028년 GDP 2.5% 감소\" - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdjY4dTlGc0V4TGtLeDUxSF96UjYzSGVhUnAtNzh2dWw5Nm1FaHplU0FBM1l4VExHcjM3SVd1S18xTW5iRGJwUGNrZVNfdzVycTF3WEx4OEswR2VwWk01VnB5bkg3Ylh4M3hTNlF2NFhTSHV3N3EzWlZYV2xKU1lTV1dMR3lzVms0MVRDcWN3?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T05:03:54",
+      "description": "Bank of Korea: \"If Severe Extreme Weather Overlaps with Carbon Regulations, 2028 GDP Will Fall by 2.5%\" - The Chosun Ilbo",
+      "summary": {
+        "phenomenon": "The Bank of Korea announced that if severe extreme weather coincides with carbon regulations, South Korea's gross domestic product (GDP) is projected to decline by 2.5% in 2028.",
+        "cause": "The concurrent impact of severe extreme weather and carbon regulations.",
+        "outlook": "GDP is projected to decrease by 2.5% in 2028."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Bank of Korea",
+        "extreme weather",
+        "carbon regulations",
+        "GDP decline",
+        "economic impact"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "한은 \"극심한 이상기후에 탄소 규제까지 겹치면 2028년 GDP 2.5% 감소\" 조선일보"
+    },
+    {
+      "id": "32",
+      "title": "NH Investment & Securities Receives Highest CDP Climate Change Rating for Two Consecutive Years - ER Economic Review",
+      "original_title": "NH투자증권, CDP 기후변화 대응 평가 2년 연속 최고 등급 - ER 이코노믹리뷰",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpMjdyeXI5TzlwclpiV0E3OW9hbWNGQnV3V0htMDU1eF9XWUJDWHpMX0pmaXNLNGxYOE9TN2p1Qkk0cVVsc0FYM3pmLUxKZlg4UXBxNzg4SkNvYnJPN05WaU1NR3pVNzNHZVA1LQ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T05:13:12",
+      "description": "NH Investment & Securities Receives Highest CDP Climate Change Rating for Two Consecutive Years - ER Economic Review",
+      "summary": {
+        "phenomenon": "NH Investment & Securities earned the highest rating in the CDP (Carbon Disclosure Project) climate change response evaluation for the second consecutive year.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "NH Investment & Securities",
+        "CDP",
+        "climate change response",
+        "highest rating",
+        "two consecutive years"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "NH투자증권, CDP 기후변화 대응 평가 2년 연속 최고 등급 ER 이코노믹리뷰"
+    },
+    {
+      "id": "33",
+      "title": "\"If Extreme Weather and Carbon Regulations Overlap, 2028 GDP Down 2.5%, Inflation Up 0.96%p\" - Maeil Business Newspaper Market",
+      "original_title": "\"이상기후·탄소규제 겹치면 2028년 GDP 2.5%↓·물가 0.96%p↑\" - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xU0xDaThhOGFlWE1aT2kxa3JXSEctNnVCZWxFQWdYR0tXTk9mUnhSTWRKemd5Q0Vib0tOOExaY1hkNHVnOFRmQ1Y0eFRLLV9YRVE?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T05:00:02",
+      "description": "\"If Extreme Weather and Carbon Regulations Overlap, 2028 GDP Down 2.5%, Inflation Up 0.96%p\" - Maeil Business Newspaper Market",
+      "summary": {
+        "phenomenon": "Analysis indicates that if extreme weather overlaps with carbon regulations, GDP will decrease by 2.5% and inflation will rise by 0.96 percentage points in 2028.",
+        "cause": "The overlapping occurrence of extreme weather and carbon regulations.",
+        "outlook": "A 2.5% decline in GDP and a 0.96 percentage point increase in inflation are projected for 2028."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "extreme weather",
+        "carbon regulations",
+        "GDP",
+        "inflation",
+        "economic impact"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "\"이상기후·탄소규제 겹치면 2028년 GDP 2.5%↓·물가 0.96%p↑\" 매일경제 마켓"
+    },
+    {
+      "id": "34",
+      "title": "\"If Extreme Weather and Carbon Regulations Overlap, 2028 GDP Down 2.5%, Inflation Up 0.96%p\" - Yonhap News Korean Community",
+      "original_title": "\"이상기후·탄소규제 겹치면 2028년 GDP 2.5%↓·물가 0.96%p↑\" - 연합뉴스 한민족센터",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CV1c5R1R2U0lOMEp4MkYxX2o1Tl9fSXJ5SjJ5Q3pXdUtLMWVoMTZjQktLZG5XTnRXdk95b2JZSkdPLV96eHF3MXprZkItRE9yTklJalFMdURWX3g1eVlJLVM2S2owNnRtR3A2TGpjVGQteF8y?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-04T05:00:02",
+      "description": "\"If Extreme Weather and Carbon Regulations Overlap, 2028 GDP Down 2.5%, Inflation Up 0.96%p\" - Yonhap News Korean Community",
+      "summary": {
+        "phenomenon": "Analysis shows that the simultaneous effect of extreme weather and carbon regulations will contract GDP by 2.5% and raise consumer prices by 0.96 percentage points in 2028.",
+        "cause": "The combined impact of extreme weather and carbon regulations.",
+        "outlook": "GDP is predicted to drop by 2.5% and consumer prices are expected to rise by 0.96 percentage points in 2028."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "extreme weather",
+        "carbon regulations",
+        "GDP",
+        "inflation",
+        "economic shock"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "\"이상기후·탄소규제 겹치면 2028년 GDP 2.5%↓·물가 0.96%p↑\" 연합뉴스 한민족센터"
+    },
+    {
+      "id": "35",
+      "title": "Seo-gu, Daejeon Donates 37.32 Million Won in Carbon Neutrality Point Incentives - Press Release | Article - The Fact",
+      "original_title": "대전시 서구, 탄소중립포인트 인센티브 기부금 3732만 원 기탁 - 보도자료 | 기사 - 더팩트",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMQTktTHR6eXJ5emJGR2NHR2FoU0J5eUlsRGhfVjk2QzJpa3h0cnVSZTZ5UTFfd2w3SFlDcW01TXRqZUJIeUF6ck9GcnlYenJJNXc4VDFxYkU5WTA2Q05V?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T06:44:47",
+      "description": "Seo-gu, Daejeon Donates 37.32 Million Won in Carbon Neutrality Point Incentives - Press Release | Article - The Fact",
+      "summary": {
+        "phenomenon": "Seo-gu District in Daejeon contributed 37.32 million KRW in donations accrued from Carbon Neutrality Point incentives.",
+        "cause": "The accumulation of incentives through public participation in the Carbon Neutrality Point Scheme.",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Seo-gu Daejeon",
+        "Carbon Neutrality Points",
+        "incentives",
+        "donations",
+        "contribution"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "대전시 서구, 탄소중립포인트 인센티브 기부금 3732만 원 기탁 - 보도자료 | 기사 더팩트"
+    },
+    {
+      "id": "36",
+      "title": "Donghae City Operates 'Carbon Neutrality Point Scheme' to Promote Green Living Practices - Newspim",
+      "original_title": "동해시 \"녹색 생활 실천 문화 확산\"…탄소중립포인트제 운영 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IY0ZOZW15MU9EcUx0Q2pGUjlUNmJMa1o0U280d3lVMjZNc25sZWIzN1JlOEllM3RXV2ZDLTFUaXFaWWtOMG9XWVFLdHh1V1JxcWlrcmlZbkdEWTIy?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T09:21:00",
+      "description": "Donghae City Operates 'Carbon Neutrality Point Scheme' to Promote Green Living Practices - Newspim",
+      "summary": {
+        "phenomenon": "Donghae City is implementing the Carbon Neutrality Point Scheme to foster and expand a culture of sustainable green living.",
+        "cause": "To promote and expand a culture of sustainable green living practices.",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Donghae City",
+        "green living practices",
+        "Carbon Neutrality Point Scheme",
+        "carbon neutrality",
+        "cultural promotion"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "동해시 \"녹색 생활 실천 문화 확산\"…탄소중립포인트제 운영 뉴스핌"
+    },
+    {
+      "id": "37",
+      "title": "Donghae City Pays 16.41 Million Won to Citizens Practicing Carbon Neutrality - Asia Today",
+      "original_title": "동해시, 탄소중립 실천 시민에게 총 1641만원 지급 - 아시아투데이",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wRENlWGk2cEhQa25MdTFobzBIeGJtejgzcU5WdHZfcmkyQ3VHVzBsQ3B3dW1vaWJkNldLTDZFX29pTmFhSGlCS0dfRExEcmV5TFFuZTZhVDFITDdMM25nZFVBOGtQdDYzaGNObUpR?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T05:11:09",
+      "description": "Donghae City Pays 16.41 Million Won to Citizens Practicing Carbon Neutrality - Asia Today",
+      "summary": {
+        "phenomenon": "Donghae City disbursed a total of 16.41 million KRW in incentives to citizens engaging in carbon neutrality practices.",
+        "cause": "Citizens' active participation in carbon neutrality activities.",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Donghae City",
+        "carbon neutrality",
+        "practice",
+        "citizens",
+        "disbursement"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "동해시, 탄소중립 실천 시민에게 총 1641만원 지급 아시아투데이"
+    },
+    {
+      "id": "38",
+      "title": "Gimhae City Declares Carbon-Neutral City Vision to Cut Greenhouse Gas Emissions by 39.8% by 2030 - NewsTown",
+      "original_title": "김해시, 2030년 온실가스 39.8% 감축 탄소중립도시 비전 선포 - 뉴스타운",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yaU5YaU9wbXBUZ29ib3BNUXh6UkVHaVB0NkxPNktLc1M3ZFM2SzFuTUF6bWtKb3BFWFM0OWd5N0FEeEx0anVyd0tSVkV2Y1RqTk9XZG5sQ2R6UGFWZnBjVDZZRjlZM1NVSWo3V0FR?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T05:33:32",
+      "description": "Gimhae City Declares Carbon-Neutral City Vision to Cut Greenhouse Gas Emissions by 39.8% by 2030 - NewsTown",
+      "summary": {
+        "phenomenon": "Gimhae City announced its vision to become a carbon-neutral city, aiming to reduce greenhouse gas emissions by 39.8% by 2030.",
+        "cause": "Not mentioned in the article",
+        "outlook": "The city plans to pursue a 39.8% reduction in greenhouse gas emissions through 2030."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Gimhae City",
+        "greenhouse gas reduction",
+        "carbon-neutral city",
+        "vision declaration",
+        "2030"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "김해시, 2030년 온실가스 39.8% 감축 탄소중립도시 비전 선포 뉴스타운"
+    },
+    {
+      "id": "39",
+      "title": "Korea Environmental Preservation Association: Learning Carbon Neutrality Through Play, Strengthening Foundation for Future Generation Environmental Education - Energy Daily",
+      "original_title": "한국환경보전원, 놀이로 배우는 탄소중립…미래세대 환경교육 기반 강화 - 에너지데일리",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TRDQ2Sy00ZFN3RVBvZUtfb1VaQUZ1M2ZOdlkteXhqWjVEXzBqN1hpYWhob0V3U2NueDEtOWRlUTNSdXNMQ1l6X1lRM0ZYc1pKSXFJRnJQUnlIQTBXdDZWWnhxcjFGUTJsZkJUZFRrTF94QQ?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T07:09:02",
+      "description": "Korea Environmental Preservation Association: Learning Carbon Neutrality Through Play, Strengthening Foundation for Future Generation Environmental Education - Energy Daily",
+      "summary": {
+        "phenomenon": "The Korea Environmental Preservation Association is strengthening play-based environmental education infrastructure on carbon neutrality for future generations.",
+        "cause": "To reinforce the foundation of environmental education for future generations.",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Korea Environmental Preservation Association",
+        "carbon neutrality",
+        "future generations",
+        "environmental education",
+        "play"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "한국환경보전원, 놀이로 배우는 탄소중립…미래세대 환경교육 기반 강화 에너지데일리"
+    },
+    {
+      "id": "40",
+      "title": "Nam-gu, Gwangju Increases Greenhouse Gas Reduction Target by 2.9 Times, Allocates 9.3 Billion Won Next Year - Seoul Economic Daily TV",
+      "original_title": "전남광주 남구, 온실가스 감축 목표 2.9배↑…내년 93억 투입 - 서울경제TV",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNQnRGQVRtMjg2dDNCV1JjaHJGTklNQlNrdXpHYWU3Rm82YnpPWDhoQXVjWEJkNUo5UkZrblc4bjEwbGpPOWdHYXoxUzRCR3dFLUtMWC1nbDlTWGtyUzh6V3hBNW0?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T06:35:28",
+      "description": "Nam-gu, Gwangju Increases Greenhouse Gas Reduction Target by 2.9 Times, Allocates 9.3 Billion Won Next Year - Seoul Economic Daily TV",
+      "summary": {
+        "phenomenon": "Nam-gu District in Gwangju has raised its greenhouse gas reduction target by 2.9 times and committed 9.3 billion KRW in funding for next year.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Greenhouse gas reduction projects are scheduled to proceed next year with the allocation of a 9.3 billion KRW budget."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Nam-gu Gwangju",
+        "greenhouse gas reduction",
+        "reduction target",
+        "budget allocation",
+        "carbon neutrality"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "전남광주 남구, 온실가스 감축 목표 2.9배↑…내년 93억 투입 서울경제TV"
+    },
+    {
+      "id": "41",
+      "title": "Gwangju Nam-gu Accelerates Carbon Neutrality, Pursuing 53 Greenhouse Gas Reduction Projects - Jeonnam Ilbo | Jinilbo",
+      "original_title": "광주 남구, 탄소중립 속도…온실가스 감축 사업 53개 추진 - 전남일보|진일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE40bmJrbkV2d2N3eU1oZ0tUV1Y2NTVmbGRIWFlmTVctNkVZbElmaHNFTFNVdEExcEpERXZxX1MxZXF3UEZCcm90NWpBRF9QcWY0WmtSNS1semNaV25CYUZJcEl6ZUNCUEdCbS12MlV2RQ?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T09:00:35",
+      "description": "Gwangju Nam-gu Accelerates Carbon Neutrality, Pursuing 53 Greenhouse Gas Reduction Projects - Jeonnam Ilbo | Jinilbo",
+      "summary": {
+        "phenomenon": "Gwangju's Nam-gu District is accelerating its drive toward carbon neutrality by implementing 53 greenhouse gas reduction projects.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Gwangju Nam-gu",
+        "Carbon Neutrality",
+        "Greenhouse Gas Reduction",
+        "Project Implementation",
+        "Climate Change Response"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "광주 남구, 탄소중립 속도…온실가스 감축 사업 53개 추진 전남일보|진일보"
+    },
+    {
+      "id": "42",
+      "title": "Donghae City Distributes Carbon Neutrality Point Incentives for the First Half of the Year - G1 Broadcasting",
+      "original_title": "동해시, 탄소중립포인트제 상반기 인센티브 지급 - G1방송",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9oVWswNjc1UE9VRXN2TmpydXltNTFjM19yMXl6S2tTR09zT2d1Rl9seWhtZjZuOGpaUnZGQlJxZFVwMF9feExSMk1hb2psbjdmb0xUMjl3VG5mUFY4ZF9zOXY5OWk1VGc2MG43d09haGJOeFNORU55OXRR?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T08:33:59",
+      "description": "Donghae City Distributes Carbon Neutrality Point Incentives for the First Half of the Year - G1 Broadcasting",
+      "summary": {
+        "phenomenon": "Donghae City has disbursed incentives for the Carbon Neutrality Point Scheme for the first half of the year.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Donghae City",
+        "Carbon Neutrality Point Scheme",
+        "Incentives",
+        "First Half of the Year",
+        "Carbon Neutrality"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "동해시, 탄소중립포인트제 상반기 인센티브 지급 G1방송"
+    },
+    {
+      "id": "43",
+      "title": "Gimhae City Declares Carbon-Neutral City Vision, Aiming for 39.8% GHG Reduction by 2030 - CNB News",
+      "original_title": "김해시, 탄소중립도시 비전 선포…2030년 온실가스 39.8% 감축 - CNB뉴스",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xM0o2cU45TllmS0hvdUxVNkljOER3dVNiamdIbF9RSEdYa2hKaDhhMW5qczRkUUs5dlJTSWVScWtLT3lmc0ZMVUs3b0JNRmdBV2UwMjdJUklrNWgweEtXNVk3a2FoVlItRVZJ?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T09:11:21",
+      "description": "Gimhae City Declares Carbon-Neutral City Vision, Aiming for 39.8% GHG Reduction by 2030 - CNB News",
+      "summary": {
+        "phenomenon": "Gimhae City has declared its vision for a carbon-neutral city and announced plans to reduce greenhouse gas emissions by 39.8% by 2030.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Gimhae City",
+        "Carbon-Neutral City",
+        "Greenhouse Gas Reduction",
+        "Vision Declaration",
+        "Year 2030"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "김해시, 탄소중립도시 비전 선포…2030년 온실가스 39.8% 감축 CNB뉴스"
+    },
+    {
+      "id": "44",
+      "title": "Yeosu City Mobilizes Carbon Neutrality Network to Strengthen Bid for COP33 - Mokpo Times",
+      "original_title": "여수시, 탄소중립 네트워크 역량 결집 … COP33 유치 의지 다져 - 목포타임즈",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UblAyMUVvSU45SmFFRjFSU21NTVNwR1I3V1VRaER3N0hIWE5jSHU0bHFaOFZFZ1BYTDZobkJlSlY2NjRULTVkNWlQcEl4WW15Mlg4M2VrazhLcXBOVU9mOHprM3hJX3Fh?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T12:56:31",
+      "description": "Yeosu City Mobilizes Carbon Neutrality Network to Strengthen Bid for COP33 - Mokpo Times",
+      "summary": {
+        "phenomenon": "Yeosu City brought together its carbon neutrality network capabilities, reaffirming its commitment to host COP33.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Yeosu City",
+        "Carbon Neutrality",
+        "COP33",
+        "Network",
+        "Hosting Bid"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "여수시, 탄소중립 네트워크 역량 결집 … COP33 유치 의지 다져 목포타임즈"
+    },
+    {
+      "id": "45",
+      "title": "Kunsan National University Explores Carbon-Neutral Transition Strategies for Jeonbuk's Mobility Industry - Todayan",
+      "original_title": "국립군산대, 전북 모빌리티 산업 탄소중립 전환 전략 모색 - 투데이안",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vbEh2U092aEZJT2x3b3dmS0tDQ05ZWVlCaTJRUnF2Y01ZXzdDbll6TXp4UGdTRC1aNVpjdXB4T2RmUDZJcVFfRGgzZk9ncEhqUnlNQ2g1WUVBUTF3WFl4X0ZNR29sVmtSX0E?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T02:48:09",
+      "description": "Kunsan National University Explores Carbon-Neutral Transition Strategies for Jeonbuk's Mobility Industry - Todayan",
+      "summary": {
+        "phenomenon": "Kunsan National University has explored strategies for transitioning the mobility industry in the Jeonbuk region toward carbon neutrality.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Kunsan National University",
+        "Jeonbuk",
+        "Mobility",
+        "Carbon Neutrality",
+        "Transition Strategy"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "국립군산대, 전북 모빌리티 산업 탄소중립 전환 전략 모색 투데이안"
+    },
+    {
+      "id": "46",
+      "title": "Provincial Councilor Lee Hong-geun: 'Support Measures Needed for Building Carbon Neutrality' - Hwaseong News",
+      "original_title": "이홍근 도의원 “건물 탄소중립 지원책 필요” - 화성신문",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9pUnJXcUdvVll1aGNMV0huaVRqZFJETnlnZFI4NW1sZmxxalN2VmdLSWZ4S01kMXJIejBheEtpZzFWZw?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T02:28:00",
+      "description": "Provincial Councilor Lee Hong-geun: 'Support Measures Needed for Building Carbon Neutrality' - Hwaseong News",
+      "summary": {
+        "phenomenon": "Provincial Councilor Lee Hong-geun asserted that support measures are necessary to achieve carbon neutrality in the building sector.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "Lee Hong-geun",
+        "Provincial Councilor",
+        "Buildings",
+        "Carbon Neutrality",
+        "Support Measures"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "이홍근 도의원 “건물 탄소중립 지원책 필요” 화성신문"
+    },
+    {
+      "id": "47",
+      "title": "Gimhae City Declares Carbon-Neutral City Vision to Cut GHG Emissions by 39.8% by 2030 - Break News",
+      "original_title": "김해시, 2030년 온실가스 39.8% 감축…탄소중립 도시 비전 선포 - 브레이크뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5odU5sVVpsd1RsQXdPTkJ5RDRuN0N2eVZIaWxCeThGa3pSTXFIMklKOHBXbThyUkctUnk4Szl5VDZzdw?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T05:59:00",
+      "description": "Gimhae City Declares Carbon-Neutral City Vision to Cut GHG Emissions by 39.8% by 2030 - Break News",
+      "summary": {
+        "phenomenon": "Gimhae City has proclaimed its carbon-neutral city vision, aiming to reduce greenhouse gas emissions by 39.8% by 2030.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Gimhae City",
+        "Greenhouse Gas Reduction",
+        "Carbon-Neutral City",
+        "Vision Declaration",
+        "Year 2030"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "김해시, 2030년 온실가스 39.8% 감축…탄소중립 도시 비전 선포 브레이크뉴스"
+    },
+    {
+      "id": "48",
+      "title": "Is This Gwangmyeong's Version of Carbon Neutrality? Resident Autonomy Committee Recruitment Demands 'Paper Abstracts' Over Digital Verification - Sunday Gwangmyeong",
+      "original_title": "이게 광명식 탄소중립? 전산 확인 놔두고 ‘종이 초본’ 강요하는 주민자치위원 모집 - 선데이광명",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05MnFLYXlHdEhEZklzZUg4aEVkd2RTZ2FiVjFfTEVRVV9hNm5ya29OZ3VkbGFKWkFaMXM3a3ZSUC1OZVVnWlEteVhONzdaQ3I1Z2ZaRE9VRVdoMlhHM1lZN2RvUmNRUXpJbUE?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T07:26:11",
+      "description": "Is This Gwangmyeong's Version of Carbon Neutrality? Resident Autonomy Committee Recruitment Demands 'Paper Abstracts' Over Digital Verification - Sunday Gwangmyeong",
+      "summary": {
+        "phenomenon": "Criticism has been raised over the recruitment process for Gwangmyeong City's resident autonomy committee, which requires paper copies of resident registration abstracts rather than utilizing electronic verification.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Carbon Neutrality",
+        "Gwangmyeong City",
+        "Paper Resident Abstract",
+        "Resident Autonomy Committee",
+        "Electronic Verification"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "이게 광명식 탄소중립? 전산 확인 놔두고 ‘종이 초본’ 강요하는 주민자치위원 모집 선데이광명"
+    },
+    {
+      "id": "49",
+      "title": "Daejeon Seo-gu Reaps Fruits of H1 Energy Conservation, Donates 37.32 Million KRW in Carbon Neutrality Points - News Worker",
+      "original_title": "대전 서구, '상반기 에너지 절약 결실'... 탄소중립포인트 3,732만 원 기탁 - 뉴스워커",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzeDdGTG9vQVpDR3Mxd0dUaEhBb3N0ZWRLakJOcVBRTk5ZVU9rb0JnMzY5alI4NXA5WmJnRDlnZEFJMlZJM0h3d1k0ODVCR3JNaVUzWTZZNnNIeFN1VnMya2JVd2g5QlJMUWVLbHNyeW7SAXRBVV95cUxPQ3gySUZVQTFwdkszYllHZ2xkenV1NC1RODRpZmpYTkNfTDZZOV8tN3NwT25jeF9fVTdub3Q4NjJCSUticmxDempMMktQajZpT292M3ZZcFdWaGNGSmI3dG9QbWNqNGdRems1bzVraVBGUGxpUA?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T07:35:00",
+      "description": "Daejeon Seo-gu Reaps Fruits of H1 Energy Conservation, Donates 37.32 Million KRW in Carbon Neutrality Points - News Worker",
+      "summary": {
+        "phenomenon": "In Seo-gu, Daejeon, 37.32 million KRW accumulated through Carbon Neutrality Points was donated.",
+        "cause": "This is the outcome of energy conservation efforts practiced by residents during the first half of the year.",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Daejeon Seo-gu",
+        "Energy Conservation",
+        "Carbon Neutrality Points",
+        "Donation",
+        "Outcome"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "대전 서구, '상반기 에너지 절약 결실'... 탄소중립포인트 3,732만 원 기탁 뉴스워커"
+    },
+    {
+      "id": "50",
+      "title": "Gimhae City Declares Carbon-Neutral Eco-City Vision to Cut GHG Emissions by 39.8% by 2030 - Gimhae Ilbo",
+      "original_title": "김해시, 2030년까지 온실가스 39.8% 감축…탄소중립생태도시 비전 선포 - 김해일보",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NSUt0NjVmNVNDYmtnbXhOR2NuVHV0LTBmZUd2NnZ5S1l6QzdWS21SU1JWNjlJUUVKTTVlZkpmMURoQVg3Zm1KVWFhaVB5OHdpakZXMkpUUVF5bV9SMzRzN09oMVA5V2pxMHRySA?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T02:38:19",
+      "description": "Gimhae City Declares Carbon-Neutral Eco-City Vision to Cut GHG Emissions by 39.8% by 2030 - Gimhae Ilbo",
+      "summary": {
+        "phenomenon": "Gimhae City has proclaimed its vision to become a carbon-neutral ecological city, seeking to reduce greenhouse gas emissions by 39.8% by 2030.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Gimhae City",
+        "Greenhouse Gas Reduction",
+        "Carbon-Neutral Eco-City",
+        "Vision Declaration",
+        "Year 2030"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "김해시, 2030년까지 온실가스 39.8% 감축…탄소중립생태도시 비전 선포 김해일보"
+    },
+    {
+      "id": "51",
+      "title": "Nam-gu, Gwangju Expands Fiscal Investment to Achieve Carbon Neutrality - Korea Financial & Economic News",
+      "original_title": "광주 남구, 탄소중립 실현 재정 투자 확대 - 한국금융경제신문",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PVkhURU95eVlZNnpVaUpKOVJueGJWUnZTbWhURk9wSDYxTDVYOGt0WV9XdFZBN2QwamluMmdlM2J6emwyYnF6M1h6S285Q1BtV3VOTF93SXlNQW1fQTBrZ0VSZHlGazZzMVY3ZNIBcEFVX3lxTE5zR3UwV1h5eng3QWlzcXhIaGhYbC1TcEJ1Z1A2NHIwZmNsc0tEMWZzcVd6YTF6X3JDMXptWC02SDFyNHBaOFFySWlzTldmdXl6X0Z4STNpcjc5am5fNDZMV1dzdzNCUFE0ZEZNamdmMlQ?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T08:33:55",
+      "description": "Nam-gu, Gwangju Expands Fiscal Investment to Achieve Carbon Neutrality - Korea Financial & Economic News",
+      "summary": {
+        "phenomenon": "Nam-gu District in Gwangju has expanded fiscal investments to achieve carbon neutrality.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Nam-gu, Gwangju",
+        "Carbon neutrality",
+        "Fiscal investment",
+        "Investment expansion",
+        "Realization"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "광주 남구, 탄소중립 실현 재정 투자 확대 한국금융경제신문"
+    },
+    {
+      "id": "52",
+      "title": "[Analysis] Ministry of Climate Enters KRW 25 Trillion Era… Major Energy Transition, Carbon Neutrality, and K-GX Begin in Earnest - Energy Daily",
+      "original_title": "[분석] 기후부 25조원 시대…에너지 대전환·탄소중립·K-GX 실현 본격화 - 에너지데일리",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9idE9ub3ZBMUNiOW1SQTZzcl9XdlNaQnc3c0NJVUx1Wi01ZHFQdUVfdGhPV1ZWcEZwVzI3OHF1T085alZ5cHROUUV2MXl1OTduWFFiVW1id1B4LThwUkxCZ29ub19yNnJ3TFlRWWdwR0pGdw?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T01:42:19",
+      "description": "[Analysis] Ministry of Climate Enters KRW 25 Trillion Era… Major Energy Transition, Carbon Neutrality, and K-GX Begin in Earnest - Energy Daily",
+      "summary": {
+        "phenomenon": "With the Ministry of Climate's budget reaching KRW 25 trillion, efforts toward a major energy transition, carbon neutrality, and K-GX implementation have begun in earnest.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Ministry of Climate",
+        "KRW 25 trillion",
+        "Major energy transition",
+        "Carbon neutrality",
+        "K-GX"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "[분석] 기후부 25조원 시대…에너지 대전환·탄소중립·K-GX 실현 본격화 에너지데일리"
+    },
+    {
+      "id": "53",
+      "title": "Seo-gu, Daejeon Donates KRW 37.32 Million in Carbon Neutrality Point Incentives to Community Chest of Korea Daejeon - News in News",
+      "original_title": "대전 서구, 탄소중립포인트 인센티브 3,732만 원 대전사회복지공동모금회 지정기탁 - 뉴스인뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBvV1F3RlJId2c3RmFFYU9wNFY1ZEVOWjBaN1hreldPaWhSNlVpdjRZTUN5ZVRMWWl6Z0JsZXM5R1hfTTZWdjF1WmtMTVJaa25teGdZbWtPSk9JMzk1MFg2dXZaMVoxVWctbkJHRw?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T05:39:53",
+      "description": "Seo-gu, Daejeon Donates KRW 37.32 Million in Carbon Neutrality Point Incentives to Community Chest of Korea Daejeon - News in News",
+      "summary": {
+        "phenomenon": "Seo-gu District in Daejeon made a designated donation of KRW 37.32 million in Carbon Neutrality Point incentives to the Daejeon chapter of the Community Chest of Korea.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Seo-gu, Daejeon",
+        "Carbon Neutrality Point",
+        "Incentive",
+        "Designated donation",
+        "Community Chest of Korea Daejeon"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "대전 서구, 탄소중립포인트 인센티브 3,732만 원 대전사회복지공동모금회 지정기탁 뉴스인뉴스"
+    },
+    {
+      "id": "54",
+      "title": "AI Boom Puts Europe's Carbon Neutrality on 'Red Alert'… Data Center Emissions Surge Nearly Eightfold - Hans Economy",
+      "original_title": "AI 열풍에 유럽 탄소중립 '비상'…데이터센터 배출량 8배 육박 - 한스경제",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84cmtvc0g5Ymw0VWJRS1dxV2dPVnJ1S3B2eFF0bW80dC15S2R2NEhCTHhybDlwOW16OGRvVllnWVNJUDZWRDlkcDUyQXI0bW54T1ZsVWxTNnplV3BjNGNSTXFNNnhBcHVxbmZR0gFvQVVfeXFMTlduc0gzM3BNckgtX3FmQjd0UGFvbE9KNUFpZVRSSUw2ZV9oblVxVmZwQ3BBUjZjbTI1dW5kcHBwTC1OOW41bFhJNDRtSWN0QlhJTWVKWnFsQ25nZXRBOWlHcDBGd0VQQTM5REozNmJ3?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T02:16:03",
+      "description": "AI Boom Puts Europe's Carbon Neutrality on 'Red Alert'… Data Center Emissions Surge Nearly Eightfold - Hans Economy",
+      "summary": {
+        "phenomenon": "Data center emissions in Europe have surged nearly eightfold, putting carbon neutrality targets on high alert.",
+        "cause": "The surge is driven by increased data center operations and emissions fueled by the AI boom.",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "AI boom",
+        "Carbon neutrality",
+        "Data center",
+        "Emissions",
+        "Europe"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "AI 열풍에 유럽 탄소중립 '비상'…데이터센터 배출량 8배 육박 한스경제"
+    },
+    {
+      "id": "55",
+      "title": "Elect Develops Diesel Construction Equipment Electrification Technology… Proposes Pathway to Carbon Neutrality - Finance Today",
+      "original_title": "엘렉트, 디젤 건설기계 전동화 기술 개발… 탄소중립 실현 방안 제시 - 파이낸스투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11R1Q3XzRzOHlYMzBGbldrdjFsazN6MVk5ay1WbzlSeXVwV1V0WXJYTzRNaHg5cldxenY5SjlKRjd3N05fRExtOFliY3B1UVQ2MnNjYTBjbWhXTEk2ck90elhWM0NnR0MwZkhoUg?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T04:29:52",
+      "description": "Elect Develops Diesel Construction Equipment Electrification Technology… Proposes Pathway to Carbon Neutrality - Finance Today",
+      "summary": {
+        "phenomenon": "Elect has developed electrification technology for diesel construction machinery, presenting a viable pathway to achieving carbon neutrality.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Elect",
+        "Construction machinery",
+        "Electrification",
+        "Carbon neutrality",
+        "Technology development"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "엘렉트, 디젤 건설기계 전동화 기술 개발… 탄소중립 실현 방안 제시 파이낸스투데이"
+    },
+    {
+      "id": "56",
+      "title": "KENTECH Partners with Jeonnam and Gwangju Education Offices and Corporate Renewable Energy Foundation to Expand Distributed Energy… 'Creating School-Centered Carbon Neutrality Model' - Veritas Alpha",
+      "original_title": "한국에너지공대 전남광주교육청/기업재생에너지재단과 분산에너지 확산 협력.. '학교 현장 중심 탄소중립 모델 만든다' - 베리타스알파",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85YmYxWXczQ1ZEdzQwX24wMEhlSUhPc1B4VEZYdlRvRFhiZUd2RnpKdjlGcTVqQXZwUllZSlo3SXM1cWFIZ2JqWnZRdHE1eGxBNHAxSHVJVkYyd1ZBMDM2Tzk0WnpIUktLbkxHUw?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T07:34:42",
+      "description": "KENTECH Partners with Jeonnam and Gwangju Education Offices and Corporate Renewable Energy Foundation to Expand Distributed Energy… 'Creating School-Centered Carbon Neutrality Model' - Veritas Alpha",
+      "summary": {
+        "phenomenon": "KENTECH has initiated a partnership with the Jeonnam and Gwangju Metropolitan Offices of Education and the Corporate Renewable Energy Foundation to promote the adoption of distributed energy.",
+        "cause": "The partnership aims to establish a carbon-neutral model centered around school campuses.",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "KENTECH",
+        "Distributed energy",
+        "Carbon neutrality",
+        "Renewable energy",
+        "Office of Education"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "한국에너지공대 전남광주교육청/기업재생에너지재단과 분산에너지 확산 협력.. '학교 현장 중심 탄소중립 모델 만든다' 베리타스알파"
+    },
+    {
+      "id": "57",
+      "title": "Woori Financial Earns Top CDP Rating and Manages R&D Funds... Accelerating Green Finance Toward 2050 Carbon Neutrality - Daily Pop",
+      "original_title": "우리금융, CDP 최고등급·R&D 자금 관리...2050 탄소중립 향해 속내는 금융 - 데일리팝",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5zZmFRZFotNlEzNVM3ZHNJOGg5MEQ2R21PVFdxVkZIS2pyTjhCalJxQ1d1OHYyWHBZcndUZ1l4czE2bVRnUzVvdjVrZzdTYmpRcVBRbkl3azg5eFJRWnJGWUtxOHVUOGg0?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T02:10:00",
+      "description": "Woori Financial Earns Top CDP Rating and Manages R&D Funds... Accelerating Green Finance Toward 2050 Carbon Neutrality - Daily Pop",
+      "summary": {
+        "phenomenon": "Woori Financial Group has attained the highest CDP rating and is actively managing R&D funds.",
+        "cause": "These efforts are being promoted with the objective of achieving carbon neutrality by 2050.",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Woori Financial",
+        "Top CDP rating",
+        "R&D funds",
+        "2050 Carbon Neutrality",
+        "Green finance"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "우리금융, CDP 최고등급·R&D 자금 관리...2050 탄소중립 향해 속내는 금융 데일리팝"
+    },
+    {
+      "id": "58",
+      "title": "Gimhae City Declares Vision for Carbon-Neutral Ecological City… Pledges 39.8% Greenhouse Gas Reduction by 2030 - Gukje News",
+      "original_title": "김해시, 탄소중립생태도시 비전 선포…2030년 온실가스 39.8% 감축 - 국제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83MWlVaUl5Rjh5MU45QUJrQ2ZYTVRsNHJLS1R4NllzQy14Yks3MWtmRFNIUnpvMlM1UjQ2WmtLUzFKRk9hbkNZbnlTOFJOamcxbEt1V0lRWGhIRGJVWUExV0ZlUVhCcnRmOEhHTGJB?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T07:36:34",
+      "description": "Gimhae City Declares Vision for Carbon-Neutral Ecological City… Pledges 39.8% Greenhouse Gas Reduction by 2030 - Gukje News",
+      "summary": {
+        "phenomenon": "Gimhae City officially declared its vision to become a carbon-neutral ecological city.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Gimhae City plans to reduce greenhouse gas emissions by 39.8% by 2030."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Gimhae City",
+        "Carbon neutrality",
+        "Ecological city",
+        "Vision declaration",
+        "Greenhouse gas reduction"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "김해시, 탄소중립생태도시 비전 선포…2030년 온실가스 39.8% 감축 국제뉴스"
+    },
+    {
+      "id": "59",
+      "title": "Donghae City Disburses KRW 16.41 Million in Carbon Neutrality Point Incentives for First Half of Year - Web Economy",
+      "original_title": "동해시, 탄소중립포인트제 상반기 인센티브 1,641만 원 지급 - 웹이코노미",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkZ2l0bElCeU9JMEZDRTNwVnY4cV9GOEVYU0o2cURZX3NZc2Q0NVFqckxIZGkyNHFHcldqWFcyNUdyb2FuaTJrQm1WSUpvOGdWX2F1NDhPd1M3MDZtakYwV2JZREtlc25tcTlPVEw1R3hCQQ?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T05:34:14",
+      "description": "Donghae City Disburses KRW 16.41 Million in Carbon Neutrality Point Incentives for First Half of Year - Web Economy",
+      "summary": {
+        "phenomenon": "Donghae City has disbursed KRW 16.41 million in first-half incentives under the Carbon Neutrality Point System.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Donghae City",
+        "Carbon Neutrality Point System",
+        "Incentive",
+        "Carbon neutrality",
+        "Greenhouse gas reduction"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "동해시, 탄소중립포인트제 상반기 인센티브 1,641만 원 지급 웹이코노미"
+    },
+    {
+      "id": "60",
+      "title": "Kunsan National University Anchor Project Group Hosts '48th Jeonbuk Automotive Autumn Forum'… Exploring Future Directions for Mobility Industry in Carbon-Neutral Era - Veritas Alpha",
+      "original_title": "국립군산대 앵커사업단 '제48회 전북자동차 추계포럼' 개최..탄소중립 시대 모빌리티 산업 방향 모색 - 베리타스알파",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01YnZyWGVFLWJaTGtpQnRoUmNPY0FzeUI5MVRkNlVOSU9jUXBUd203Nm9OZllPYjlzbTVCb1EtYTlUdWZKZHpXcWljT0pGQnBBMjhjWjZsYWhrU05Rb1NaUFphNWRqSjVFY1NpUw?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T03:28:29",
+      "description": "Kunsan National University Anchor Project Group Hosts '48th Jeonbuk Automotive Autumn Forum'… Exploring Future Directions for Mobility Industry in Carbon-Neutral Era - Veritas Alpha",
+      "summary": {
+        "phenomenon": "The Anchor Project Group at Kunsan National University hosted the 48th Jeonbuk Automotive Autumn Forum.",
+        "cause": "The forum was organized to explore strategic growth pathways for the mobility industry in the era of carbon neutrality.",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Kunsan National University",
+        "Carbon neutrality",
+        "Mobility",
+        "Jeonbuk Automotive Autumn Forum",
+        "Anchor Project Group"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "국립군산대 앵커사업단 '제48회 전북자동차 추계포럼' 개최..탄소중립 시대 모빌리티 산업 방향 모색 베리타스알파"
+    },
+    {
+      "id": "61",
+      "title": "Nam-gu, Gwangju to Cut 13,542 Tons of Greenhouse Gases Next Year, Expanding Budget by 54% - Newspim",
+      "original_title": "전남광주 남구, 내년 온실가스 1만 3542t 감축…예산 54% 확대 - 뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YZ0VTUmRHTWNWQWVPMlVDeDBhdU1FQ3ZHWDBRU3RBSzFkbTlvVkdkSDVXMjZseGQxbjNlVHlQZzhMWU91aEE0b3JKcmlnNTY5Q3FMQ0JKMFpqVWxC?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T03:08:00",
+      "description": "Nam-gu, Gwangju to cut 13,542 tons of greenhouse gases next year, expanding budget by 54% - Newspim",
+      "summary": {
+        "phenomenon": "Nam-gu in Gwangju has set next year's greenhouse gas reduction target at 13,542 tons and decided to increase the related budget by 54%.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Nam-gu, Gwangju",
+        "greenhouse gas reduction",
+        "budget expansion",
+        "carbon neutrality",
+        "climate response"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "전남광주 남구, 내년 온실가스 1만 3542t 감축…예산 54% 확대 뉴스핌"
+    },
+    {
+      "id": "62",
+      "title": "Gimhae City Declares Vision to Cut Greenhouse Gas Emissions by 39.8% by 2030 - Joongdo Ilbo",
+      "original_title": "김해시, 2030년 온실가스 39.8% 감축 목표 비전 선포 - 중도일보",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBEMk9tcldWMzJSemExQmhXYm1EN1EwakpiaXJDLTEyeU5keEYtTVpuMk9pS1I2UUpKS0JUelV1aDROYWlYSlNLVzJMZ1ZfcFF5bk02Z3NlLU9aODNicV8tU3ZaSU8?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T09:51:16",
+      "description": "Gimhae City declares vision to cut greenhouse gas emissions by 39.8% by 2030 - Joongdo Ilbo",
+      "summary": {
+        "phenomenon": "Gimhae City has declared a vision aiming to reduce greenhouse gas emissions by 39.8% by 2030.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Gimhae City",
+        "greenhouse gases",
+        "reduction target",
+        "vision declaration",
+        "2030"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "김해시, 2030년 온실가스 39.8% 감축 목표 비전 선포 중도일보"
+    },
+    {
+      "id": "63",
+      "title": "Nam-gu to Reduce 13,542 Tons of Greenhouse Gases Next Year - Gwangju Daily News",
+      "original_title": "남구, 내년 온실가스 1만 3천542톤 줄인다 - 광주데일리뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85eXdxdzlLeTBqSUctSV9meFBNY1RuMWNYNVc5WWZXOGRwVGtIWmEwN3kxMGh1dnptT2VELW9Tc3BwdnRWclk0RWVOb21TQjgzNWxfS0k5Wm1CajdsUzlUYnRsTG5CY0phcUE?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T05:09:58",
+      "description": "Nam-gu to reduce 13,542 tons of greenhouse gases next year - Gwangju Daily News",
+      "summary": {
+        "phenomenon": "Nam-gu has decided to cut 13,542 tons of greenhouse gas emissions next year.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Nam-gu",
+        "greenhouse gases",
+        "greenhouse gas reduction",
+        "carbon neutrality",
+        "climate change"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "남구, 내년 온실가스 1만 3천542톤 줄인다 광주데일리뉴스"
+    },
+    {
+      "id": "64",
+      "title": "Gwangyang City Provides On-Site Support for 'Warm Wintering' to Households Vulnerable to Climate Crisis Cold Waves - Jeonnam Today",
+      "original_title": "광양시, 기후위기 한파 취약가구 ‘따뜻한 겨울나기’ 현장 지원 - 전남투데이",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00TWQ4WmFDa2tobnpGSHBSQWxSR2tRZlAza3lqbXVQMDNNVGcyYzBUSlZrM2tSLWtUTkpOY2F5WWtSN1dtVUhWT3dmc3hGUi1nNE5oVmF1QVJHX1ZCa1FSRG03cw?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T02:50:02",
+      "description": "Gwangyang City provides on-site support for 'warm wintering' to households vulnerable to climate crisis cold waves - Jeonnam Today",
+      "summary": {
+        "phenomenon": "Gwangyang City has initiated on-site 'Warm Wintering' assistance targeting households vulnerable to cold waves driven by the climate crisis.",
+        "cause": "Cold waves caused by the climate crisis have emerged, creating a need to support vulnerable households.",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Gwangyang City",
+        "climate crisis",
+        "cold wave",
+        "vulnerable households",
+        "on-site support"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "광양시, 기후위기 한파 취약가구 ‘따뜻한 겨울나기’ 현장 지원 전남투데이"
+    },
+    {
+      "id": "65",
+      "title": "Nam-gu of Integrated Jeonnam-Gwangju Special Metropolitan City to Cut 13,542 Tons of Greenhouse Gases Next Year - KJA News",
+      "original_title": "전남광주통합특별시 남구, 내년 온실가스 1만 3,542톤 줄인다 - KJA뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE8tTzhWZFRYdE5MU0NldUlWX1E5ZkxFY2Y5NV9ZNmdiYXdJUEdFdmFyMjE0Vzd1YnRUSm9keU4yVG8?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-04T01:44:00",
+      "description": "Nam-gu of integrated Jeonnam-Gwangju Special Metropolitan City to cut 13,542 tons of greenhouse gases next year - KJA News",
+      "summary": {
+        "phenomenon": "Nam-gu of the integrated Jeonnam-Gwangju Special Metropolitan City is pursuing a reduction of 13,542 tons of greenhouse gases next year.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "greenhouse gases",
+        "greenhouse gas reduction",
+        "Integrated Jeonnam-Gwangju Special Metropolitan City",
+        "Nam-gu",
+        "carbon emission reduction"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "전남광주통합특별시 남구, 내년 온실가스 1만 3,542톤 줄인다 KJA뉴스통신"
+    },
+    {
+      "id": "66",
+      "title": "Why Is Solar Power Being Wasted? The Hidden Bottleneck in the 100 GW Renewable Energy Goal - News Penguin",
+      "original_title": "태양광 전기는 왜 버려지나...재생에너지 100GW의 숨은 병목 - 뉴스펭귄",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JVU5HU253aXpKYWZnZXlzWEtGQlA5RDR3aTMtTHJUcWdBbW0zX2hETm9QSC1SUEtGZmpMeXpZdTBsblZwQldpTUZWRmdYM25YbGVCaGpLYkZoNXBrTFJTMEl4emxCTXFDOXkwcXZn0gFyQVVfeXFMUENaYlljXzFNWERkLU5iYXNIcWp6MTlKRmltcGYybFJNWVZCLU0weThNYVY2RHNGbU9IcWZqZEFTcV9oUGVOdmJ6VWk1eTBNYnZ3S3RlWXZNdGlMZjZPRU13a3Q0Qi1ieVUxaHZ6NEEzcGFB?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-04T06:10:22",
+      "description": "Why is solar power being wasted? The hidden bottleneck in the 100 GW renewable energy goal - News Penguin",
+      "summary": {
+        "phenomenon": "Electricity generated from solar power is being curtailed, revealing bottlenecks in the pathway to reaching 100 GW of renewable energy.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "solar power",
+        "renewable energy",
+        "bottleneck",
+        "power grid",
+        "100 GW"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "태양광 전기는 왜 버려지나...재생에너지 100GW의 숨은 병목 뉴스펭귄"
+    },
+    {
+      "id": "67",
+      "title": "Financial Support for Renewable Energy to Surpass KRW 1 Trillion by 2027, Accelerating Solar Power Deployment - Solar Today",
+      "original_title": "2027년 재생에너지 금융지원 1조원 돌파… 태양광 보급 확대 속도 낸다 - 솔라투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EQ3Ayelc1WmtOeEpsZ3doX2ZUeG44TzE4eE0zUTdLSlN2eWZOVEJBWjRCYlNTNVdVOHQ4RFY2bUhtRW5vNDZpMEgySTJKZEJWMGNaMnNvbU4xQjBCaUxJVHBCQjlBZ1FrWnRfRERkS20?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-04T04:35:41",
+      "description": "Financial support for renewable energy to surpass KRW 1 trillion by 2027, accelerating solar power deployment - Solar Today",
+      "summary": {
+        "phenomenon": "The scale of financial support for renewable energy is projected to exceed KRW 1 trillion by 2027.",
+        "cause": "Not mentioned in the article",
+        "outlook": "The pace of solar energy deployment is expected to accelerate further."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "renewable energy",
+        "financial support",
+        "solar power",
+        "deployment expansion",
+        "1 trillion won"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "2027년 재생에너지 금융지원 1조원 돌파… 태양광 보급 확대 속도 낸다 솔라투데이"
+    },
+    {
+      "id": "68",
+      "title": "Shifts in the Direct PPA Market: Corporations Seek Renewable Energy Procurement Strategies - Energy Safety News",
+      "original_title": "직접PPA 시장 변화…기업 재생에너지 조달 전략 모색 - 에너지안전신문",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15dFF6RDFuU0tIQnVCUzg2ejBHVnlWTEUyWkJEVVEyb3FuY2R4OWN0bS05VmVPb25SZzRWOHhnQllpbFZ0eU92ZC1IakxNLW9FdmRRU2EtZFE2d0VEeDhlTnktblU?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-04T02:20:17",
+      "description": "Shifts in the direct PPA market: Corporations seek renewable energy procurement strategies - Energy Safety News",
+      "summary": {
+        "phenomenon": "As shifts occur in the direct Power Purchase Agreement (PPA) market, corporations are actively seeking renewable energy procurement strategies.",
+        "cause": "Changes have occurred in the operating environment of the direct PPA market.",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "direct PPA",
+        "renewable energy",
+        "procurement strategy",
+        "Power Purchase Agreement",
+        "market change"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "직접PPA 시장 변화…기업 재생에너지 조달 전략 모색 에너지안전신문"
+    },
+    {
+      "id": "69",
+      "title": "Powering AI with Surplus Electricity: Combining Renewable Energy and Data Centers - 4th Journal",
+      "original_title": "남는 전력으로 AI 돌린다…재생에너지·데이터센터 결합 - 포쓰저널",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9UN2NoN0tJejM0bWE2VElBSWkwdGhlemJ0a1NYdmp6emJZMU1TMWZPMktFOS02UTR5bWJSTXRDQjQ1dWxfV1dwc2k3UUhMc2hWLUtYcHB2VVUtN3AwWEhyZkhuTlM?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-04T09:25:17",
+      "description": "Powering AI with surplus electricity: Combining renewable energy and data centers - 4th Journal",
+      "summary": {
+        "phenomenon": "A trend is emerging to integrate surplus renewable power with artificial intelligence (AI) data centers.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Surplus electricity is projected to be utilized to power AI data centers."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "renewable energy",
+        "data center",
+        "AI",
+        "surplus electricity",
+        "power integration"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "남는 전력으로 AI 돌린다…재생에너지·데이터센터 결합 포쓰저널"
+    },
+    {
+      "id": "70",
+      "title": "Asan City Explores Strategic Direction for Large-Scale Renewable Energy Projects - Today Energy",
+      "original_title": "아산시, 대규모 재생에너지 사업 추진 방향 모색 - 투데이에너지",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ub0hGbXRpNlNPU0tkRk1ZX1Z4Q3FiU0FscGtsYkF2QlhsRWZlQ3dlYnBIbTB4cFpxaUl6dWxZY3pLMnVGdUhlTHNGZXNPdnhJU0c2OGFMRTltMmprVjlyNU95dEdsd0ZsWERLRkVB?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-04T02:53:45",
+      "description": "Asan City explores strategic direction for large-scale renewable energy projects - Today Energy",
+      "summary": {
+        "phenomenon": "Asan City is exploring strategic directions for promoting large-scale renewable energy projects.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Asan City",
+        "renewable energy",
+        "large-scale project",
+        "strategic direction",
+        "energy policy"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "아산시, 대규모 재생에너지 사업 추진 방향 모색 투데이에너지"
+    },
+    {
+      "id": "71",
+      "title": "[Exclusive] Domestic Solar Component Market Opens Up: Domestic Solar Cells Mandated for Sunlight Income Village Project - Climate & Energy Data Bank",
+      "original_title": "[단독] 국산 태양광 부품 시장 열린다…햇빛소득마을서 셀 국산화 의무 - 기후에너지데이터뱅크",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90RkdBVDViTWxlamtibW9JZTNnbnVQWVRGUkJWWGhZNzdsWHA2a2dveTlScFNpX2FFZFhRb0tJZkMyZ0xUQ2JETE02eDllQmREWTBlZ2lCOWVhSjVIaFE?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-04T07:10:02",
+      "description": "[Exclusive] Domestic Solar Component Market Opens Up: Domestic Solar Cells Mandated for Sunlight Income Village Project - Climate & Energy Data Bank",
+      "summary": {
+        "phenomenon": "The use of domestic solar cells has been mandated in the Sunlight Income Village project.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "The domestic solar component market is expected to open up."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Solar power",
+        "Domestic production",
+        "Sunlight Income Village",
+        "Solar components",
+        "Cell"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "[단독] 국산 태양광 부품 시장 열린다…햇빛소득마을서 셀 국산화 의무 기후에너지데이터뱅크"
+    },
+    {
+      "id": "72",
+      "title": "Hanwha Systems Secures 150 Billion Won Solar Construction Project, Accelerating ICT-Energy Convergence - Solar Today",
+      "original_title": "한화시스템, 1,500억원 규모 태양광 구축사업 수주… ICT·에너지 융합 본격화 - 솔라투데이",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9fNTRUaTVGLW5vOFdzTFVHa0dBb09heTZTc20wM1phR0FzLVVqcGRvYWstMTVBdjNVUF9sTTN3eFB6YUhyM3pzVjc1Mm5DOTQ2TzFCNGFCMlBCejZmZy01c1BHY01jeGF5dGQ1WUpzZXg?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-04T04:35:41",
+      "description": "Hanwha Systems Secures 150 Billion Won Solar Construction Project, Accelerating ICT-Energy Convergence - Solar Today",
+      "summary": {
+        "phenomenon": "Hanwha Systems has secured a solar construction project valued at 150 billion won.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "The convergence of ICT and energy technology is expected to gain full momentum."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Hanwha Systems",
+        "Solar power",
+        "Order intake",
+        "ICT",
+        "Energy convergence"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "한화시스템, 1,500억원 규모 태양광 구축사업 수주… ICT·에너지 융합 본격화 솔라투데이"
+    },
+    {
+      "id": "73",
+      "title": "KOSPO Innovates Solar Power Efficiency with 'Micro-Mist', Targeting a 20% Boost in Generation from Existing Facilities - Energy Daily",
+      "original_title": "남부발전, ‘미세 안개’로 태양광 발전효율 혁신…기존 설비 발전량 20% 향상 도전 - 에너지데일리",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QU3BqMGh4RERXZ25JaW9MX0R5RjZud2Uxbm9rbmU2OWpFdHdGTjItQUxNcXlOUFI4bzJsLW12d0YxX0JuQjBONjhKX2xWUFdoVm9ROFFYVFZ4UmNWTk5VMXpnck1yNTIyYkQ4QkwtV3ZfZw?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-04T04:32:33",
+      "description": "KOSPO Innovates Solar Power Efficiency with 'Micro-Mist', Targeting a 20% Boost in Generation from Existing Facilities - Energy Daily",
+      "summary": {
+        "phenomenon": "Korea Southern Power (KOSPO) has introduced micro-mist technology, taking on the challenge to boost solar power output from existing facilities by 20%.",
+        "cause": "To innovate solar power generation efficiency by spraying micro-mist.",
+        "outlook": "Power generation from existing solar facilities is expected to increase by up to 20%."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Korea Southern Power",
+        "Micro-mist",
+        "Solar power",
+        "Power generation efficiency",
+        "Generation output increase"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "남부발전, ‘미세 안개’로 태양광 발전효율 혁신…기존 설비 발전량 20% 향상 도전 에너지데일리"
+    },
+    {
+      "id": "74",
+      "title": "Southern Power Commences Full Commercial Operation of 512 MW Millers Branch Solar Facility in Texas - https://www.2news.co.kr/",
+      "original_title": "서던 파워, 텍사스서 512MW 규모 ‘밀러스 브랜치’ 태양광 발전소 전면 상업 운전 개시 - https://www.2news.co.kr/",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wQkt6ZXRZaTRGYnZkWXRaVlVabXV6cmdnNXc2N05xMnhZMVhVNGJacDFNOGhybVJ2czg3ZXkyUUJLbWhmTW9lbUgyM0NhUUxaUXpJSF9UT1pISUpiS0FVT0Z1eUZOZlR6?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-04T05:56:05",
+      "description": "Southern Power Commences Full Commercial Operation of 512 MW Millers Branch Solar Facility in Texas - https://www.2news.co.kr/",
+      "summary": {
+        "phenomenon": "Southern Power has commenced full commercial operation of the 512 MW Millers Branch solar facility in Texas, USA.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Southern Power",
+        "Millers Branch",
+        "Solar power plant",
+        "Commercial operation",
+        "Texas"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "서던 파워, 텍사스서 512MW 규모 ‘밀러스 브랜치’ 태양광 발전소 전면 상업 운전 개시 https://www.2news.co.kr/"
+    },
+    {
+      "id": "75",
+      "title": "Chungbuk Health & Science University Bootcamp Project Team Conducts Renewable Energy Field Tour in Jeju - Kukje News",
+      "original_title": "충북보건과학대 부트캠프사업단, 제주서 신재생에너지 현장 견학 - 국제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jcWNZdUJuUnlMQmJwZzdKdFBYczBHR1FBcGE4YTl3cXNrU0N3eDNFamRLVGVKdGhqQlY1TnVxcG5qenRNX3ptTFZIdmRiR1lNMi1mZTZyeHJIV2h0OFUyaU1LUVljNWRlUnJjU3pR?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-04T05:14:31",
+      "description": "Chungbuk Health & Science University Bootcamp Project Team Conducts Renewable Energy Field Tour in Jeju - Kukje News",
+      "summary": {
+        "phenomenon": "The bootcamp project team of Chungbuk Health & Science University conducted an on-site field tour of renewable energy facilities in Jeju.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "neutral",
+      "keywords": [],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "충북보건과학대 부트캠프사업단, 제주서 신재생에너지 현장 견학 국제뉴스"
+    },
+    {
+      "id": "76",
+      "title": "Gimhae Biomedical Industry Promotion Agency Embarks on Eco-Friendly Energy Transition Using Idle Land - Point Gyeongnam",
+      "original_title": "김해의생명산업진흥원, 유휴부지 활용한 친환경 에너지 전환에 나선다 - 포인트경남",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8teG8xWjdyUDBVZ3doSU9PM2xzZ1JNMTZPSjZFVm9TSE1hbVpkVnFuN3VOMWIxOXRxalg5Q042U3QwX0ZWUU16bW1panFwUmxSei1vVnE2M2ZhOWQ4UkhOdk1PbGpEbVF6LTVYVlk3U0g?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-04T02:12:59",
+      "description": "Gimhae Biomedical Industry Promotion Agency Embarks on Eco-Friendly Energy Transition Using Idle Land - Point Gyeongnam",
+      "summary": {
+        "phenomenon": "The Gimhae Biomedical Industry Promotion Agency has initiated an eco-friendly energy transition utilizing idle land.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Gimhae Biomedical Industry Promotion Agency",
+        "Idle land",
+        "Eco-friendly",
+        "Energy transition",
+        "Renewable energy"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "김해의생명산업진흥원, 유휴부지 활용한 친환경 에너지 전환에 나선다 포인트경남"
+    },
+    {
+      "id": "77",
+      "title": "Hanwha Systems Secures 150 Billion Won Solar Order, Expanding Business Beyond Defense into Energy - Polinews",
+      "original_title": "한화시스템, 1500억원 태양광 수주···방산 넘어 에너지로 사업 확장 - 폴리뉴스 Polinews",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tcjJwRHljUzhUdjVRbktuRXZYWTVQbmhuRDRNV1NqRlFkNXVzREYydWdDcmhWN0o4Q1dCeWFXRkFDb0JndmlpVGhRZVhZZlFNaUM5NnNNRkVMVUhkS2hwX2FiYkNBY2R1QWZtX0ZB?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-04T08:43:01",
+      "description": "Hanwha Systems Secures 150 Billion Won Solar Order, Expanding Business Beyond Defense into Energy - Polinews",
+      "summary": {
+        "phenomenon": "Hanwha Systems has secured a solar power project valued at 150 billion won.",
+        "cause": "To expand its business portfolio beyond the defense sector into the energy domain.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Hanwha Systems",
+        "Solar power",
+        "Order intake",
+        "Business expansion",
+        "Energy"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "한화시스템, 1500억원 태양광 수주···방산 넘어 에너지로 사업 확장 폴리뉴스 Polinews"
+    },
+    {
+      "id": "78",
+      "title": "Renewables Surpass Coal in Power Generation Amid COP Deadlock: News and Statistics - IndexBox",
+      "original_title": "COP 교착 속에서도 재생에너지, 발전량에서 석탄 추월 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONHpnVzdDVnpGWTlKa1ltNFl3T0JxaVdvVnpsRHNFMTVoQXFEQ2Z5LWtnUjVIQm1Gbm9mRDNaaDJrVlUyZ2lDamlMWXNYWWJnY3c2aTdubnJlblREMnRQaGlwR01GUzluNmdITExwaFJvb1dZZHZsY3E4REV4eHhPZVBnZG51bDk2ME4wWklVZlRRUHZIWFFNdXVBV2hFZ2w4NmxDTF9n?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-04T12:11:55",
+      "description": "Renewables Surpass Coal in Power Generation Amid COP Deadlock - News and Statistics IndexBox",
+      "summary": {
+        "phenomenon": "Renewable energy generation has overtaken coal-fired power generation despite the deadlock in COP negotiations.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Renewable energy",
+        "Power generation",
+        "Coal",
+        "COP",
+        "Surpassing"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "COP 교착 속에서도 재생에너지, 발전량에서 석탄 추월 - 뉴스 및 통계 IndexBox"
+    },
+    {
+      "id": "79",
+      "title": "Voltage Source Converter Station Market Outlook to 2035: Renewable Energy Integration Drives Growth - News and Statistics - IndexBox",
+      "original_title": "전압형 컨버터 스테이션 시장 2035년 전망: 재생에너지 연계가 성장 견인 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUmlwMWZyblJzWkN3QW5VN3hINy1iempjUEJLSTJwa2VVYWVQS1lZTWk2RjFpa0Z2dTU3c3NNX3NiV2swT3ZTRkU0bE5UNXNzdHJxTUsxd1V0ZE5JMGc1RklLT0lYV1lyT0czb3RzY3lONlp4V2RSa0d0LXFPMy12blJyeklUUWFIbmE1RUxPaEdVSFV0YXhLS1VoMUJPM1gwZUNmVFNnclEzazUyY1JXaDVldHNXeUU4WWViNWFING1nR0p0THdOUmQxUQ?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-04T14:01:09",
+      "description": "Voltage Source Converter Station Market Outlook to 2035: Renewable Energy Integration Drives Growth - News and Statistics IndexBox",
+      "summary": {
+        "phenomenon": "A 2035 growth outlook for the voltage source converter station market has been presented.",
+        "cause": "Demand for renewable energy integration is driving market growth.",
+        "outlook": "Driven by renewable energy integration, the voltage source converter station market is projected to sustain its growth through 2035."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Voltage source converter station",
+        "Renewable energy",
+        "Market outlook",
+        "Growth driver",
+        "Grid integration"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "전압형 컨버터 스테이션 시장 2035년 전망: 재생에너지 연계가 성장 견인 - 뉴스 및 통계 IndexBox"
+    },
+    {
+      "id": "80",
+      "title": "Energy State Estimation Market Outlook to 2035: Grid Modernization and Renewables Drive Growth - News and Statistics - IndexBox",
+      "original_title": "에너지 상태 추정 시장 2035년 전망: 계통 현대화와 재생에너지가 성장 견인 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQa21xTDFnY3k5YmQyOG02TFpPN2lPeDNucVh3U295eXFaTktiYi0yYWhLWVM1YUo3cXN6VkI0UWNiZEhHYmExbnZWdTk5b2tRcUo0ZEk2NEI0clk0OS1FU3ZqbUo5OUloNVFUaU1VZVRlcV9oUzUtb0NTbmgtenVHS0FMM1lTZzdZUklUVmlHQ0RzaWtWRzNkaEozbUVEbVV2WmFMNHZUQkxIeFg1ZjhsNFlydzJsTlVtYV9rX1dpQVpKRTFLRTQ4S1oyTDZ6eTdYM1pGcDZwekRTOWRU?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-04T09:46:11",
+      "description": "Energy State Estimation Market Outlook to 2035: Grid Modernization and Renewables Drive Growth - News and Statistics IndexBox",
+      "summary": {
+        "phenomenon": "A 2035 market outlook for energy state estimation has been released.",
+        "cause": "Grid modernization and the expansion of renewable energy are the key growth drivers.",
+        "outlook": "Supported by grid modernization and renewable energy, the energy state estimation market is projected to grow steadily through 2035."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Energy state estimation",
+        "Grid modernization",
+        "Renewable energy",
+        "Market outlook",
+        "Growth driver"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "에너지 상태 추정 시장 2035년 전망: 계통 현대화와 재생에너지가 성장 견인 - 뉴스 및 통계 IndexBox"
+    },
+    {
+      "id": "81",
+      "title": "STATCOM Market 2035 Outlook: Renewable Energy Integration Drives Growth - News and Statistics - IndexBox",
+      "original_title": "정지형 동기 보상기(STATCOM) 시장 2035년 전망: 재생에너지 통합이 성장 견인 - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVTE1cGgyNzc3NUZSMzBSaFNoekRJQ09fWE5Vd0RuQmR1aHBWcWJjTkxSS1VaZGdMNWtNa0RlbVpVdHVvY1VCVG51MkN2QUswZHUzTmF6VlZwUm9LeXp1UFhmMy1JeVBWMW92YlZIdGZpcndxU2ZkMEp5LVdRQTBOQURKNmhMZThnTlNVemtsczZERDNJbUt6R0pyVXdzbW1qQnZUbEFxaUlPY2dGcFhXcERPWi1DamwxZkhSSF9qeTBrTHhvS3NIY3RfZEZ3TkhINTdMRWVaT0VNRXY1VDViOVMzWjZjRDQ?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-04T15:01:09",
+      "description": "STATCOM Market 2035 Outlook: Renewable Energy Integration Drives Growth - News and Statistics IndexBox",
+      "summary": {
+        "phenomenon": "A report outlining the long-term outlook for the Static Synchronous Compensator (STATCOM) market through 2035 has been released.",
+        "cause": "The expansion of renewable energy integration was cited as the primary driver fueling market growth.",
+        "outlook": "The STATCOM market is projected to continue expanding through 2035; however, specific market size and growth figures were not disclosed in the article."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Static Synchronous Compensator",
+        "STATCOM",
+        "renewable energy",
+        "market outlook",
+        "power grid"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "정지형 동기 보상기(STATCOM) 시장 2035년 전망: 재생에너지 통합이 성장 견인 - 뉴스 및 통계 IndexBox"
+    },
+    {
+      "id": "82",
+      "title": "TotalEnergies Completes Acquisition of Shell's Dutch Renewable Business… 253 MW of Solar and Wind - News and Statistics - IndexBox",
+      "original_title": "토탈에너지스, 셸 네덜란드 재생에너지 사업 인수 완료…태양광·풍력 253MW - 뉴스 및 통계 - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTXF0QW5DTTJpX0hHOEtobHp6U21JWmlKUF9EVzVaX2FZc2M5S0ZNOWs3LTAzWUVqWktEVmRFUE9sQmo1X25MdkJpRmxhS2xMX3hoTmhXSWNOaWpWUWNIXzdOdjdVV0JlWVJUY2RDeHlqXzVpdUlqaXpYR0VYVk5EeHdCOTU4VV9SYUhZa1F5dm5YSFBFNlN5cGptU09BZGJUVHlQby1Xb2JzOEdnd1lueEVaZw?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-04T13:00:54",
+      "description": "TotalEnergies Completes Acquisition of Shell's Dutch Renewable Business… 253 MW of Solar and Wind - News and Statistics IndexBox",
+      "summary": {
+        "phenomenon": "TotalEnergies has finalized the acquisition of Shell's 253 MW solar and wind renewable energy portfolio in the Netherlands.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "TotalEnergies",
+        "renewable energy",
+        "Shell",
+        "solar power",
+        "wind power"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "토탈에너지스, 셸 네덜란드 재생에너지 사업 인수 완료…태양광·풍력 253MW - 뉴스 및 통계 IndexBox"
+    },
+    {
+      "id": "83",
+      "title": "K-Battery Loses Ground Even 'Outside China'… Usage Down 12%, Market Share Slips to 25% Range",
+      "original_title": "‘중국 밖’에서도 밀린 K배터리…사용량 12% 줄고 점유율 25%대로",
+      "url": "https://www.khan.co.kr/article/202612041550011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "source": "khan_society",
+      "published_at": "2026-12-04T06:50:01",
+      "description": "While the non-China market expanded 28% from January to October, the three major Korean battery makers fell behind, with North American usage cut in half… CATL surged 44.6% to take the top spot. While ESS is filling the gap, LFP competitiveness remains the key factor. Electric vehicles charge at Geely's ultra-fast smart charging station. Capture from Geely website. As the global EV battery market outside China grew nearly 30%, usage from the three domestic battery makers dropped by more than 12%...",
+      "summary": {
+        "phenomenon": "From January to October this year, while the global EV battery market excluding China grew by approximately 28–30%, battery usage from the three major South Korean manufacturers fell by over 12%, their market share declined to the 25% range, and their usage in North America was cut in half.",
+        "cause": "This downturn was driven by an aggressive push from Chinese battery manufacturers—highlighted by CATL's 44.6% surge to claim the top spot—coupled with a lack of competitiveness in LFP batteries among Korean makers.",
+        "outlook": "Although South Korean battery manufacturers are currently filling the void through Energy Storage Systems (ESS), securing future competitiveness in LFP batteries is projected to be the decisive factor determining their market success."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "K-battery",
+        "EV battery",
+        "market share",
+        "CATL",
+        "LFP"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "1~10월 비중국 시장 28% 커질 때 3사 뒷걸음북미 사용량 반 토막…CATL은 44.6% 늘어 1위ESS로 공백 메우지만, LFP 경쟁력이 관건지리의 초고속 충전용 스마트 충전 스테이션에서 전기차가 충전을 하고 있다. 지리 홈페이지 갈무리중국을 제외한 세계 전기차 배터리 시장이 30% 가까이 커지는 동안 국내 배터리 3사의 사용량은 오히려 12% 넘게 ···"
+    },
+    {
+      "id": "84",
+      "title": "[In-Depth News] Crumbled by Storms, Reduced to Ashes by Wildfires… Climate Crisis Threatens National Heritage",
+      "original_title": "[정리뉴스] 비바람에 무너지고 산불로 잿더미…기후위기에 국가유산도 흔들린다",
+      "url": "https://www.khan.co.kr/article/202612041542001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "source": "khan_society",
+      "published_at": "2026-12-04T06:42:00",
+      "description": "Unharmed temple bells and roof tiles lie scattered across the grounds of Gounsa Temple in Uiseong-gun, Gyeongsangbuk-do, which was completely gutted by a massive wildfire. Senior reporter Jeong Ji-yoon. As heavy rainfall, typhoons, and wildfires become more frequent due to the climate crisis, they threaten not only people and nature but also national heritage preserved for centuries. Centuries-old wooden structures are flooded or damaged by wildfires and landslides. Changes in temperature and humidity have also intensified termite activity, causing biological damage...",
+      "summary": {
+        "phenomenon": "Centuries-old wooden structures and other national heritage assets are suffering severe damage from wildfires, torrential rains, landslides, and termite infestations driven by the climate crisis, exemplified by the destruction of Gounsa Temple in Uiseong, North Gyeongsang Province, in a massive wildfire.",
+        "cause": "The damage is caused by the increased frequency of heavy rains, typhoons, and large wildfires linked to the climate crisis, alongside heightened termite activity feeding on wood due to shifts in temperature and humidity.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "climate crisis",
+        "national heritage",
+        "wildfire",
+        "natural disasters",
+        "cultural heritage damage"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "대형 산불로 전소된 경북 의성군 고운사 경내에 불에 타지 않은 범종과 기왓장들이 널브러져 있다. 정지윤 선임기자기후위기로 집중호우와 태풍, 산불이 잦아지면서 사람과 자연뿐 아니라 오랜 세월 보존해 온 국가유산도 위협받고 있습니다. 수백년 된 목조 건축물이 침수되거나 산불과 산사태로 훼손되기도 합니다. 기온과 습도 변화로 흰개미 활동이 활발해지면서 생물 피···"
+    },
+    {
+      "id": "85",
+      "title": "What If 40°C Heatwaves and Torrential Rains Hit Concurrently Next Year? Bank of Korea's Chilling Warning",
+      "original_title": "내년 전국 평균 ‘40도 폭염’에 폭우까지 겹친다면?···한국은행의 섬뜩한 경고",
+      "url": "https://www.khan.co.kr/article/202612041532001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "source": "khan_society",
+      "published_at": "2026-12-04T06:32:00",
+      "description": "Bank of Korea, Financial Supervisory Service, and Korea Meteorological Administration hold 'Climate Finance Conference'. Analysis warns of a \"potential 2.1% decline in GDP\" and inflation rising by nearly 1 percentage point by 2028. Electricity and gas utility stock prices could plunge 78% by 2030, with cumulative losses of 62 trillion won for banks and insurers (54 trillion won for non-life insurers). On August 4, when the highest heatwave warning was issued across Seoul, the maximum temperature map monitor at the KMA office in Dongjak-gu showed Seoul, Gyeonggi, and parts of Gangwon in deep red...",
+      "summary": {
+        "phenomenon": "At the 'Climate Finance Conference' jointly hosted by the Bank of Korea, the Financial Supervisory Service, and the Korea Meteorological Administration, an analysis was unveiled detailing the severe impact of compound climate shocks, such as a nationwide average 40°C heatwave coupled with concurrent torrential rainfall next year.",
+        "cause": "The findings stem from an assessment of how physical risks driven by the climate crisis, including extreme heat and flash flooding, ripple across the real economy and the broader financial system.",
+        "outlook": "The study projects that real GDP could drop by 2.1%, inflation could rise by nearly 1 percentage point by 2028, utility stock prices could plummet 78% by 2030, and banks and insurance firms could face cumulative losses of 62 trillion won."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "heatwave",
+        "Bank of Korea",
+        "climate finance",
+        "GDP contraction",
+        "financial losses"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "한은·금감원·기상청 ‘기후금융 콘퍼런스’“GDP 2.1% 감소 가능성” 분석 나와 물가상승률 2028년 1%P 가까이 상승2030년 전기·가스 공급업 주가 78%↓은행·보험사 누적 62조 손실…손보 54조서울 전역에 폭염특보 최고 단계인 폭염중대경보가 발효된 지난 8월4일 서울 동작구 기상청 최고기온 분포도 모니터에 서울과 경기, 강원 일부 지역이 붉게 나···"
+    },
+    {
+      "id": "86",
+      "title": "기후 변화로 인해 펜실베이니아에 더 강력한 폭풍과 홍수가 닥치고 있다 | 펜라이브 독자 투고 - PennLive.com",
+      "original_title": "Climate change is bringing stronger storms and flooding to Pennsylvania | PennLive letters - PennLive.com",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVGpCUjVKRXZDMF85VXVHTVM2VUw3dFluVGducWZqT1dpZGJkS2JObkd1bDdGd1BNYUUtMzlOdWt6THZIb25kZnVCNzNINU12by1UUEZlSzlvOFU1VERqeTM0bHpyRXRQcHNvZlVXMVM2MktjNjV0WVI5UkNfOHYzbXVCdjJaU3dJUG95VjZ1RU1PZWpXc2RFcDRwcmkzVzhhZEpuUU1uUXVRNDBySGE5RTQ5Yzg5dmtWaXo4TTBjb1FRY0VIeFBUcTlqYnFXWk0?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T16:00:00",
+      "description": "Climate change is bringing stronger storms and flooding to Pennsylvania | PennLive letters PennLive.com",
+      "summary": {
+        "phenomenon": "Pennsylvania, United States, is experiencing an increasing frequency of stronger storms and severe flooding compared to historical patterns.",
+        "cause": "Intensifying climate change has been identified as the underlying cause driving more potent storms and flood events.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "climate change",
+        "storms",
+        "flooding",
+        "Pennsylvania",
+        "climate crisis"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Climate change is bringing stronger storms and flooding to Pennsylvania | PennLive letters PennLive.com"
+    },
+    {
+      "id": "87",
+      "title": "내 자신의 고민과 씨름하며 딸의 기후변화 질문에 답하다 - WBUR",
+      "original_title": "Answering my daughter’s questions about climate change, while wrestling with my own - WBUR",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTklfU2lGWmJxYzlKNmQ4R3F1RGMwTUFFRmRkU3dqbTAzVWlWc2g0d1lKSm5FYTh4b1JFU1c1X2JUcmNYMFQ2dGJtZTJLQ1owMFRSVjZjcVo2enlIeTRvSXRuUkMza3ZWRDJUWl91ZjdCV3BDYm9YT3o1NDVGNVlFS29sRS1VZ2lGMFNpd3RkbDM5bnAySGtMLUxHMWc3ZFF0MVV4WEFlZHc?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T10:02:13",
+      "description": "Answering my daughter’s questions about climate change, while wrestling with my own WBUR",
+      "summary": {
+        "phenomenon": "The author shares the personal experience of answering their daughter's inquiries about climate change while simultaneously grappling with their own anxieties surrounding the issue.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "climate change",
+        "climate anxiety",
+        "children's questions",
+        "environmental concerns",
+        "future generations"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Answering my daughter’s questions about climate change, while wrestling with my own WBUR"
+    },
+    {
+      "id": "88",
+      "title": "기후변화와 엘니뇨의 결합으로 지구 기온 상승 - AZ 패밀리",
+      "original_title": "Climate change and El Nino combine for warming global temperatures - AZ Family",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcDJxSlY3LThXUmVhNHhCS0w2dDg2S2lnZjJUclB4SjFndXM0ckphVmZRQlVoRlhqa2gwVXJyb1A2Mnd2ZzJNc1dJQU5RQVh2Rkt5SU9SYzdkU2pGY0pWd1ZteG14bm5ZT2ZMbjh6bHg4STVyNml4UVZaaHZwUVZ4elRvNnQyNHhuR0I3amF6cUsybUc4LWRILWZiZERMdmI5djFB?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T04:15:00",
+      "description": "Climate change and El Nino combine for warming global temperatures AZ Family",
+      "summary": {
+        "phenomenon": "The upward trend in global average temperatures continues unabated.",
+        "cause": "The convergence of human-induced climate change and the natural climate variability of El Niño was identified as the primary driver behind rising global temperatures.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "climate change",
+        "El Niño",
+        "global warming",
+        "temperature rise",
+        "global temperature"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Climate change and El Nino combine for warming global temperatures AZ Family"
+    },
+    {
+      "id": "89",
+      "title": "COP31을 통해 배운 것: 기후는 단순한 과학의 문제가 아니라 권력과 정의의 문제이다 - 가디언",
+      "original_title": "Cop31 taught me climate is not just about science – it is a matter of power and justice - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWU1rajBlZWNZRUt4MmJaTFhZZ2Q4dWNTSDBvLThQdkcwY3lISGQtbnFsZ3NrbGFpM1RaMVBpUmNreW9jcXNBSllzRWpJRmJEc1ZKa2g5b3pUU1BSNU0zc3k4ZExBdFFPU2FJTVBvTDRfX2xicFhHblVDRXl6T3hKSVJaZnpqZkpRckw2Zk9YQjhIc0ZxZmszb2YwTVMyOXVTM2s1YmplaW5kcFN5N3dzTVJQNTdFMW5LZjREejZLSmhNZlB4WFpyamZCZ3J5SlhiaUN3?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T10:55:00",
+      "description": "Cop31 taught me climate is not just about science – it is a matter of power and justice The Guardian",
+      "summary": {
+        "phenomenon": "Through COP31, discussions emphasized that the climate issue transcends mere scientific fact, fundamentally representing a matter of power and justice.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "COP31",
+        "climate change",
+        "climate justice",
+        "power",
+        "science"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Cop31 taught me climate is not just about science – it is a matter of power and justice The Guardian"
+    },
+    {
+      "id": "90",
+      "title": "뉴잉글랜드 전역에서 애벌레 개체수 감소, 과학자들은 기후변화가 원인이라고 지목 - 버몬트 퍼블릭",
+      "original_title": "Caterpillar populations are declining across New England. Scientists say climate change is to blame - Vermont Public",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOWQ5MHdoY0xvQWUybldiQzZ0M1ViNWR1U1djSVZad3Fad1V4bFFFNWJ2ZzFXVjVBdlVRRTE2cjhpX0RpSXVVUFZVSm9NMUt5V19rMnVvbFRKeUV0d2JtTVBMNGJFbjl2UTBjT2NuRUwtQXBLZnl2V0VZdFg1aWs4bEVJUkp4cnB1Um5icGZRSkRSRXQ0S0dPdkIzTmdwRTBXcDdRUjBGdWlyeTRrQVY3UlBTdnhCNlVLLUltamMxV3B6MzFUTUdsZWx1WmRUMXUyT3c?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T10:00:00",
+      "description": "Caterpillar populations are declining across New England. Scientists say climate change is to blame Vermont Public",
+      "summary": {
+        "phenomenon": "A decline in caterpillar populations has been observed across the New England region of the United States.",
+        "cause": "Scientists have attributed the direct cause of the decline in caterpillar populations to climate change.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "caterpillar",
+        "population decline",
+        "climate change",
+        "New England",
+        "ecosystem"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Caterpillar populations are declining across New England. Scientists say climate change is to blame Vermont Public"
+    },
+    {
+      "id": "91",
+      "title": "기후 소송 동향 (2026년 12월 4일) - 사빈 기후변화법 센터",
+      "original_title": "Climate Litigation Updates (December 4, 2026) - Sabin Center for Climate Change Law",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRTMxU2xWRjNyUkdnbHY0NFFXYzlDa3FkTTAwcG9iUU1pTjN1UlQwSUJ2LWpKRnJnbEtSNHc5QnBfWTRYRUpORHlsaWJjQkQwMmkySWdBYWFQb095U19DbWdDTGtEMmc2VHNCdFUwckFZM3JENnVpS2poZUwzNUxUSXViZHFEMlU?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T14:47:14",
+      "description": "Climate Litigation Updates (December 4, 2026) Sabin Center for Climate Change Law",
+      "summary": {
+        "phenomenon": "On December 4, 2026, the Sabin Center for Climate Change Law released updates on the latest trends in climate litigation.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "Climate litigation",
+        "Sabin Center",
+        "Climate change law",
+        "Legal trends",
+        "Climate change"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Climate Litigation Updates (December 4, 2026) Sabin Center for Climate Change Law"
+    },
+    {
+      "id": "92",
+      "title": "아이들에게 기후변화를 가르치는 것이 부모의 선택을 바꾼다",
+      "original_title": "Teaching children about climate change shifts their parents’ choices - VoxDev",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSTYtYVh6amdNTEYxc1FydmRhbmF1MXNpbm1jTUVfUjBFZXZBZHpYdVdFcndDdnJiVFBLQnRkb2xJTWJySzNaVk1JWDQzeHZILUJfZl9URDdKLVQya3FsVkFBVEtuTGpIcHpTbXF5NHZHd1dzNk45WWk3Y0lzV055QUhPUzVMemdKT0xoRWRmTG8wZnA0ZHRnOVcyMGlYSUptUktuWHpVWXVkdngxTGREUw?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T10:40:40",
+      "description": "Teaching children about climate change shifts their parents’ choices VoxDev",
+      "summary": {
+        "phenomenon": "Educating children about climate change was shown to influence and alter their parents' decisions.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Climate change",
+        "Environmental education",
+        "Children",
+        "Parents",
+        "Behavioral change"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Teaching children about climate change shifts their parents’ choices VoxDev"
+    },
+    {
+      "id": "93",
+      "title": "AD1253: 기후변화의 최전선에서 - 아프로바로미터",
+      "original_title": "AD1253: On the frontlines of climate change - Afrobarometer",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMC1LYkIxbjRRakJSWmEyM2p0UnBfTkxDVmZxXzM3a1NDcV9KdlZiei11Tzg0aDBodFN2VG1GUkI3NmdEaWlpWWRSQ1VNUFhpanRTa3dqY3VlSnY0YUtXa2xjM0tKZk5GMFp1aG1ORWJXOUdQdnNKWWJSQ19kOVRKWjl5U3B3VWx3Rm5xU3Bn?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T12:17:58",
+      "description": "AD1253: On the frontlines of climate change Afrobarometer",
+      "summary": {
+        "phenomenon": "Afrobarometer released a report (AD1253) highlighting conditions on the frontlines of climate change.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate change",
+        "Frontlines",
+        "Afrobarometer",
+        "Africa",
+        "Climate crisis"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "AD1253: On the frontlines of climate change Afrobarometer"
+    },
+    {
+      "id": "94",
+      "title": "남아시아 및 태평양 지역의 기후 변화와 안보 - 2025년 8월 - ReliefWeb",
+      "original_title": "Climate Change and Security in South Asia and the Pacific - August 2025 - ReliefWeb",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSzBGcnphVVV0YXV5NFpZTDVYd3ZycjZBVFh0TzJDR2h1LWFhUzFvbWpsTlRJVXplYjRMeUVSMl9MY3RXdXlENkJvVnBGLWFDbDBaMHZUOU5YYnhjWG1zZlYybnB4T1pQQ094V1hjNDJIRmhURC1IbEhSbzJ5VGlKUGFjcExDZ3FFdVZVaG1fdzJhZmdYYnJFZEYxa0hBUQ?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T06:47:37",
+      "description": "Climate Change and Security in South Asia and the Pacific - August 2025 ReliefWeb",
+      "summary": {
+        "phenomenon": "In August 2025, a report addressing climate change and security issues across South Asia and the Pacific was released via ReliefWeb.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "Climate change",
+        "Security",
+        "South Asia",
+        "Pacific",
+        "Climate security"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Climate Change and Security in South Asia and the Pacific - August 2025 ReliefWeb"
+    },
+    {
+      "id": "95",
+      "title": "제임스 설리번 동문, 강연에서 기후변화가 인간 건강에 미치는 영향 논의 - 더 보든 오리엔트",
+      "original_title": "James Sullivan ’16 discusses the impacts of climate change on human health in talk - The Bowdoin Orient",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTTJjZkxvYkdTZmp4ZnBSOURzYjRXa0pPdl8wRUJvY3lUemN6dnJYaXNWUy1aOVp1aDB6amZ1WjcwT2dOZ21nS0RsSDBuZWtnYXJWQ2hMZm43c1JYNmV0Sm1abnd1XzlFbHJaMnZjalNvaWFBREdyZUhJS2U2R3hPRDRFNnZHUy0tV0FjT1U0dWxtdk1DcFpObWt4ZE5qaURraFREbmZVOEtCcmp0WG05eXJlRFowdnpTaE1r?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T08:05:20",
+      "description": "James Sullivan ’16 discusses the impacts of climate change on human health in talk The Bowdoin Orient",
+      "summary": {
+        "phenomenon": "Bowdoin College alumnus James Sullivan addressed the impacts of climate change on human health during a lecture.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "Climate change",
+        "Human health",
+        "Health impacts",
+        "James Sullivan",
+        "Lecture"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "James Sullivan ’16 discusses the impacts of climate change on human health in talk The Bowdoin Orient"
+    },
+    {
+      "id": "96",
+      "title": "텍사스 민주당, '기후변화' 언급 가능해졌으며 이제 대응할 권한 확보 - 샌안토니오 익스프레스 뉴스",
+      "original_title": "Texas Democrats can say 'climate change' and now have the power to address it - San Antonio Express-News",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLXNUMEdhYlFmbW8zVEFESUE2dnhlX0V2elE5UGdiY3JaZmZuaDJDSmR0NVZpSUtQQTBldUpiQ2QteEJjUzlvenRuaXRHd3BSQU5CaXhSLVd5Wm8tNU9jUFY2a29rLVdXUnpZbG54MldTbEdfaFJ2LU5nQkM5eHJhNXdCOFUyXzRpWGhKYmxpdG9kcDNycDlBa1p6Qm03ME0?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T10:08:19",
+      "description": "Texas Democrats can say 'climate change' and now have the power to address it San Antonio Express-News",
+      "summary": {
+        "phenomenon": "Texas Democrats can now formally address 'climate change' and have gained the authority to take action on it.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Texas",
+        "Democratic Party",
+        "Climate change",
+        "Climate response",
+        "Environmental policy"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Texas Democrats can say 'climate change' and now have the power to address it San Antonio Express-News"
+    },
+    {
+      "id": "97",
+      "title": "기후 변화와 엘니뇨의 결합으로 지구 기온 상승 - WSMV",
+      "original_title": "Climate change and El Nino combine for warming global temperatures - WSMV",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRzNOOTRUVldwT2lVcE1pWUhudVZ0MUlzX3ZvcS1wMXVsenAtRVNCQVg1Ml9zaHd1TFVKN1luejlDNUlBUldubDNBaTlqaktDMmJiYnJOLWRvOVJmR0Z0ZlctZ1VPaC1WZkdVVDctTlhHbjcxem1OUktDd2lLNmpxajhlR0NxelFpSzlFVUQ1Vl9LZTJuWEp2bzQtS0FRUQ?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T04:15:00",
+      "description": "Climate change and El Nino combine for warming global temperatures WSMV",
+      "summary": {
+        "phenomenon": "Global temperatures continue to rise.",
+        "cause": "The confluence of climate change and the natural phenomenon El Niño has driven the rise in temperatures.",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate change",
+        "El Niño",
+        "Global warming",
+        "Global temperatures",
+        "Temperature rise"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Climate change and El Nino combine for warming global temperatures WSMV"
+    },
+    {
+      "id": "98",
+      "title": "IPCC, 2027년 예산안 합의했으나 보고서 일정 갈등으로 주요 회의는 발목 잡혀",
+      "original_title": "IPCC agrees 2027 budget but leaves key meetings hostage to report timeline row - Climate Home News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcW42MGVvMDBJR0hURTdjOG94R0tmeGRJVnhCb0JGODhoeGVjN2Q3TXRYSHAtUWkyWjNnRmVVaVI2YWdZNzg1VThNcDI1SktJN2xlMml1b1hNT0FMOEtVbjhCOWZOWWwtQnJsbVNXX1l4MTFvZXFfbEpEclJELWNwYWtIVzVwbkJfZnRzUTFZVng4MlUzUVhxM2pMQm9LZjd1ekZCeEVzLWt2UW10NHFLbVpxaWYtX09KR0RDSkhvVHNnZw?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T14:07:43",
+      "description": "IPCC agrees 2027 budget but leaves key meetings hostage to report timeline row Climate Home News",
+      "summary": {
+        "phenomenon": "The Intergovernmental Panel on Climate Change (IPCC) approved its 2027 budget, but key meetings have reached an impasse.",
+        "cause": "The deadlock was driven by disputes surrounding the report drafting and publication schedule.",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "IPCC",
+        "Budget agreement",
+        "Report timeline",
+        "Climate change",
+        "Meeting disruption"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "IPCC agrees 2027 budget but leaves key meetings hostage to report timeline row Climate Home News"
+    },
+    {
+      "id": "99",
+      "title": "기후변화 위클리 #598— 해양 산성화: 기후변화에 관한 또 다른 거짓 주장 - 하트랜드 연구소",
+      "original_title": "Climate Change Weekly # 598— Ocean Acidification: Another False Climate-Change Claim - The Heartland Institute",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa2YtclJRd3VqREFKRTVlcXhyMG82M2FCYWw1ZEt0cWlOXzNDOVVBWXY4VVVCRW5FS2JBVVNCU3JuYTNmNFJzdzJpRUlnblRrRV9Zc293NEpKQWw5NDFYaHo3dzdnLUFMOS1FVk5Pb3R6NGVkejA1T1hLeTlhUW95LTRmNUNJTkh5d2JKRmw4RHh2TjVwSU1GS2tRTFBOcmdMenA3VnNzeGVlUmlNVWlQTw?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T13:18:04",
+      "description": "Climate Change Weekly # 598— Ocean Acidification: Another False Climate-Change Claim The Heartland Institute",
+      "summary": {
+        "phenomenon": "In Climate Change Weekly #598, the Heartland Institute argued that ocean acidification is another false claim regarding climate change.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "Climate change",
+        "Ocean acidification",
+        "Heartland Institute",
+        "Climate skepticism",
+        "False claims"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Climate Change Weekly # 598— Ocean Acidification: Another False Climate-Change Claim The Heartland Institute"
+    },
+    {
+      "id": "100",
+      "title": "기후변화는 앗아가는 생명보다 더 많은 사람을 살릴까? - 더 스펙테이터",
+      "original_title": "Does climate change save more people than it kills? - The Spectator",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc1NkV0RUaFg0UzExTC1nUUhId2d0NDRZeGhoYTl3M1F4Yk44R1FGd2hXYlpWOTFTbjd1dHdONWNkUndUQk90aDVpYU15dVVlc0tkdVpaTlV1bUxzTF9OWGFqcjN3b0JEVDFlSVNzaU1WTkdCYWdTczFyUTFOUENjMlQwQU5ydnYz?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T16:17:22",
+      "description": "Does climate change save more people than it kills? The Spectator",
+      "summary": {
+        "phenomenon": "Debate has emerged over whether climate change ultimately saves more lives than it claims.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "Climate change",
+        "Mortality rate",
+        "Casualties",
+        "The Spectator",
+        "Public health"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Does climate change save more people than it kills? The Spectator"
+    },
+    {
+      "id": "101",
+      "title": "카자흐스탄: 기후변화로 인한 사과 및 채소 생산 구조조정 불가피 - EastFruit",
+      "original_title": "Kazakhstan: Climate Change Is Forcing Restructuring of Apple and Vegetable Production - EastFruit",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeUlYTmxXSGpQczhwYVlVRldNRDloRGo2TjlBWnctV0tWOTlrUEpUVTFHUnE1RFJqeHpBLTZyN2RhZmw5YUlYWlN6eHZmdmZLTS1CLWs3OGVkZG9qcnRtOWoxYlFwU2EtUGJteWZveVZCdG5HS1psVW5QLVRfVEI1dTNEQVFUUFdWVG45ZXp4M2h0RW5zMmdybnI1RHBTeXhBc2JSZEhDaFd0MnhEWWNnU2V0SGJzMmc?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T08:52:04",
+      "description": "Kazakhstan: Climate Change Is Forcing Restructuring of Apple and Vegetable Production EastFruit",
+      "summary": {
+        "phenomenon": "A restructuring of apple and vegetable production systems is currently underway in Kazakhstan. Specific figures and timeframes were not mentioned in the article.",
+        "cause": "Due to the impacts of climate change, changes to existing crop production systems have become inevitable.",
+        "outlook": "A major adjustment in apple and vegetable production structures is expected to continue, though specific future projections were not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Kazakhstan",
+        "climate change",
+        "apple production",
+        "vegetable cultivation",
+        "agricultural restructuring"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Kazakhstan: Climate Change Is Forcing Restructuring of Apple and Vegetable Production EastFruit"
+    },
+    {
+      "id": "102",
+      "title": "토판 홀딩스, 기후변화 및 수자원 안보 부문에서 3년 연속 CDP 'A 리스트' 선정",
+      "original_title": "TOPPAN Holdings Celebrates Third Successive Year Being Selected to CDP’s A List for Both Climate Change and Water Security - markets.businessinsider.com",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQOEMtd1BMVW5oenBwVVVlOW1lZGhhQmY1c2QxZndyOWpoMzZFZ0p4UVVfUlhidU5BSjVOa0RHZWxnRElrUnFCQ2JaYWdPTV9BNDVSTjlhUkVuODFoZzVjUjI1bHktNzBVUDhvX1J3cFFFT0ZvRHZ0UUJ1U1JfVWFzbEFld2o1OHJTZ1JXUWM5TWpFNlRRbl9Nbk5zak9TTlZHQklibDEtcFJzUWVuRlptMzk0Z1I2Y0F0M0doRHpfZnYwdDF3WkxieTh3c2h5MXF4VzBQLVdNWkk4V2phWWhYZ1NZbFZPOEx0Wk92eWxEQkFlRGpvNm41RFNzRXBvTFhyZ2FYcVlzdlJBT1F3UUE?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T15:56:38",
+      "description": "TOPPAN Holdings Celebrates Third Successive Year Being Selected to CDP’s A List for Both Climate Change and Water Security markets.businessinsider.com",
+      "summary": {
+        "phenomenon": "TOPPAN Holdings has been named to CDP's 'A List' for the third consecutive year across both the Climate Change and Water Security categories. Specific regions and timeframes were not mentioned in the article.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "TOPPAN Holdings",
+        "CDP",
+        "A List",
+        "climate change",
+        "water security"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "TOPPAN Holdings Celebrates Third Successive Year Being Selected to CDP’s A List for Both Climate Change and Water Security markets.businessinsider.com"
+    },
+    {
+      "id": "103",
+      "title": "기온 상승, 기후 적응 및 에어컨 보급 - Enerdata",
+      "original_title": "Rising temperatures, climate adaptation and AC deployment - Enerdata",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcjVDbjBtNlMya0VDUFdvTWVKQlZRVmo0VjF2aWQ0cWhTWjk2Slpsc3VKRXhkXzVacFBXVGJZY3VXUDhyamt6bUdyejhMbGZ1bUlFWGRaNl9lSHEzNjY1X0RJTXZ3YkViZ3BUeHBXYUw1bnZsbVY2aWhIcVczU0lJOEhnMWo1NzJzLWtxY1NZeUlIWVFBMURRbTRGZw?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T03:48:25",
+      "description": "Rising temperatures, climate adaptation and AC deployment Enerdata",
+      "summary": {
+        "phenomenon": "The article addresses rising temperatures alongside the deployment of air conditioning as a climate adaptation measure. Specific figures, regions, and timeframes were not mentioned in the article.",
+        "cause": "Rising temperatures were presented as the primary context, but detailed scientific causes were not mentioned in the article.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "rising temperatures",
+        "climate adaptation",
+        "air conditioner deployment",
+        "cooling demand",
+        "energy"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Rising temperatures, climate adaptation and AC deployment Enerdata"
+    },
+    {
+      "id": "104",
+      "title": "마이클 스몰렌스: 이번 엘니뇨는 극단적으로 보인다. 기후변화가 이를 부채질하고 있는가? - 샌디에이고 유니온-트리뷴",
+      "original_title": "Michael Smolens: This El Niño appears extreme. Is it being fueled by climate change? - San Diego Union-Tribune",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQUVwbi00SnVDbWt0aWdpV3RheWdMb2ZYTVQ1a1M2bG9yTk13RnRxTnMzQllEZjVSSGI5NWEweFhjVjlselVjVFdySnZpbEx0TmVERFdCcXdmTk42UFhXUHlLWG1NemhMUG9VVHR2aXRUN2VRMEZZdzVvbjhCejhFRXVVUkloV3hVQ1hFZVZyZld6ZU9HWGtibWI4X19uaEM4MnZQMHh0REZRZjRsTjhN?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T14:24:15",
+      "description": "Michael Smolens: This El Niño appears extreme. Is it being fueled by climate change? San Diego Union-Tribune",
+      "summary": {
+        "phenomenon": "An extreme El Niño event is currently unfolding. Specific figures, observation regions, and timeframes were not mentioned in the article.",
+        "cause": "Climate change is being pointed to as a driver of this El Niño's extreme intensity, but a definitive causal analysis was not mentioned in the article.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "El Niño",
+        "climate change",
+        "abnormal climate",
+        "extreme weather",
+        "global warming"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Michael Smolens: This El Niño appears extreme. Is it being fueled by climate change? San Diego Union-Tribune"
+    },
+    {
+      "id": "105",
+      "title": "민물고기 유통업체, 공급 감소 원인으로 기후변화 지목 - 야후 뉴스 캐나다",
+      "original_title": "Freshwater fish marketer blames climate change for supply drop - Yahoo News Canada",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTVBkdFh1VlhWR3pFRC1kMC0ta3JFSTNtMlJsYUFxbzA0M2hfak5fQUlCcl9COGZfcnFtR3RsZWMybnM4WkN0RDVtRG1SbUR1c29JamRQbVhtYkJCZXV6eDF1VWFDbTFsVDBGdVFuaHNjUnNBN1J5Q2Z3Nnd5VEp5M1ZKYV91QVE?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T11:00:00",
+      "description": "Freshwater fish marketer blames climate change for supply drop Yahoo News Canada",
+      "summary": {
+        "phenomenon": "A freshwater fish marketing agency has reported a decline in freshwater fish supply. Specific figures, regions, and timeframes were not mentioned in the article.",
+        "cause": "The distributor identified climate change as the primary cause for the drop in fish supply.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "climate change",
+        "freshwater fish",
+        "supply drop",
+        "seafood distribution",
+        "fish catch"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Freshwater fish marketer blames climate change for supply drop Yahoo News Canada"
+    },
+    {
+      "id": "106",
+      "title": "아시아의 작물 생산량 | IPCC 시나리오 - 아워 월드 인 데이터",
+      "original_title": "Crop production in Asia | IPCC Scenarios - Our World in Data",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVU1rN0VSUWlQRW9iUjVadDFWcG02MlBzbDB2V3RzcnBFcEppMkxhN0MzUVUxQ2t3Rl9MYUR0ZlZ3RkJ5NVFjbFY5ME1rUTlSSEpZZV9LMkhwNHRFTVR2ZGRseWlTbHEwZnNGd3VYSVRtc1lwWUJvUE84WnhsQWFMbXI5Y2JNd3VFMmVoTXZkRElTM2VOLVBZdk1rNkVycUR3Y2dpZ19LWkd2ZFRiZk5sckJRRzdHSW0wa0hHT2Q4c1c?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T09:06:22",
+      "description": "Crop production in Asia | IPCC Scenarios Our World in Data",
+      "summary": {
+        "phenomenon": "Data regarding crop production across Asia was analyzed based on IPCC scenarios. Specific figures and timeframes were not mentioned in the article.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "Variations in crop yields according to IPCC climate scenarios were discussed, but specific projection figures were not mentioned in the article."
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "crop production",
+        "Asia",
+        "IPCC scenarios",
+        "climate change",
+        "food security"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Crop production in Asia | IPCC Scenarios Our World in Data"
+    },
+    {
+      "id": "107",
+      "title": "한국은행·금감원·기상청, 기후변화에 따른 금융 리스크 평가 위해 맞손",
+      "original_title": "BOK, FSS and KMA Join Forces to Assess Financial Risks from Climate Change - Businesskorea",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92SXBDSVltZDIxWnJYeFBhZEhTUG5vdlZrQjl4Y29XMnExcEZBSW1IaW40WEZrZ0hJaHItWnFlV1pxbHplY0J6bDJrcHNhR2hZOThIMnFaRFJ6Rjd0WDJjNWtTQXg2TEUyaHNQQnJoZkV0bTBG?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T12:29:38",
+      "description": "BOK, FSS and KMA Join Forces to Assess Financial Risks from Climate Change Businesskorea",
+      "summary": {
+        "phenomenon": "The Bank of Korea, the Financial Supervisory Service, and the Korea Meteorological Administration have established a collaborative framework to assess financial risks stemming from climate change. Specific figures and timeframes were not mentioned in the article.",
+        "cause": "The partnership was established to systematically assess and respond to potential climate-related risks within the financial sector.",
+        "outlook": "Financial risk assessments are scheduled to proceed through the joint efforts of the three institutions, though specific plans and outlooks were not mentioned in the article."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Bank of Korea",
+        "Financial Supervisory Service",
+        "Korea Meteorological Administration",
+        "climate change",
+        "financial risk"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "BOK, FSS and KMA Join Forces to Assess Financial Risks from Climate Change Businesskorea"
+    },
+    {
+      "id": "108",
+      "title": "컬럼비아 기후대학원 학장: COP31 이후, 기후 행동은 만장일치만 기다릴 수 없다",
+      "original_title": "Columbia Climate School Dean: after COP31, action can’t wait for unanimity - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOal9lYmFDMFY4Si01WFBjZmowaTA2cEJtSXh6VjZvQ2c0cnNJaldKbnB0MWRfZGVhb0E1YnFzRmQtQS04YzlfWE5CbzhJeWJIWXVkbldZbXBUamJERmFScThCQWdfYnJNUU1DS0t3a0JxNjhLUDU1U3dkVXAxSWE5cTQ2cjljY2ZTQ3A5Q0lVUW9oOWRjRHVFNEU0VFlvOFZERjF2ZU5GSUtqQQ?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T15:00:00",
+      "description": "Columbia Climate School Dean: after COP31, action can’t wait for unanimity Fortune",
+      "summary": {
+        "phenomenon": "The Dean of the Columbia Climate School stated that climate action following COP31 cannot afford to wait solely for unanimous agreement among all participating nations. Specific figures and timeframes were not mentioned in the article.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "More rapid climate responses that do not wait for unanimity were urged, though specific implementation plans and projections were not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Columbia Climate School",
+        "COP31",
+        "climate action",
+        "unanimity",
+        "climate crisis"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Columbia Climate School Dean: after COP31, action can’t wait for unanimity Fortune"
+    },
+    {
+      "id": "109",
+      "title": "AI가 지구와 기후 변화에 도움을 주는 11가지 방법 - 야후 테크",
+      "original_title": "11 Ways AI Is Helping The Planet & Climate Change - Yahoo Tech",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdFhTVU9WTWxKRmNZWklQRmVJd3lCVlRVakQ0bTB3ejJVSVNDRmlNT2dyWlh4UWYxaXVxUDJXTW0tclpsdkhtQ0t5QmFuTEhzV2FTbmVZUlJlZGZXWFFsSVJ4aExBdzd2b3JiSVhCamg1U0ZzZ2xQdUpEbnZSX1FRMA?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T13:53:16",
+      "description": "11 Ways AI Is Helping The Planet & Climate Change Yahoo Tech",
+      "summary": {
+        "phenomenon": "Eleven ways in which artificial intelligence (AI) technology can contribute to global environmental conservation and climate action were outlined. Specific regions and timeframes were not mentioned in the article.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "While AI technology was presented as a viable contributor to addressing climate issues, specific future impacts and projections were not mentioned in the article."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "artificial intelligence",
+        "climate change",
+        "global environment",
+        "green technology",
+        "sustainability"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "11 Ways AI Is Helping The Planet & Climate Change Yahoo Tech"
+    },
+    {
+      "id": "110",
+      "title": "기후변화로 인한 여름철 고온 현상, 비만 증가와 연관 있어: 연구 - NDTV",
+      "original_title": "Climate Change-Driven High Summer Temperatures Linked To Increase In Obesity: Study - NDTV",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcWQ0Y091MlZpVUhjODV4OFdBS2pxWFhGcVQ0c3BPRDNyMy1nQ1VPYmN6QVE0Q3B0WVgyWG9JV0xMVW1kQ3Q0MVUwdTNIQ21vM1NHcHk1TFBGd09TRjlPU3ljdnY3RTNicUhja3htd3dNdTVpZzFpbDZPUHZ2eW5aTjNjWXZLSGdRVlhXQ3pOLWRtMFBwY0NiNGFyUnBaRTFtdEdTOW9JUkNid0NSZXY2cEZJLXlSMWZoSEtv?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T06:46:29",
+      "description": "Climate Change-Driven High Summer Temperatures Linked To Increase In Obesity: Study NDTV",
+      "summary": {
+        "phenomenon": "A recent study has identified a correlation between high summer temperatures and an increase in obesity rates. Specific figures, regions, and timeframes were not mentioned in the article.",
+        "cause": "Elevated summer temperatures driven by climate change were highlighted as the primary factor.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "climate change",
+        "summer heat",
+        "obesity",
+        "heat waves",
+        "health impacts"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Climate Change-Driven High Summer Temperatures Linked To Increase In Obesity: Study NDTV"
+    },
+    {
+      "id": "111",
+      "title": "바클레이스, CDP 기후변화 평가에서 ‘A’ 등급 획득 - WebWire",
+      "original_title": "Barclays achieves CDP ‘A’ score for Climate Change - WebWire",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TNXo4VGVqOTRuQmFTRVFhTnlYaVpsekxYN19WTmRSa3d1NjNwMTFYTjZZekRWbVUwU3g4U0p0SmFIVVNlV3pjLXQ4Vno4XzJfcm5SbHBac01WTUFrZ1lzOW9JTHFmbWU0UDR2RjREMA?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T16:26:20",
+      "description": "Barclays achieves CDP ‘A’ score for Climate Change WebWire",
+      "summary": {
+        "phenomenon": "Barclays has achieved the top 'A' score in the CDP Climate Change assessment.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Barclays",
+        "CDP",
+        "climate change",
+        "A score",
+        "ESG"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Barclays achieves CDP ‘A’ score for Climate Change WebWire"
+    },
+    {
+      "id": "112",
+      "title": "지속가능성이 ‘경제적 필수 과제’로 자리 잡으며 COP31에서 회복력이 성장을 앞서다: DIALOG 파트너",
+      "original_title": "Resilience trumps growth at COP31 as sustainability becomes an ‘economic imperative’: DIALOG partner - constructconnect.com",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYkI5WUdKZjBvZWZhdUNsNkNnZlRqMnhxbi1ETndFZkY3NVFsZzNMYXBuWVY0aERQLWZXNkpoaTN1UGR6NFpNQlNnNmlLRFdJVk42dWtCUHpvSlBTRURLQ1dwbm96U2JBaVU5Q3MyanR2bk85eWx4QlI1LWZsM2w3TXYtMUhwNmlpSDQ5QTMwdUE3aE54bm9BVmlMRm5VQXg1d3hQZVd0anJwbTBuU21odzRURmQwYTY1aVUzaTBZZ0J4aE9hUDBNRU1CRG5ORnVlNHdsVTNEbjQ5enhobHhFeFkwc3MxYnljY2ZwVG9aNU0?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T11:36:14",
+      "description": "Resilience trumps growth at COP31 as sustainability becomes an ‘economic imperative’: DIALOG partner constructconnect.com",
+      "summary": {
+        "phenomenon": "As sustainability emerges as an economic imperative, resilience is taking precedence over growth as a core agenda item at COP31.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "resilience",
+        "COP31",
+        "sustainability",
+        "economic imperative",
+        "economic growth"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Resilience trumps growth at COP31 as sustainability becomes an ‘economic imperative’: DIALOG partner constructconnect.com"
+    },
+    {
+      "id": "113",
+      "title": "폭염으로 인한 사망이 다가온다. 지금의 행동이 기후변화 피해를 줄일 수 있다 - 스포트라이트",
+      "original_title": "The heat deaths are coming. Action now can limit the harms of climate change - Spotlight",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcFB1OTd6NW1ZMGFsUnIzNWY5MzBEaWN5N3VnNjIxT1JQT1JTcjlYSk9SSWE3T2VzTDk2ZHBpX0FROXJNdFZsWE1vczhiMmd6TXlvb1J2a3NZU09TWFdJckNDaFZBbGVWLTNjOUdtLWhmMjN3Mngzdy1QUGh1WDVqall1NjJNdG52aFR5QlN4bEZXbndTSjdjcEd6cGdDZ21DN0plU3kySkVPNXRKLVVOSlVNVmZfZ2VyZEE?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T09:06:51",
+      "description": "The heat deaths are coming. Action now can limit the harms of climate change Spotlight",
+      "summary": {
+        "phenomenon": "Warnings have been raised that the risk of heat-related fatalities is imminent due to climate change.",
+        "cause": "It is driven by rising temperatures and the occurrence of extreme heatwaves resulting from climate change.",
+        "outlook": "Taking immediate climate action is projected to mitigate the damages caused by climate change."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "heat-related deaths",
+        "climate change",
+        "heatwave",
+        "climate action",
+        "damage mitigation"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "The heat deaths are coming. Action now can limit the harms of climate change Spotlight"
+    },
+    {
+      "id": "114",
+      "title": "기후 변화 대응의 모델이 되는 몬트리올 의정서 - 에셋 퍼블리싱 앤 리서치",
+      "original_title": "Montreal Protocol model for climate change action - Asset Publishing and Research",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSkQyTHg2NmhzZldUNktuRk1kdVJxazk1Q3ZWaFgtbkxJZXNqbE01dlpBdDFfdU5WR3JqWlZrTVp1bExMYnd2cUx6Z2pIUE1XWmFLZk1qYmM1Mi12VUtxOEQzdkZQdTdCTElaVnhESG9tM0dnVkFCTkxyNFI3YW9oMk9sc2dsdVlmN0dwU1M3WHNhY0tmeVFj?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T10:25:06",
+      "description": "Montreal Protocol model for climate change action Asset Publishing and Research",
+      "summary": {
+        "phenomenon": "The Montreal Protocol has been highlighted as a key model for climate change action.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Montreal Protocol",
+        "climate change",
+        "climate action",
+        "environmental agreement",
+        "international cooperation"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Montreal Protocol model for climate change action Asset Publishing and Research"
+    },
+    {
+      "id": "115",
+      "title": "“K” 라인, CDP 기후변화 평가 최고 등급 'A 리스트'에 10번째 선정 - 키프로스 해운 뉴스",
+      "original_title": "“K” LINE selected for the A List, the top rating in the CDP climate change assessment, for the tenth time - Cyprus Shipping News",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOT2VGOHFheDg4eWdSZ25hZ2V1MEFiM1FxQ0RvaE9SZkJSRlVVWC1yLW5PZ2FMR1JLaXNEUWdwbGpCdDM3QjdOM1dZTk50RmpSMEd0TGZiNWNfWTJXZktGRElEUlI3MUZjTF9GSWlLRlNWODNyYVp3ZTBtU0QyUjRJOVZjOEpBaEpOSlcyVm5LdE1BdHI5NkJVakppMW4xNmpJLWNWZENIbDJlRGEzemhwYjJOaHVST3gwMHhUTnZNUjN2SWFTM1R4Z0RrQnlaRlFVcEM5R2hzNkl0VEU4?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T03:48:06",
+      "description": "“K” LINE selected for the A List, the top rating in the CDP climate change assessment, for the tenth time Cyprus Shipping News",
+      "summary": {
+        "phenomenon": "Shipping company 'K' LINE has been named to the CDP Climate Change 'A List', the highest possible rating, for the tenth time.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "K LINE",
+        "CDP",
+        "climate change",
+        "A List",
+        "shipping industry"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "“K” LINE selected for the A List, the top rating in the CDP climate change assessment, for the tenth time Cyprus Shipping News"
+    },
+    {
+      "id": "116",
+      "title": "아식스, 3년 연속 CDP 기후변화 'A 리스트' 선정 - WebWire",
+      "original_title": "ASICS named to CDP’s Climate Change “A List” for the third consecutive year - WebWire",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yQTZqYlF1VmtKSGd3Y3U0UjdvS19lTnVYWVZkWGtQZ2t6aVZiNDNHWGJZNE5aR1FLNlNQbFdacThiZUw3T2ZXaVpzWUFkR3VweGh6eXFNVi1fWnVhbHJOdA?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-04T16:16:15",
+      "description": "ASICS named to CDP’s Climate Change “A List” for the third consecutive year WebWire",
+      "summary": {
+        "phenomenon": "ASICS has been named to CDP's Climate Change 'A List' for the third consecutive year.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "ASICS",
+        "CDP",
+        "climate change",
+        "A List",
+        "third consecutive year"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "ASICS named to CDP’s Climate Change “A List” for the third consecutive year WebWire"
+    },
+    {
+      "id": "117",
+      "title": "차이나 카본 뉴트럴, 배터리 교환 및 친환경 에너지 프로젝트 진전 발표 - TipRanks",
+      "original_title": "China Carbon Neutral Reports Progress in Battery-Swapping and Green Energy Projects - TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQS1hpdWZPWXQ2V0gydjVjQ1c0SmdQQjJpMW1GbzM0dU5BZlFyQ0FRTGpKTVoxSmQwNmZQcGpzT2ZmRldWYzd4U2szX0tFOGk5ZTA4QjZsX3lEbk5MS3Jnb2NDZDVYNGh5ZFgzMTVUNmVmMS1oSnBCY3RiY25rRXZTUE5BZWwtYWxUY2F0MDU5QjlqMXJGUEt6RXMtdVM5Q2gxbDlPWjNvaTI3TGRxdFRtQkJZLXZGSXVfTk9lbVFTdHdTWFBfVkJGZ3ozRnh0SU9E?oc=5",
+      "source": "google_carbon_en",
+      "published_at": "2026-12-04T09:09:31",
+      "description": "China Carbon Neutral Reports Progress in Battery-Swapping and Green Energy Projects TipRanks",
+      "summary": {
+        "phenomenon": "China Carbon Neutral has reported progress on its battery-swapping and green energy projects.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "carbon neutrality",
+        "battery swapping",
+        "eco-friendly energy",
+        "green energy",
+        "China"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "China Carbon Neutral Reports Progress in Battery-Swapping and Green Energy Projects TipRanks"
+    },
+    {
+      "id": "118",
+      "title": "프랑스 경찰, 기후학자 안드레아스 말름 체포",
+      "original_title": "French police arrest climate academic Andreas Malm",
+      "url": "https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm",
+      "source": "guardian_climate",
+      "published_at": "2026-12-04T15:49:29",
+      "description": "Pro-Palestine activist and award-winning author was recently barred from entering the UKAndreas Malm, the Swedish climate academic and pro-Palestine activist who was recently barred from entering the UK, has been detained by French authorities in Paris, local media have reported.A source close to the case told Agence France-Presse on Friday that Malm, an associate lecturer in human ecology at Lund University, had been arrested by plainclothes police after a meeting with fellow activists on Thurs",
+      "summary": {
+        "phenomenon": "Andreas Malm, a Swedish climate scholar and associate lecturer at Lund University, was arrested by plainclothes police in Paris, France, following a meeting with fellow activists.",
+        "cause": "The article does not specify the precise grounds for the arrest.",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "Andreas Malm",
+        "climate scholar",
+        "arrest",
+        "French police",
+        "climate activist"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Pro-Palestine activist and award-winning author was recently barred from entering the UKAndreas Malm, the Swedish climate academic and pro-Palestine activist who was recently barred from entering the UK, has been detained by French authorities in Paris, local media have reported.A source close to the case told Agence France-Presse on Friday that Malm, an associate lecturer in human ecology at Lund University, had been arrested by plainclothes police after a meeting with fellow activists on Thurs"
+    },
+    {
+      "id": "119",
+      "title": "공화당, 판사들에게 화석연료 연관성 교육하는 기후 프로그램 공격",
+      "original_title": "Republicans attack climate program teaching judges about ties to fossil fuels",
+      "url": "https://www.theguardian.com/us-news/2026/dec/04/republicans-attack-climate-science-us-courts-fossil-fuels",
+      "source": "guardian_climate",
+      "published_at": "2026-12-04T12:30:52",
+      "description": "Critics say congressional hearing designed to negate accountability for oil and gas companiesRepublicans this week stepped up attacks on the use in US courts of climate attribution science, a powerful, well-established field that is being used to connect fossil fuel emission sources to climate disasters.On Tuesday, Republicans on the House judiciary committee held a hearing to examine a program created by the Environmental Law Institute (ELI), a DC-based non-profit, and its Climate Judiciary Pro",
+      "summary": {
+        "phenomenon": "Republicans on the US House Judiciary Committee intensified their criticism of the use of climate attribution science during a hearing scrutinizing judicial education programs run by the Environmental Law Institute (ELI).",
+        "cause": "The hearing was convened to push back against the growing influence of climate attribution science in US courts, where it is increasingly utilized to establish links between fossil fuel emissions and climate disasters.",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "Republican Party",
+        "climate change",
+        "fossil fuels",
+        "judicial education",
+        "climate litigation"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Critics say congressional hearing designed to negate accountability for oil and gas companiesRepublicans this week stepped up attacks on the use in US courts of climate attribution science, a powerful, well-established field that is being used to connect fossil fuel emission sources to climate disasters.On Tuesday, Republicans on the House judiciary committee held a hearing to examine a program created by the Environmental Law Institute (ELI), a DC-based non-profit, and its Climate Judiciary Pro"
+    },
+    {
+      "id": "120",
+      "title": "카니 총리, 하원의 인프라 프로젝트 신속 처리 법안 통과 속 캐나다의 2030년 배출량 목표 철회",
+      "original_title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+      "url": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+      "source": "guardian_climate",
+      "published_at": "2026-12-04T05:24:32",
+      "description": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulationsMark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure and incentives ahead of regulations.The prime minister said on Thursday that the previous climate plan, launched after his predecessor Justin Trudeau took office in 2015, “was well intentioned and well-suited to its time",
+      "summary": {
+        "phenomenon": "Canadian Prime Minister Mark Carney announced that Canada will miss its 2030 emissions reduction target while unveiling a new climate plan prioritizing infrastructure investments and incentives over regulations.",
+        "cause": "The shift from regulation-heavy policies to an investment-driven strategy was prompted by the erosion of certainties surrounding the previous climate plan established in 2015.",
+        "outlook": "Canada is projected to miss its 2030 greenhouse gas emissions target."
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "Canada",
+        "greenhouse gas reduction targets",
+        "Mark Carney",
+        "infrastructure",
+        "climate policy"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulationsMark Carney has said Canada will miss its 2030 emissions target as he unveiled a climate plan that puts investment in infrastructure and incentives ahead of regulations.The prime minister said on Thursday that the previous climate plan, launched after his predecessor Justin Trudeau took office in 2015, “was well intentioned and well-suited to its time"
+    },
+    {
+      "id": "121",
+      "title": "악몽 같은 일들! 새벽 4시에 가디언 독자들을 식은땀 흘리며 깨우는 것은 무엇일까? | 퍼스트 독 온 더 문",
+      "original_title": "The stuff of nightmares! What wakes Guardian readers in a cold sweat at 4am? | First Dog on the Moon",
+      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/04/climate-doom-needing-to-pee-what-wakes-guardian-readers-in-a-cold-sweat-at-4am",
+      "source": "guardian_climate",
+      "published_at": "2026-12-04T06:06:05",
+      "description": "The stuff of nightmares!Sign up here to get an email whenever First Dog cartoons are publishedGet all your needs met at the First Dog shop if what you need is First Dog merchandise and prints Continue reading...",
+      "summary": {
+        "phenomenon": "A subscription notice for The Guardian's 'First Dog on the Moon' cartoon and a promotion for its merchandise shop were published.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Nightmare",
+        "The Guardian",
+        "Climate anxiety",
+        "First Dog",
+        "Anxiety"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "The stuff of nightmares!Sign up here to get an email whenever First Dog cartoons are publishedGet all your needs met at the First Dog shop if what you need is First Dog merchandise and prints Continue reading..."
+    },
+    {
+      "id": "122",
+      "title": "로즈뱅크 유전과 상관없이, 영국은 산유국이라는 환상을 버려야 한다 | 앤디 베켓",
+      "original_title": "With or without Rosebank, the UK needs to let the dream of being an oil nation go | Andy Beckett",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/04/rosebank-oil-nation-uk-economy-north-sea",
+      "source": "guardian_climate",
+      "published_at": "2026-12-04T06:00:37",
+      "description": "The North Sea enterprise is still thought vital to the UK economy and energy security. In fact it is an industry nearing its endFor small, anxious countries with limited natural resources, it can be hard to accept that the time has come to stop exploiting one of them. Without a huge population or economy, such assets can play an outsized role in national life, as a source of not just jobs, profits, energy and technological advances, but collective pride and status abroad. It’s tempting to draw o",
+      "summary": {
+        "phenomenon": "Despite the UK's North Sea oil industry nearing its end, the perception that it remains vital to the national economy and energy security persists.",
+        "cause": "North Sea resources have long served not only as a source of domestic jobs, profits, energy, and technological innovation, but also as a source of national pride and international standing.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "United Kingdom",
+        "North Sea oil fields",
+        "Rosebank",
+        "Oil industry",
+        "Energy security"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "The North Sea enterprise is still thought vital to the UK economy and energy security. In fact it is an industry nearing its endFor small, anxious countries with limited natural resources, it can be hard to accept that the time has come to stop exploiting one of them. Without a huge population or economy, such assets can play an outsized role in national life, as a source of not just jobs, profits, energy and technological advances, but collective pride and status abroad. It’s tempting to draw o"
+    },
+    {
+      "id": "123",
+      "title": "급격히 뜨거워지는 세상의 영향을 평생 연구해 왔는데, 총리는 어떻게 이 석탄 광산을 승인할 수 있는가? | 레슬리 휴즈",
+      "original_title": "I have spent my life studying the impact of our rapidly heating world. How can the PM approve this coalmine? | Lesley Hughes",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/04/hunter-valley-coal-mine-approve-federal-government-climate-environment-ecology",
+      "source": "guardian_climate",
+      "published_at": "2026-12-04T04:21:26",
+      "description": "Australia deserves better than a government that says it wants to be part of the climate solution – and then does the exact oppositeOn Wednesday, while families across five states were being warned to stay out of the extreme heat bearing down on Australia, the Albanese government approved the largest coalmine expansion in New South Wales history.Hunter Valley Operations (HVO) has been cutting coal out of the Hunter since 1949. Now it has permission to keep cutting until 2045. Almost a century of",
+      "summary": {
+        "phenomenon": "Amid severe heatwave warnings across five Australian states, the Albanese government approved the expansion of the Hunter Valley Operations (HVO) coal mine, the largest in New South Wales history.",
+        "cause": "The Australian government granted an extension for the mining project, contradicting its stated climate action commitments.",
+        "outlook": "Coal extraction at the facility, which has been active since 1949, is slated to continue until 2045, spanning nearly a full century."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Coal mine",
+        "Climate change",
+        "Australian government",
+        "Heatwave",
+        "Mine expansion"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Australia deserves better than a government that says it wants to be part of the climate solution – and then does the exact oppositeOn Wednesday, while families across five states were being warned to stay out of the extreme heat bearing down on Australia, the Albanese government approved the largest coalmine expansion in New South Wales history.Hunter Valley Operations (HVO) has been cutting coal out of the Hunter since 1949. Now it has permission to keep cutting until 2045. Almost a century of"
+    },
+    {
+      "id": "124",
+      "title": "A guide to the Guardian’s 2026 charity appeal partners",
+      "original_title": null,
+      "url": "https://www.theguardian.com/society/2026/dec/04/guide-guardian-2026-charity-appeal-partners",
+      "source": "guardian_climate",
+      "published_at": "2026-12-04T15:00:01",
+      "description": "This year, the Guardian is supporting charities helping local communities respond to extreme weather and climate breakdown – flood, fire and drought – in some of the world’s poorest countriesDonate to the charity appeal hereOne of the world’s leading humanitarian organisations, Care International was founded after the second world war by a group of like-minded, concerned citizens who came together to create the world’s first Care packages, delivering food to people across war-torn Europe. Contin",
+      "summary": {
+        "phenomenon": "Through its 2026 charity appeal, The Guardian is highlighting organizations supporting vulnerable communities in the world's poorest nations as they confront extreme weather and climate breakdown, such as floods, wildfires, and droughts.",
+        "cause": "The world's least developed countries are suffering severe devastation from extreme weather anomalies and climate breakdown.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "neutral",
+      "keywords": [],
+      "language": "en",
+      "category": "international",
+      "original_description": "This year, the Guardian is supporting charities helping local communities respond to extreme weather and climate breakdown – flood, fire and drought – in some of the world’s poorest countriesDonate to the charity appeal hereOne of the world’s leading humanitarian organisations, Care International was founded after the second world war by a group of like-minded, concerned citizens who came together to create the world’s first Care packages, delivering food to people across war-torn Europe. Contin"
+    },
+    {
+      "id": "125",
+      "title": "기후 위기가 전 세계 사람들의 삶을 파괴하고 있습니다. 변화를 만드는 데 힘을 보태주세요",
+      "original_title": "The climate crisis is devastating lives across the world. Help us make a difference",
+      "url": "https://www.theguardian.com/society/2026/dec/04/climate-crisis-charity-appeal-2026",
+      "source": "guardian_climate",
+      "published_at": "2026-12-04T12:00:52",
+      "description": "The Guardian’s 2026 charity appeal is supporting people in some of the countries worst affected by extreme weatherDonate to the 2026 Guardian charity appeal hereTerrifying glacial collapse in Nepal. Famine stalking villages across the central band of Africa. Fire ravaging the Amazon rainforests. Floods destroying coastlines and mountain valleys, from Bangladesh to the South Pacific. Lives lost, livelihoods ruined, nature spoiled.These warnings could not be clearer. Continue reading...",
+      "summary": {
+        "phenomenon": "Destruction driven by extreme weather and the climate crisis is unfolding across the globe, including glacial collapse in Nepal, famine across central Africa, fires in the Amazon, and widespread flooding from Bangladesh to the South Pacific.",
+        "cause": "The intensifying global climate crisis and the escalation of extreme weather events.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate crisis",
+        "Extreme weather",
+        "Natural disaster",
+        "Charity appeal",
+        "Disaster relief"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "The Guardian’s 2026 charity appeal is supporting people in some of the countries worst affected by extreme weatherDonate to the 2026 Guardian charity appeal hereTerrifying glacial collapse in Nepal. Famine stalking villages across the central band of Africa. Fire ravaging the Amazon rainforests. Floods destroying coastlines and mountain valleys, from Bangladesh to the South Pacific. Lives lost, livelihoods ruined, nature spoiled.These warnings could not be clearer. Continue reading..."
+    },
+    {
+      "id": "126",
+      "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
+      "original_title": null,
+      "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification",
+      "source": "carbonbrief",
+      "published_at": "2026-12-04T15:13:18",
+      "description": "The ongoing Hormuz crisis has triggered the “largest energy shock in history”, according to the International Energy Agency (IEA). Dr… The post IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification appeared first on Carbon Brief.",
+      "summary": {
+        "phenomenon": "According to the International Energy Agency (IEA), the ongoing Strait of Hormuz crisis has triggered the largest energy shock in history.",
+        "cause": "Persistent geopolitical tensions and crisis conditions surrounding the Strait of Hormuz.",
+        "outlook": "The IEA projects that this energy shock is rapidly accelerating ('turbocharging') global electrification."
+      },
+      "sentiment": "neutral",
+      "keywords": [],
+      "language": "en",
+      "category": "international",
+      "original_description": "The ongoing Hormuz crisis has triggered the “largest energy shock in history”, according to the International Energy Agency (IEA). Dr… The post IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification appeared first on Carbon Brief."
+    }
+  ],
+  "summary": {
+    "total_count": 126,
+    "domestic_count": 85,
+    "international_count": 41,
+    "top_keywords": [
+      "Climate Change",
+      "Carbon Neutrality",
+      "CDP",
+      "Greenhouse Gas Reduction",
+      "Renewable Energy"
+    ],
+    "sentiment_breakdown": {
+      "positive": 71,
+      "negative": 37,
+      "neutral": 15
+    },
+    "original_top_keywords": [
+      "기후변화",
+      "탄소중립",
+      "CDP",
+      "온실가스 감축",
+      "재생에너지"
+    ]
+  },
+  "period": "morning",
+  "period_label": "오전",
+  "language": "en"
+}
