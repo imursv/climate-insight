@@ -1,6 +1,6 @@
 {
   "language": "en",
-  "last_updated": "2026-12-03T22:17:17.073210",
+  "last_updated": "2026-12-04T11:52:18.202175",
   "available_dates": [
     "2026-12-04",
     "2026-12-03",
@@ -4114,6 +4114,11 @@
         "period": "morning",
         "file": "2026-12-04-morning.json",
         "period_label": "Morning"
+      },
+      {
+        "period": "afternoon",
+        "file": "2026-12-04-afternoon.json",
+        "period_label": "Afternoon"
       }
     ],
     "2026-09-12": [
@@ -4466,6 +4471,6 @@
       }
     ]
   },
-  "latest": "2026-12-04-morning",
-  "total_briefings": 681
+  "latest": "2026-12-04-afternoon",
+  "total_briefings": 682
 }
