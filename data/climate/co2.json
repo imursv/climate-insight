@@ -3,11 +3,11 @@
   "source": "NOAA_GML",
   "location": "Mauna Loa Observatory, Hawaii",
   "source_url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_daily_mlo.csv",
-  "collected_at": "2026-12-05T04:09:17.871967",
+  "collected_at": "2026-12-05T16:45:48.147186",
   "unit": "ppm",
   "latest_daily": {
-    "date": "2026-12-03",
-    "co2_ppm": 430.63
+    "date": "2026-12-04",
+    "co2_ppm": 429.56
   },
   "latest_monthly": {
     "year": 2026,
@@ -15,10 +15,6 @@
     "co2_ppm": 424.68
   },
   "daily_data": [
-    {
-      "date": "2026-10-29",
-      "co2_ppm": 427.22
-    },
     {
       "date": "2026-10-31",
       "co2_ppm": 427.9
@@ -134,6 +130,10 @@
     {
       "date": "2026-12-03",
       "co2_ppm": 430.63
+    },
+    {
+      "date": "2026-12-04",
+      "co2_ppm": 429.56
     }
   ],
   "monthly_data": [
