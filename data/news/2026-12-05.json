@@ -1,16 +1,16 @@
 {
   "date": "2026-12-05",
   "metadata": {
-    "collected_at": "2026-12-04T16:50:34.276263",
-    "total_articles": 126,
+    "collected_at": "2026-12-05T04:14:50.516165",
+    "total_articles": 153,
     "sources": {
-      "korean": 85,
-      "international": 41
+      "korean": 93,
+      "international": 60
     },
     "sentiment_distribution": {
-      "positive": 71,
-      "negative": 37,
-      "neutral": 15
+      "positive": 77,
+      "negative": 46,
+      "neutral": 27
     }
   },
   "articles": [
@@ -3343,6 +3343,749 @@
       "translation": null,
       "sentiment": null,
       "keywords": null
+    },
+    {
+      "id": "830c196a9574bcf1",
+      "title": "[기후의 역습(253)] 유럽 덮친 이상기후의 청구서…올해 159조원, 2030년 432조원 - 포커스온경제",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1US2tVb1ExTHdBRzhENXB6S0szZFNvaFBzRVpYbDE5d1pJZHVxX25FWk1yWmZEQndTeGtvYjVKVmZUR0JTejZzaDlhdW5scTJnbmt3dnpURzN1SldEaEln?oc=5",
+      "summary": null,
+      "source": "google_climate_ko",
+      "language": "ko",
+      "published_at": "2026-12-05T00:32:08",
+      "collected_at": "2026-12-05T04:09:15.491588",
+      "keywords_matched": [
+        "이상기후"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "negative"
+      },
+      "keywords": {
+        "keywords": [
+          "이상기후",
+          "유럽",
+          "경제적 피해",
+          "기후위기",
+          "피해 비용"
+        ]
+      }
+    },
+    {
+      "id": "d1bed2a8939cdc0a",
+      "title": "경기 탄소중립 도민추진단, 기후행동 기회소득 앱 폐지 결정에 반발 - 광역행정신문",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA4QmU3b3dMTWdyVEs4QU8zdy1QUXlFMmJwY1hYT3hldzM1QTZGZUNQQkJtVnZsQjMtcm03RU90UnF0ME14?oc=5",
+      "summary": null,
+      "source": "google_carbon_ko",
+      "language": "ko",
+      "published_at": "2026-12-05T02:49:00",
+      "collected_at": "2026-12-05T04:09:15.536132",
+      "keywords_matched": [
+        "탄소중립"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "neutral"
+      },
+      "keywords": {
+        "keywords": [
+          "탄소중립",
+          "기후행동 기회소득",
+          "도민추진단",
+          "앱 폐지",
+          "반발"
+        ]
+      }
+    },
+    {
+      "id": "314fa87c930bc636",
+      "title": "학교급식 잔반 26.4% 줄였다…탄소중립 실천 전국 대상 - 호남교육신문",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMRmFRYlF5bV9hdGZjWEx3Y2I2TUtsVUVKYm0zMGR3LUtwRXYwcU10WWNBZGtDM29TWEp0V0hRYVNsdnIyS0JqWFlYandONHFxdWZqaGlkYUlnUjQ2NzNWUDlhRHpYZFpJalhxNQ?oc=5",
+      "summary": null,
+      "source": "google_carbon_ko",
+      "language": "ko",
+      "published_at": "2026-12-05T01:14:36",
+      "collected_at": "2026-12-05T04:09:15.536150",
+      "keywords_matched": [
+        "탄소중립"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "학교급식",
+          "잔반 감축",
+          "탄소중립",
+          "전국 대상",
+          "실천"
+        ]
+      }
+    },
+    {
+      "id": "0c884ad07e5e2e5d",
+      "title": "전남광주교육청-한국에너지공대-기업재생에너지재단, ‘탄소중립 실현’ 업무협약 - 뉴스N연합",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5RRFlOQXpIMTdTVmphQUZSRndWQXRmc0ZzVnAwVFFVMHNsU2NoOFVRRG1tNUJrTzRpeVBQdHlRem1FNVpNRUFnNG1R?oc=5",
+      "summary": null,
+      "source": "google_carbon_ko",
+      "language": "ko",
+      "published_at": "2026-12-04T19:29:14",
+      "collected_at": "2026-12-05T04:09:15.536727",
+      "keywords_matched": [
+        "탄소중립",
+        "재생에너지"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "탄소중립",
+          "업무협약",
+          "전남광주교육청",
+          "한국에너지공대",
+          "기업재생에너지재단"
+        ]
+      }
+    },
+    {
+      "id": "9d0d9422f4e92657",
+      "title": "전남광주 남구, 내년 온실가스 1만 3,542톤 줄인다 - 호남타임즈",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1djZ1NzdxWkxyUktZSGtoU1Btdm9adUlCV25CMFEwbG00Y2hyVnZSNWRpSnN1a2U3NmhIZEQxZlZ4QWROQ003V3lYT3pyWkxnVm9Qeks3NTA5c2Nnbkh5S1NBWHR5R3hnZ0JrUg?oc=5",
+      "summary": null,
+      "source": "google_carbon_ko",
+      "language": "ko",
+      "published_at": "2026-12-04T16:01:21",
+      "collected_at": "2026-12-05T04:09:15.536751",
+      "keywords_matched": [
+        "온실가스"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "광주 남구",
+          "온실가스",
+          "온실가스 감축",
+          "탄소중립",
+          "기후변화 대응"
+        ]
+      }
+    },
+    {
+      "id": "2936a00d4be206ae",
+      "title": "국회 기본소득 연구포럼, ‘재생에너지 이익공유제의 현주소와 과제’ 국회토론회 개최 - 뉴스데일리",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51ZzR0UE9waWc5LTRsY2FpMUNHM2tvcDV6SVBNLVBwQk56NEs2VXlPVWI5NUlPZDVHbzQxNTlSeGR4V2Z3UF9JMkdxeGxyT1VUVUw3b3ppMEZfTmg2OXotWklHSEZkLXdKdXJj?oc=5",
+      "summary": null,
+      "source": "google_energy_ko",
+      "language": "ko",
+      "published_at": "2026-12-05T03:41:43",
+      "collected_at": "2026-12-05T04:09:15.612919",
+      "keywords_matched": [
+        "재생에너지"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "neutral"
+      },
+      "keywords": {
+        "keywords": [
+          "국회",
+          "기본소득 연구포럼",
+          "재생에너지",
+          "이익공유제",
+          "토론회"
+        ]
+      }
+    },
+    {
+      "id": "5fc6ecf9f98e4abc",
+      "title": "라이트소스 bp, 글로벌 헬스케어 기업 헤일리온과 스페인 태양광 가상 전력구매계약 2건 체결 - www.2news.co.kr",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xNUU2MDVvRU1wNHpEVWNIVjZjRm8yWDZSa0dHaWNTS3ljWVJvRlRfU04wU2hDS0xFbG9WaENnMHcxSmhFRkVYLUE1NTNpWUlYUHRJVWRJSTFKU2NCaWZ2ZWpJckJpcHF2?oc=5",
+      "summary": null,
+      "source": "google_energy_ko",
+      "language": "ko",
+      "published_at": "2026-12-04T22:02:42",
+      "collected_at": "2026-12-05T04:09:15.613294",
+      "keywords_matched": [
+        "태양광"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "라이트소스 bp",
+          "헤일리온",
+          "태양광",
+          "가상 전력구매계약",
+          "스페인"
+        ]
+      }
+    },
+    {
+      "id": "a15117a43ef969c2",
+      "title": "베트남의 재생에너지 여정 (1부) - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWc1B0d3FvZE5VY0xrOEo1U3l3bUFHbHJ0b2lGQmNnLTFXSGc3T2NMYWdLV1BYOGhGZnBTQkFCLVQ0X2VVckN0STRMYVlRY1B6VFpFRDk1SFYtd3hqS3pNSFVzMnhNbFplZC1ZT095OXNHeFEyLTllMk1B?oc=5",
+      "summary": null,
+      "source": "google_energy_ko",
+      "language": "ko",
+      "published_at": "2026-12-04T19:23:35",
+      "collected_at": "2026-12-05T04:09:15.613348",
+      "keywords_matched": [
+        "재생에너지"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "neutral"
+      },
+      "keywords": {
+        "keywords": [
+          "베트남",
+          "재생에너지",
+          "에너지 전환",
+          "친환경",
+          "기후변화"
+        ]
+      }
+    },
+    {
+      "id": "8045ad7993415750",
+      "title": "'Super' El Niño, climate change rob Twin Cities of a massive snow storm - Bring Me The News",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc2xTZEtLdVJEWWFDdmxjUEpFOU9WRzA1aV9oejdCd2xuZDM3SUtkZVRRWWVTck9lX1dxTVNoY3FpODhYM2dvMkh4TEpNWFVVRDliMklZeEFnLWUwd0M5UDZ5RExvZGU5a2NxMC1Da3RWakxsejFhVG9rM1J3UGlzR1ZVUXY0RHlBLWJ2M1IwRVoyclVBbXUzdUgxcFRLR0ttSU5WZUo5UGJ2WXo0X1JHYy12SQ?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-04T18:39:58",
+      "collected_at": "2026-12-05T04:09:17.198212",
+      "keywords_matched": [
+        "climate change"
+      ],
+      "translation": {
+        "title_ko": "'슈퍼' 엘니뇨와 기후변화, 트윈시티의 기록적인 폭설 앗아가 - Bring Me The News"
+      },
+      "sentiment": {
+        "sentiment": "negative"
+      },
+      "keywords": {
+        "keywords": [
+          "슈퍼 엘니뇨",
+          "기후변화",
+          "폭설",
+          "트윈시티",
+          "이상기후"
+        ]
+      }
+    },
+    {
+      "id": "a79a0efdd8fedac2",
+      "title": "Climate change made this historic El Niño 6 times more likely, studies show - AccuWeather",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnZhZThzZ2tneVdPOWtuejJueTNmZmU0YWZFa0gwQi1ha19yM0xVdzVsV2F6THdOaTByRmdmRGpoY0daWEZHZlVwMjFwNUZYdzE2ZWlCU1hDVWVXSHdJS0ExcWFFRm5DVzRicnp3dV8tY1dpR0pjV19NS2t1VHBiM1owbXpvX1BUZUJ2dzM0VHk1WWJidWxieTBoNVRTVHJMay1SM0Y1MEROTFlFSzJMVXBPZ2xfeXNmcU9KYk0yS0xMNDVR?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-04T15:53:22",
+      "collected_at": "2026-12-05T04:09:17.198281",
+      "keywords_matched": [
+        "climate change"
+      ],
+      "translation": {
+        "title_ko": "기후변화로 역사적 엘니뇨 발생 가능성 6배 높아져, 연구 결과 발표 - 아큐웨더"
+      },
+      "sentiment": {
+        "sentiment": "negative"
+      },
+      "keywords": {
+        "keywords": [
+          "기후변화",
+          "엘니뇨",
+          "지구온난화",
+          "발생가능성",
+          "이상기후"
+        ]
+      }
+    },
+    {
+      "id": "f930f05674d23c07",
+      "title": "Researchers examine effects of climate change on Sitka tide pools - KCAW",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMUwzTnFmM3RHLThBeXlPMFZFWjdnZDVqbXFVUG8tWVVhNFRPSVVkckZOUkJFMXRaWkRXYjRrY0JEb2twUzk5X1FpOTRDNFhrbUs1SUJSd1ZwMTRRQmRya29UcUwtMzl6ZEJWdEtoZ3pnUUxkdW5HVF9yRmlQVHFuaTk3REFoUmlKRXcwQWRHdlF2UnRGNVdJRnJGb1JtUUk?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-05T02:36:38",
+      "collected_at": "2026-12-05T04:09:17.198297",
+      "keywords_matched": [
+        "climate change"
+      ],
+      "translation": {
+        "title_ko": "연구진, 기후변화가 싯카 조수 웅덩이에 미치는 영향 조사 - KCAW"
+      },
+      "sentiment": {
+        "sentiment": "neutral"
+      },
+      "keywords": {
+        "keywords": [
+          "기후변화",
+          "조수 웅덩이",
+          "싯카",
+          "해양 생태계",
+          "환경 연구"
+        ]
+      }
+    },
+    {
+      "id": "75c05412e3003a79",
+      "title": "Letter | Climate change is affecting Wisconsin - The Capital Times",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMlJuZGlUTV9HX0J6cHlIR0ppdzlVWXZuODhyN0x3M2lqbXd2QkQ4d3NjTE1adktGenNTMVdVaFNybEt5RFNLdjVRM1hTd2lETDNqamF3WDBXVUNZRUU3dlYySWJ6a3NwTm5XOG1aTlRBUTJJZUpOb1N4R0JjcUhod3VKTWtIY0dMZEhiTkZBZDJYWHNmdEJ1Ri1qSmc1NjM3Nmp4UU8xcWdwNXNzNWluRmZtbXQ1c0hqNi1ScVkybEZiN2ZVd1ZjcDNXUWpucndoQXlaV2hIek1wNHFFWEE?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-04T20:00:00",
+      "collected_at": "2026-12-05T04:09:17.198313",
+      "keywords_matched": [
+        "climate change"
+      ],
+      "translation": {
+        "title_ko": "기고 | 기후변화가 위스콘신에 영향을 미치고 있다 - 더 캐피털 타임스"
+      },
+      "sentiment": {
+        "sentiment": "negative"
+      },
+      "keywords": {
+        "keywords": [
+          "기후변화",
+          "위스콘신",
+          "환경영향",
+          "독자기고",
+          "기후위기"
+        ]
+      }
+    },
+    {
+      "id": "b9a760a08daaa439",
+      "title": "Record El Niño and climate change may be linked to numerous sick, dead pelicans across Oregon - KGW",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNVYtaEdmakFZQ19PbWRhclM1ekIwNUFobEtnbGlWME8wOG1uZFF3cGtuUjBwbVE3WUhoWElFaFZqWkYxYlcxU1JfVnNBTG1hbHhQR3B1aWZZOGdYODJBVi1reVF2ZTJrblM0UmZYek9TOFRTTnJ2RHV3SmJ2OVZ6THFRU19ibnVYcVJQbnZ0cFlER0RoZkFxVG5id0QwMUgxRG5aWEthNndadmZMSF80VkJGQVFVRHo5Z1RObWc5NVhrR0k5SkN0VFhFazFLbWs3QXJ3MWxybVNyVl9KZHZCblZETzdwRFBvODRlZjlzbUJRMGQ5Vlhv?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-05T03:11:00",
+      "collected_at": "2026-12-05T04:09:17.198331",
+      "keywords_matched": [
+        "climate change"
+      ],
+      "translation": {
+        "title_ko": "기록적인 엘니뇨와 기후변화, 오리건주 전역의 수많은 펠리컨 질병 및 폐사와 연관 가능성 - KGW"
+      },
+      "sentiment": {
+        "sentiment": "negative"
+      },
+      "keywords": {
+        "keywords": [
+          "엘니뇨",
+          "기후변화",
+          "펠리컨",
+          "오리건",
+          "야생동물 폐사"
+        ]
+      }
+    },
+    {
+      "id": "1a8e7b92cee85176",
+      "title": "King tides and climate change - 13newsnow.com",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPclBFTzFuWXpGQ3NSMGdIcGZsTU83a3cwbjNtTUxVQmlENkdlX1UySENEX3g3MHJKWkpnVVF4ZmxQWjEtVFhXWi11Ty01Y25YX0syeGtwWXpWZU5BMTV1aThFZ2tpU0lQVzFBbGJPMElLM1E1UkI0VHE5SWhEMWlzUmZpZ0QwaW1fQWI0UU1YNGdEOGE2dkxJdGtWczBLbTBrTGdYejNiSDBERjRHMlkxbXBYZ3Z0RmpWdUFYQlUzVVBadUk?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-04T21:43:00",
+      "collected_at": "2026-12-05T04:09:17.198345",
+      "keywords_matched": [
+        "climate change"
+      ],
+      "translation": {
+        "title_ko": "킹타이드와 기후변화 - 13newsnow.com"
+      },
+      "sentiment": {
+        "sentiment": "neutral"
+      },
+      "keywords": {
+        "keywords": [
+          "킹타이드",
+          "기후변화",
+          "해수면 상승",
+          "해안 침수",
+          "조석"
+        ]
+      }
+    },
+    {
+      "id": "98df22b361310988",
+      "title": "Garment workers in Cambodia are feeling the heat from climate change—fashion brands soon will too - Phys.org",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZUI5d2VXUU9iSmd1MUs5a3l3dndmMFZRRnVkTlpmOTJIS01JV2hyd3ljclBRdGlNOE1lblRqYUhoUmV2dTFBbXJZUEY2MVdMRUZuM001OUhFZXZkQlBIb2RuRkhaajJpOERodFNwbE5kYkFwdHZUMGYzbFdmYWh3eQ?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-04T21:40:02",
+      "collected_at": "2026-12-05T04:09:17.198389",
+      "keywords_matched": [
+        "climate change"
+      ],
+      "translation": {
+        "title_ko": "캄보디아 의류 노동자들, 기후변화의 열기 체감… 곧 패션 브랜드도 직면할 것"
+      },
+      "sentiment": {
+        "sentiment": "negative"
+      },
+      "keywords": {
+        "keywords": [
+          "기후변화",
+          "캄보디아",
+          "의류 노동자",
+          "패션 브랜드",
+          "폭염"
+        ]
+      }
+    },
+    {
+      "id": "08b6301f7ce81876",
+      "title": "Central Illinois could see a warmer winter as El Niño and climate change converge - CU-CitizenAccess.org",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObzUwM3VHTmFNR3BQVmFRWWFkaDU0UTRaUV9wZTh5WC01eVFDZ1pRRXRnZTRLZFJPZzd3Yl9aOUdQNlRPQU1fdE5lUHEzbWlURHFGMzNxbE9FaUc2Q0lFWlBONWtZb1JCY0htdDVoT2FBRVBSTUd2U0N4ZW84UkNQSFZTalhwUE56N0ZQOUZfN3JBNGl6a0M2ZGlKV1h0SjlPNHg5UFVUZjI3dkU0eGFtWjBaeVR1WjhzRjFV?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-04T19:00:44",
+      "collected_at": "2026-12-05T04:09:17.198435",
+      "keywords_matched": [
+        "climate change"
+      ],
+      "translation": {
+        "title_ko": "엘니뇨와 기후변화 결합으로 일리노이 중부, 더 따뜻한 겨울 맞을 수도 - CU-CitizenAccess.org"
+      },
+      "sentiment": {
+        "sentiment": "neutral"
+      },
+      "keywords": {
+        "keywords": [
+          "엘니뇨",
+          "기후변화",
+          "따뜻한 겨울",
+          "일리노이",
+          "기상전망"
+        ]
+      }
+    },
+    {
+      "id": "caef553ddc1e05f6",
+      "title": "Facts get in the way of climate change doomers — but they don’t care - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNX3dQdHIzcVM3NUVqWEQwVW1BVndvQmVnbmY3RHJ0X202b29aMzZDVktZTGpmM2UzcmNXR2ZadjlwaEd4aFpkTGM1Y0h3MDA3YldLQVNKSFpQUnRsanRILXlSXy11QTBuT29ONUlTdTVTbVE1bWk0bUdFMUpzc01IZk9xS0o1Z1QzZVlOSnRfMkdHaWhYX1BRWUFLemdyUzAxT0R5UXdPcw?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-04T18:15:00",
+      "collected_at": "2026-12-05T04:09:17.198504",
+      "keywords_matched": [
+        "climate change"
+      ],
+      "translation": {
+        "title_ko": "기후변화 종말론자들의 발목을 잡는 사실들 — 하지만 그들은 개의치 않는다"
+      },
+      "sentiment": {
+        "sentiment": "neutral"
+      },
+      "keywords": {
+        "keywords": [
+          "기후변화",
+          "종말론자",
+          "기후 비관론",
+          "사실",
+          "환경 논쟁"
+        ]
+      }
+    },
+    {
+      "id": "80d5f0f8c050b9aa",
+      "title": "In ‘Precipice,’ a Canadian town feels the impact of climate change - Gay City News",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE45R0FudFo5RkJMaW1NOVhRVmx2a1lJamtscjM3VUJMbUdBYzQweXN0NlJqVTZ5U3pGWEVxRUY4UFJmZ0diNEdPdnZsTlVNbkIzZ2l0MWhRSkF6VV9JTHo3dHJ4WThHbkI0cEpRb1FJRm5ibk1WM0RucWln?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-04T22:47:49",
+      "collected_at": "2026-12-05T04:09:17.198554",
+      "keywords_matched": [
+        "climate change"
+      ],
+      "translation": {
+        "title_ko": "'프리시피스'에서 기후변화의 영향을 체감하는 캐나다의 한 마을 - 게이 시티 뉴스"
+      },
+      "sentiment": {
+        "sentiment": "negative"
+      },
+      "keywords": {
+        "keywords": [
+          "기후변화",
+          "캐나다",
+          "기후 영향",
+          "프리시피스",
+          "환경 위기"
+        ]
+      }
+    },
+    {
+      "id": "1bf8128df4a356e3",
+      "title": "Nexus Seminar Series N.75 - Building Change: Promoting Community Resilience Through Sustainability, Health, and Entrepreneurship in the Built Environment - UNU | United Nations University",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTVR5Ym9GMnppSXMyVERMREI3SE1wU2p5TzFDcFpBV25vejFKMzdsWmZpdzd4RU0zOGZOTWZCd0VwdWRCXzdaQkR3LXVZX0ZlTy1wc2hRYV9uazdsZzc0YnE4TDA2UkdFbGRvMHJtQXJBY0c0S21mUUx2N1hTTjZaMkk3SEJOWm1rOXVCamlfYVF0cFdxemFDZUNSaVNKNGh1Mm9ma05jLTlrN0NUY3FN?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-04T19:56:10",
+      "collected_at": "2026-12-05T04:09:17.198586",
+      "keywords_matched": [
+        "sustainability"
+      ],
+      "translation": {
+        "title_ko": "넥서스 세미나 시리즈 제75회 - 변화 구축: 건축 환경에서의 지속가능성, 건강 및 기업가정신을 통한 지역사회 회복탄력성 증진 - 유엔대학교"
+      },
+      "sentiment": {
+        "sentiment": "neutral"
+      },
+      "keywords": {
+        "keywords": [
+          "지역사회 회복탄력성",
+          "지속가능성",
+          "건축 환경",
+          "기업가정신",
+          "유엔대학교"
+        ]
+      }
+    },
+    {
+      "id": "2fa391048afc4136",
+      "title": "UConn@COP31: Student Insights and Experiences - UConn Today",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMEhELWRjZE1PRkQyQnZLUU44Rms4eUtoVzZydWh2TjNGVUNKLWhrbFZLNHBPbmdUalYyRHlJNXl4SXZzSGRmcEU0RmZJLVBZMzJkcTVlTy1zUU9qZ2NMUkVNUVlNc1ZtRkNRUkFZaEVlYzRYS1RqckMzWC1nM1VuNEh3?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-04T20:11:27",
+      "collected_at": "2026-12-05T04:09:17.198688",
+      "keywords_matched": [
+        "COP"
+      ],
+      "translation": {
+        "title_ko": "UConn@COP31: 학생들의 통찰과 경험 - 유콘 투데이"
+      },
+      "sentiment": {
+        "sentiment": "neutral"
+      },
+      "keywords": {
+        "keywords": [
+          "UConn",
+          "COP31",
+          "기후변화총회",
+          "학생경험",
+          "인사이트"
+        ]
+      }
+    },
+    {
+      "id": "35d95113904d4abe",
+      "title": "After COP31, what if the most powerful climate action tool is people? (commentary) - news - Mongabay",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbDZpS29FYUd1YVR4bVRFSXlFRXM4eWhhZzE0TlhqV2tFS1RrX2IxUUZxY014SGZOTHdiQkZBdEpBUkp0cVUzRk40eXZJaHJlSXVocVZUUnNONEp1bGtXQ0YtVHc1dFpiT08yQjFjeTNTcnFKSUhFVnBOUm9mUUlWZ0Y2U2JsdjBQLW5YbjM4LXZDMVRrWG04bXlSVHpRelZEME1kZkNLUkQ5bnZFbS1IVzU2VdIBuAFBVV95cUxNOVdfOVhUWWRQZmJEanA5TGVpTmJfamRTWkVBVDdPN3VVQ2NQSXA0WFdDWXg2dzRURW5adF9uM0Z1YVowSFVYZ3BNN01OWFFXV2RLSnNiVF9QTmdmRnpFRTFwUTQ0Y2tIQ3JBMGE2UUpZWWxFV1Z4QmlIbmRFSE1hLThJVWpVbXlXMDUyeVltS0dyaVJ2TXNlQ2dSaUN6RUpmaGNhWVUxMElxS2VPT1VlaU02VG1DS0p0?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-04T19:52:32",
+      "collected_at": "2026-12-05T04:09:17.198821",
+      "keywords_matched": [
+        "climate action",
+        "COP"
+      ],
+      "translation": {
+        "title_ko": "COP31 이후, 가장 강력한 기후행동 도구가 사람이라면? (논평) - 몽가베이 뉴스"
+      },
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "COP31",
+          "기후행동",
+          "시민참여",
+          "기후변화",
+          "환경논평"
+        ]
+      }
+    },
+    {
+      "id": "626d20956ab8b6af",
+      "title": "In photos: Climate change in photos: extreme weather events of 2026 - All Photos - UPI.com",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPczFsSk5uQXRNV1ZWTEdUeHJncENSekFRV2ZnOVF0TzFTdnR0YXI2R2NoRHl6amlzdVJ0eWRPaVlPd25mTE1HTTU1UXk5M2stSDh4eFg3X3FvVTdLQkVMa0ZWOUU2MTR6bEgzcXRBMGE3clNCWWhDMW9KQWhIMS02Z2V2dkp4alFPUndUYkxOVnFjYTZGVUp5cUFpTXkwalgxRjdCQW9ZRQ?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-04T16:53:00",
+      "collected_at": "2026-12-05T04:09:17.198934",
+      "keywords_matched": [
+        "climate change",
+        "extreme weather"
+      ],
+      "translation": {
+        "title_ko": "사진으로 보는 기후 변화: 2026년의 기상이변"
+      },
+      "sentiment": {
+        "sentiment": "negative"
+      },
+      "keywords": {
+        "keywords": [
+          "기후변화",
+          "기상이변",
+          "자연재해",
+          "보도사진",
+          "환경위기"
+        ]
+      }
+    },
+    {
+      "id": "d26fbffce3d63d8a",
+      "title": "Carney Says Canada Will Miss Environmental Goals As Climate Change Worsens - HuffPost",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSGRseTM4YzNCSzBJYm1BWWw5eUxXWWVkNUE3czhqc3B4ald1M2Z3djVYN0ZyTEU0ZGdieXNRdnNJZlQ0eWlyeXhhRlhvNzBuS08tYmVvSmkzSXc4TnE4aVhlM3lLSzFBOW5KRll1anpBT1VPSUswTC0tQWd6ZWYxQ1RDNHhoZDVsYkduaXpfLTJzalpQNk5hWDlSSHBxY25nTzJTSWdFUzVLQdIBrwFBVV95cUxPSmtHLU5DdF85dl9kOFEzN3dCQ2N0WGRjS1lHNzJrOVAyWnJlNXVlT29ZVG5SdUhvYWI3MGZTZXVxeXRsR2pyN0Y4UDZBYmxLdGpHS1VDY1V6S1hzYVdQN3htZi1rN3VUTVVfa0RHeUdVNC1OLVBMVTlrblFRWkhtUEN5a1poUndsN3MzTDE1eHBDTklzemMwM0dMNlY3MVVKTldGZ3B4QWNzemZYS2JJ?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-04T13:23:54",
+      "collected_at": "2026-12-05T04:09:17.199006",
+      "keywords_matched": [
+        "climate change"
+      ],
+      "translation": {
+        "title_ko": "카니 \"기후변화 악화 속 캐나다, 환경 목표 달성 실패할 것\" - 허프포스트"
+      },
+      "sentiment": {
+        "sentiment": "negative"
+      },
+      "keywords": {
+        "keywords": [
+          "캐나다",
+          "기후변화",
+          "환경 목표",
+          "마크 카니",
+          "기후 위기"
+        ]
+      }
+    },
+    {
+      "id": "874a86052ba464c8",
+      "title": "Wellesley Service League Men's Group speaker—\"Protecting Wellesley from the Impacts of Climate Change\" - The Swellesley Report",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWXMxVHVjUjdkUDJ6ZWxNSkhLcVlkNHdrQUJGYllCTGZEWDNQX040WnppV0RlRTJveE1aRzRJY0djVlJxSnJ4dTlRckZfMldCbjdUbDEtNDlKcXQ4ZnpGSldUbVV4YTY5Y1BFcmxneVFzaXNyS2tQYUE1TnlmQjRFN082VWZ5SEdLTElKSGwtZmZpREJDMGFGQlBSNEJBNVlhSFZZS0poOE9IRENnejctT2l6cEIteHVQSGtpanRZY0dNOUgzWGtTVm1uXzd2aXppbUV4NjQ1OA?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-04T21:04:33",
+      "collected_at": "2026-12-05T04:09:17.199027",
+      "keywords_matched": [
+        "climate change"
+      ],
+      "translation": {
+        "title_ko": "웰즐리 서비스 리그 남성 그룹 연사 — \"기후변화의 영향으로부터 웰즐리 보호하기\" - 더 스웰즐리 리포트"
+      },
+      "sentiment": {
+        "sentiment": "neutral"
+      },
+      "keywords": {
+        "keywords": [
+          "웰즐리",
+          "기후변화",
+          "기후변화 영향",
+          "기후 보호",
+          "지역사회 강연"
+        ]
+      }
+    },
+    {
+      "id": "e35e81c3ec3490ad",
+      "title": "BREAKING NEWS: Japan, Tonga agree to push security, climate change cooperation - Japan Wire by Kyodo News",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wLTJHYmxSc1U0YjhmWndVdGRZMnJDbHhlQ0tOVFNmT3A3dGFrRjhGQUJBR2p3WXE1WVdEbWo4b204SGhOVEtHZF9KdzVNYTkweTFvdFdOcGtxdw?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-05T01:55:25",
+      "collected_at": "2026-12-05T04:09:17.199053",
+      "keywords_matched": [
+        "climate change"
+      ],
+      "translation": {
+        "title_ko": "[속보] 일본·통가, 안보 및 기후변화 협력 추진 합의 - 교도통신 재팬 와이어"
+      },
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "일본",
+          "통가",
+          "기후변화",
+          "안보협력",
+          "협력합의"
+        ]
+      }
+    },
+    {
+      "id": "7fe48474184d71f9",
+      "title": "Emily Choy tracks seabirds and climate change at the top of the world - McMaster News",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQck1remxYU2s1NVUtREV4Um1EOTczVDZQM0pqRFhDcl9nVjBuVGZxNWkxZ2Y2MllrRkM4TXdjRUFVX2dTaURnd19MTWpiRFU5YXU2RW1MV0JNSHN2TjZ4Z1lteVU1MUJhbGY5bHNVWW51aHM0VjF2Y3ZzWGFVUURYZG9Dbm5ad04zZVdmbi11U2s1Q2ZMYm9rU2M0cw?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-04T20:16:52",
+      "collected_at": "2026-12-05T04:09:17.199110",
+      "keywords_matched": [
+        "climate change"
+      ],
+      "translation": {
+        "title_ko": "에밀리 초이, 세상의 꼭대기에서 바닷새와 기후변화를 추적하다 - 맥매스터 뉴스"
+      },
+      "sentiment": {
+        "sentiment": "neutral"
+      },
+      "keywords": {
+        "keywords": [
+          "에밀리 초이",
+          "바닷새",
+          "기후변화",
+          "북극",
+          "생태 추적"
+        ]
+      }
+    },
+    {
+      "id": "d0c0f4a3ccc68a0a",
+      "title": "COP31: opportunity in failure - civicus lens",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvcGY4bEFhMGhGaWVFMDZGbWZmZ1lMY1djUVJVQ3JQa1R3S2ZFOS1yWnhQMzBVQkJXSDBPMkNlbE9PNG9rXzgtejg4Z2JWajJsQURBMXJ6UmJaY01teHdCWndvdk4?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-04T19:35:13",
+      "collected_at": "2026-12-05T04:09:17.199396",
+      "keywords_matched": [
+        "COP"
+      ],
+      "translation": {
+        "title_ko": "COP31: 실패 속의 기회 - 시비쿠스 렌즈"
+      },
+      "sentiment": {
+        "sentiment": "neutral"
+      },
+      "keywords": {
+        "keywords": [
+          "COP31",
+          "기후변화",
+          "시민사회",
+          "기회",
+          "실패"
+        ]
+      }
     }
   ]
 }
