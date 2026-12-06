@@ -1,0 +1,1707 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T16:52:31.647872",
+  "briefing": {
+    "opening": "안녕하십니까. 2026년 12월 6일 오늘의 기후변화 데일리 브리핑을 시작하겠습니다.",
+    "sections": [
+      {
+        "title": "🌱 국내 주요 기업, CDP 기후 대응 평가에서 괄목할 성과 기록",
+        "content": "국내 주요 산업계가 탄소정보공개프로젝트(CDP) 기후변화 대응 평가에서 연이어 우수한 성적을 거두며 환경 경영 역량을 입증하고 있습니다 [1, 5]. 고려아연은 전년 대비 한 단계 상승한 '리더십 A-' 등급을 획득함과 동시에 수자원 관리 부문 평가에서도 두 단계 상승하는 유의미한 진전을 이뤄냈습니다 [8, 11, 28]. HD건설기계는 브라질 사업장의 RE100 달성과 더불어 CDP 기후변화 대응 평가에서 2년 연속 최고 등급인 'A'를 획득하는 쾌거를 달성했습니다 [6, 29, 64]. 이외에도 iM금융그룹, NH투자증권, 롯데칠성음료가 각각 최고 등급인 'A'를 받는 등 금융과 제조업 전반에 걸친 탄소중립 노력이 가시화되고 있습니다 [15, 16, 23].",
+        "tone": "positive"
+      },
+      {
+        "title": "⚠️ 화석연료 회귀 우려와 기후변화로 인한 극한 산불 위험 급증",
+        "content": "국내 기후 안보와 관련하여 에너지 전환 및 환경적 차원의 중대한 경고 신호가 동시에 나타났습니다. LNG 가격 상승 여파로 올해 1~9월 누적 석탄발전량이 14만 199GWh(전체의 31.3%)에 달하며 3년 만에 국내 최대 발전원 자리를 차지했고, 이로 인해 탄소배출권 부채가 3배로 폭증했습니다 [57]. 한편, KAIST 연구진은 기후변화의 직접적인 영향으로 경북 지역의 '극한 산불' 발생 가능성이 무려 10배 급증했다는 과학적 분석 결과를 발표했습니다 [21]. 이처럼 탄소 배출을 줄이지 못하는 구조적 문제와 현실화된 기후 재난 위협이 복합적인 위기를 심화시키고 있습니다 [21, 57].",
+        "tone": "urgent"
+      },
+      {
+        "title": "🌱 무공해 수소 선박 운항과 분산형 신재생에너지 확산",
+        "content": "산업 전반에서 탄소 배출을 억제하기 위한 혁신 기술 도입과 지역 차원의 에너지 전환이 가속화되고 있습니다. 세계 최초의 수소연료전지 크루즈선인 '바이킹 리브라'가 시험 운항에 돌입하며 완전 무공해 해운 시대를 향한 첫걸음을 내딛었으며 내년부터 본격 운항을 시작합니다 [56]. 지역사회에서도 인천 남동구가 일상 공간을 활용한 8.15MW 규모의 태양광발전 시설 조성을 논의하고 있으며, 아이에스동서와 한전KPS는 풍력·수소 등 재생에너지 사업으로 영역을 확장하고 있습니다 [49, 51, 54]. 아울러 LG전자는 스페인 현지에서 '스마트 그린' 프로젝트를 비롯한 기후 대응 사회공헌을 적극적으로 확대하고 있습니다 [2, 3].",
+        "tone": "positive"
+      },
+      {
+        "title": "🔴 지구 온난화에 따른 글로벌 기상이변과 건강 위협 경고",
+        "content": "지구 온난화가 가속화됨에 따라 전 세계적으로 이상 기후 현상과 새로운 건강 위협에 대한 경고가 잇따르고 있습니다. 최근 발표된 과학 연구에 따르면 기후 온난화의 여파로 전 세계 낙뢰 발생 빈도가 최대 140%까지 급증할 수 있다는 분석이 제기되었습니다 [66]. 또한 여름철 극심한 고온 현상이 인간의 비만 증가와 직접적인 상관관계를 가진다는 연구 결과가 공개되면서 기후 위기가 보건 문제로 직결되고 있음이 확인되었습니다 [69]. 미국 유타주와 애리조나주, 알래스카 사붕가 등 각지에서는 가시화된 기후 피해를 목도한 시민들의 대응 촉구가 이어지고 있으며, 케냐 음팔라 연구센터는 정책 수립을 뒷받침할 기후 과학 연구의 중요성을 재차 강조했습니다 [59, 60, 61, 68].",
+        "tone": "urgent"
+      }
+    ],
+    "closing": "산업계의 감축 성과 이면에는 여전히 석탄 의존과 극한 기상재해라는 중대한 난제가 자리하고 있습니다. 이상으로 오늘의 기후 브리핑을 마치겠습니다."
+  },
+  "articles": [
+    {
+      "id": "1",
+      "title": "고려아연, CDP 기후변화 대응 평가 'A-' 획득…전년比 한 단계 상승 - 머니투데이",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yYndWWndZZVRHeG9KbUgyMnFPWjNQdVA0SDF6bVFDU255bXNNWm41TF9tVUl1NHdwcE1LMFlmaVMxR3pUWXUwSjF3RWk5T0RrSFpVWTUyZFJ1Tzh2N2ZXeHlWVDM3S3diakVJU9IBckFVX3lxTE54aW9zNGw0dGkzX0FFeXJtclVCeHNpTzI0b1I1a2hvN2YzQVdaNzFiVW00N2Y1cDFLUU1MQlhaTkNaS2NXNkdpNzRFTzhSYlYwS0ZyTXMxNjJQS3E5U25RQkZXTkh4WTlpRTJQNTNyV1pOQQ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T06:06:16",
+      "description": "고려아연, CDP 기후변화 대응 평가 'A-' 획득…전년比 한 단계 상승 머니투데이고려아연, CDP기후변화 대응 평가 A-획득 경상일보HD건설기계, 기후변화 대응 평가 2년 연속 최고 등급 Chosunbiz",
+      "summary": {
+        "phenomenon": "고려아연이 CDP 기후변화 대응 평가에서 전년 대비 한 단계 상승한 'A-' 등급을 획득했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화 대응",
+        "평가 등급",
+        "A- 획득"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "2",
+      "title": "LG전자, 스페인서 기후변화 대응…사회공헌 확대 - 연합인포맥스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1M3JXSlp4Tkl5OWpQSWNHTklmN1dCVHNNMzNJZF9OTkIxRlVOOHFkMExlZFZFbVh1YkoxSDA1RjFuUktLVDFQdEI4aWNyUW9NNVVuYmQ5UVNOX1U3Nlc4cVY3eXVMQjFwaFZlbFQ1VXQ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T02:03:29",
+      "description": "LG전자, 스페인서 기후변화 대응…사회공헌 확대 연합인포맥스",
+      "summary": {
+        "phenomenon": "LG전자가 스페인에서 기후변화 대응을 위한 사회공헌 활동을 확대했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "LG전자",
+        "스페인",
+        "기후변화",
+        "기후변화 대응",
+        "사회공헌"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "3",
+      "title": "LG전자, 스페인서 기후변화 대응 ‘스마트 그린’ 프로젝트 확대 - 브릿지경제",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90aHFsMnRiS25YYlpjM2dQMTZqdUU5c2tiY2MtZ19wazcxV0x6ZEk3azBOUWEzb256MURiVXdKN3VKelRYX1RNSVpnZVZINE9zY2E0R2lITndDQQ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T05:02:00",
+      "description": "LG전자, 스페인서 기후변화 대응 ‘스마트 그린’ 프로젝트 확대 브릿지경제",
+      "summary": {
+        "phenomenon": "LG전자가 스페인에서 기후변화 대응을 위한 '스마트 그린' 프로젝트를 확대했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "LG전자",
+        "스페인",
+        "기후변화 대응",
+        "스마트 그린",
+        "프로젝트 확대"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "4",
+      "title": "[KHARN칸] 신성이엔지, CDP 기후변화평가 ‘B’ 등급 - kharn.kr",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qUzdicndOcWxYc2p2WnFHZmdzbnRWeXlzb2lkM3lfcjhmZDhmQ3JLWFZmb2hjdVRTclN5Qm1CZTMybktxYTMtb0FvdWFTRS1KNUVEcUdyeXdrLWM?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T02:12:41",
+      "description": "[KHARN칸] 신성이엔지, CDP 기후변화평가 ‘B’ 등급 kharn.kr",
+      "summary": {
+        "phenomenon": "신성이엔지가 CDP 기후변화평가에서 'B' 등급을 획득했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "신성이엔지",
+        "CDP",
+        "기후변화평가",
+        "B등급",
+        "기후변화"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "5",
+      "title": "고려아연, CDP 기후변화 대응 ‘A-’ 획득···ESG 경영 역량 입증 - 이뉴스투데이",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KTjBJbkZ1b3BYWUoyMEt4bDRWYlJxWFJKWmh2UkZvTld0Q004LUZrdF9zRVFmUFYzSkpmb3llR09YTTVrdDhWaDA1b3ltREFXUENaQno0cFBPcTFmZ3NIMnBHek9jcF9mX2syYkpUc1TSAXRBVV95cUxPSWJOMlFfUEpnb2otckNDYkJvZUdXQXRRVjNxRDJRMElJUS1uTUJLQWFaOUVSdFdPaG5pcU5VQTF3UE8yZjZVZU9jNXBKWW9PQnVVb0FKUFFXZko0R05nMVl4TXk5R2RycXFKS3VvdGNFVXNwaQ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T09:10:00",
+      "description": "고려아연, CDP 기후변화 대응 ‘A-’ 획득···ESG 경영 역량 입증 이뉴스투데이",
+      "summary": {
+        "phenomenon": "고려아연이 CDP 기후변화 대응 평가에서 'A-' 등급을 획득하며 ESG 경영 역량을 입증했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화 대응",
+        "ESG 경영",
+        "A- 등급"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "6",
+      "title": "브라질서 RE100 달성 HD건설기계, 기후변화 대응 2년 연속 최고등급 - 파이낸셜뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WVDlCcHBHZHlqR3BNQ0VEdXpxTmJsbGw1ckF0MnVobkhnWF9Lb1lfVFFEQmhuZWtkQ21WTnJZVm5YdUNqNEY4N21iRmtmZTdMdUNTdlZGYWMwQQ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T04:53:46",
+      "description": "브라질서 RE100 달성 HD건설기계, 기후변화 대응 2년 연속 최고등급 파이낸셜뉴스",
+      "summary": {
+        "phenomenon": "HD건설기계가 브라질에서 RE100을 달성하며 기후변화 대응 평가에서 2년 연속 최고 등급을 획득했습니다.",
+        "cause": "브라질 사업장 내 RE100 달성 등 기후변화 대응 활동이 배경으로 언급되었으나 구체적 상세 내용은 기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "RE100",
+        "HD건설기계",
+        "기후변화 대응",
+        "브라질",
+        "최고등급"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "7",
+      "title": "고려아연, CDP 기후변화 대응 평가 ‘A-’ 등급 획득…환경경영 강화 - 아시아투데이",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81WFlfMFhkdzQ5MmQ0N0x0M2hPUHByOVJ5cUQ0RUVBajV6RlY5NzQ4YU1uU0tJZ2hBUFY3RGxtcFFyQm9vZ3BCcHNDMXhPOVdZQnp5OXRMWnVBMjdoa2lDMzBaVjJxb0ZHNTZDajNR?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T08:11:53",
+      "description": "고려아연, CDP 기후변화 대응 평가 ‘A-’ 등급 획득…환경경영 강화 아시아투데이",
+      "summary": {
+        "phenomenon": "고려아연이 CDP 기후변화 대응 평가에서 'A-' 등급을 획득했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "환경경영 강화가 언급되었으나 구체적인 영향 및 전망은 기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화 대응",
+        "환경경영",
+        "A- 등급"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "8",
+      "title": "고려아연, CDP 기후변화 대응 평가서 '리더십 A-' 등급 - 매일경제 마켓",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94ZkV2VXJNRnpKT0lnNFEydk9pSV9IWE4xWDBLN0NzMlJKUVExZThmSXBFeTBIR1BOTm9zQTJZb1U2SXVDMGQydkZJODRBNTZxNXc?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T04:31:55",
+      "description": "고려아연, CDP 기후변화 대응 평가서 '리더십 A-' 등급 매일경제 마켓",
+      "summary": {
+        "phenomenon": "고려아연이 CDP 기후변화 대응 평가에서 '리더십 A-' 등급을 획득했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화 대응",
+        "리더십 A-",
+        "ESG 평가"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "9",
+      "title": "고려아연, CDP 기후변화 대응 평가 'A-' 획득…환경경영 성과 - 페로타임즈",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vX3p5XzFEN0dwUXRlRTBERkNBS0Y3QkVGOGhUQmhKYU05enFxQmx1Q3hsZkdIZnNLQWc1WHFLTWtDOXpVWWZMbnVnS0JNZDZlb0F0cllrRDZLRE9mRVFuWGFyc3VhRnlxeUd5eQ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T14:35:13",
+      "description": "고려아연, CDP 기후변화 대응 평가 'A-' 획득…환경경영 성과 페로타임즈",
+      "summary": {
+        "phenomenon": "고려아연이 CDP 기후변화 대응 평가에서 'A-' 등급을 획득했습니다.",
+        "cause": "환경경영 성과가 원인으로 언급되었으나 구체적 내용은 기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화 대응",
+        "환경경영",
+        "평가"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "10",
+      "title": "고려아연, CDP 기후변화 대응 평가서 '리더십 A-' 등급 - 연합뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PSTFtQmdZTXFqTXdocnU4NHVudm1ZZkd3QUdCcTY5X1RSUE5PZGhYNDBFUVB4WlJjeGFfQ2dlX0gxMXhXYmF2TkI4cXZfLVR6NzBQMGZ2ZDlzMk3SAWBBVV95cUxOWGp2SkU1cGp4b1Y5VmF3ajRUS09LM3ltZ3pzNmZrSnV6M0VrTkhMZzRSTU1sb3VfdWdveFlOMFpCd01sUE1OR255cHd4czlsRmdOeXAyNU5FZ01sT2N4elM?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T04:31:55",
+      "description": "고려아연, CDP 기후변화 대응 평가서 '리더십 A-' 등급 연합뉴스",
+      "summary": {
+        "phenomenon": "고려아연이 CDP 기후변화 대응 평가에서 '리더십 A-' 등급을 획득했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화",
+        "리더십 A-",
+        "평가"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "11",
+      "title": "고려아연, CDP 기후변화 대응 평가서 ‘리더십 A-’… 수자원 관리도 두 단계 상승 - 천지일보",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jclBTem92Mm5FdnZqYktCU3ViNG9jNWF6N0RWUFV5WFdMRUptX05xVUNUeklpZVF6MlJzQnpxR3JLczRuY2ZUR1V1MjYzYTZraEpndU9Odng0T25STEE3UFB1Nm5acmQ2OUE?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T14:17:25",
+      "description": "고려아연, CDP 기후변화 대응 평가서 ‘리더십 A-’… 수자원 관리도 두 단계 상승 천지일보",
+      "summary": {
+        "phenomenon": "고려아연이 CDP 기후변화 대응 평가에서 '리더십 A-' 등급을 획득하고, 수자원 관리 평가에서도 두 단계 상승했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화 대응",
+        "수자원 관리",
+        "리더십 A-"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "12",
+      "title": "고려아연, '2026 CDP 기후변화대응 평가'에서 '리더십 A-' 등급 획득…환경경영 역량 증명 - 전자신문",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qamVFVVVORHhNZGRIUnkycUEzb1F4RGtqT1Jab2xoU19CWWRNeE5nREJXSVMtdGNmdHZod2g4ajNQZ1h3YzV1X3hudG00Zw?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T05:55:40",
+      "description": "고려아연, '2026 CDP 기후변화대응 평가'에서 '리더십 A-' 등급 획득…환경경영 역량 증명 전자신문",
+      "summary": {
+        "phenomenon": "고려아연이 '2026 CDP 기후변화대응 평가'에서 '리더십 A-' 등급을 획득하며 환경경영 역량을 입증했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화대응",
+        "환경경영",
+        "리더십 A-"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "13",
+      "title": "고려아연, CDP 기후변화 대응 평가서 '리더십 A-' 등급 획득 - 아이뉴스24",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlSGgyUmZ0dFQ0bHQ4T3dJZ2xxWlN5MUZGRFUxa1d5OTF4ZkZOZFVub19uMElwWkVwVGdnWTM4MTJxYm9PWlBwY2dfaw?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T05:33:26",
+      "description": "고려아연, CDP 기후변화 대응 평가서 '리더십 A-' 등급 획득 아이뉴스24",
+      "summary": {
+        "phenomenon": "고려아연이 CDP 기후변화 대응 평가에서 '리더십 A-' 등급을 획득했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화",
+        "리더십 A-",
+        "ESG평가"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "14",
+      "title": "고려아연, CDP 기후변화 대응 평가 리더십 'A-' - 울산신문",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1JTG5DcWNyb08zT3l6dVhhU1ljcy05SUVoUHVfS2ozWlMxNHFJeEcydG4xRGFFNEVPdHRKWVkwcWJqc0hsX2xBTUVNZ1d3MGZCQm5sLWJPeURzTHVBYVB4WnAyTlh3c3VlQUtRT0hn0gFyQVVfeXFMUEVLZFZacFNPX2RjT1JiWEpJQlNRYkVoOXNkUk5oQkR1bk1MdXJyS0ROcWh6MWpyUUZEYmpVTmNkZmRpNkNVTlMtQVBlX3dtZl9JejJ2NUFDanVuQVNaS0ZtQ2Ywc1pwUm9MWUsxdEVHOGVR?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T11:05:00",
+      "description": "고려아연, CDP 기후변화 대응 평가 리더십 'A-' 울산신문",
+      "summary": {
+        "phenomenon": "고려아연이 CDP 기후변화 대응 평가에서 리더십 'A-' 등급을 받았습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화 대응",
+        "리더십",
+        "A-"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "15",
+      "title": "iM금융그룹, CDP 기후변화 대응 평가서 최고 등급 ‘A’ - 경북일보",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BUXhGMTBpOEJMTm01Wng4eUVBZmhURC1yd2czS1lpOXBiMjNDN0hrWWxJdDNoMmNwQlViejB1Qi1pWmowaGl6UTFBY2J5WDljUE83S29vbFRFbVpma3lkQ3Q0RldETlRKMjNPMFREZw?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T08:52:38",
+      "description": "iM금융그룹, CDP 기후변화 대응 평가서 최고 등급 ‘A’ 경북일보",
+      "summary": {
+        "phenomenon": "iM금융그룹이 CDP 기후변화 대응 평가에서 최고 등급인 'A'를 획득했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "iM금융그룹",
+        "CDP",
+        "기후변화 대응",
+        "최고 등급",
+        "ESG 평가"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "16",
+      "title": "롯데칠성음료, CDP 기후변화 부문 'A' 등급 획득 - 비즈트리뷴",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsTFd3NGQxQmhpd2l3RnlrNVUwQkJEOGc2cTlBRk1sVTctcGNVcjJ6X05rTURzR2pDeE8wRjJJZjM2YzM4eUlxeVdRSHFBY3VQSVlIdk1FM29mVDdvWmE1MExIZW1YcEtrZGRqbWRrQS0?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T11:48:57",
+      "description": "롯데칠성음료, CDP 기후변화 부문 'A' 등급 획득 비즈트리뷴",
+      "summary": {
+        "phenomenon": "롯데칠성음료가 CDP 기후변화 부문에서 'A' 등급을 획득했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "롯데칠성음료",
+        "CDP",
+        "기후변화",
+        "A등급",
+        "ESG"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "17",
+      "title": "고려아연, CDP 기후변화 대응 평가 '리더십 A-' 등급 획득 - 뉴스1",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OeFhZbklMc2Z3OHVkQXh5U0ROZlQyU1c3WElrcXJzaWFOZ2tWeXMyTUtXTkFlNnhva0d0Y0l4emZpLVBaQTZsWl93YVVsRGxLVVBZZVlLcE00dkJrVGhtdzR1bXI?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T06:21:08",
+      "description": "고려아연, CDP 기후변화 대응 평가 '리더십 A-' 등급 획득 뉴스1",
+      "summary": {
+        "phenomenon": "고려아연이 CDP 기후변화 대응 평가에서 '리더십 A-' 등급을 획득했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화 대응",
+        "리더십 A-",
+        "등급 획득"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "18",
+      "title": "고려아연, CDP 기후변화 대응 평가 'A-' - 파이낸셜뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xNXlDd1FxZ2lnUjNFa044cWhrejlHTGVjSjAtSGZmNC16MDR2NUt6S3NiR04wbGloWTRyUHhYTFJmUTMzbExab3IzR2s3YnhVRWd6TWxmdjBRUQ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T07:02:26",
+      "description": "고려아연, CDP 기후변화 대응 평가 'A-' 파이낸셜뉴스",
+      "summary": {
+        "phenomenon": "고려아연이 CDP 기후변화 대응 평가에서 'A-' 등급을 받았습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화",
+        "평가",
+        "A-등급"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "19",
+      "title": "FIPA ‘기후변화 대응 스마트양식 전환 포럼’ 개최 - 수산인신문",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05X0JVZGFOc09UOGNfb2pnN0xfU2ZIdGFFMWtZTzRpVTdfcVJEdW0zU1NJVXN4Z3QtYWVJZExvSFY2bzFWN3NSNWlBNThjNzd0Z215MUc2QUZhUzd3a25qeWlzY3FjbXZ3Z3c?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T13:08:45",
+      "description": "FIPA ‘기후변화 대응 스마트양식 전환 포럼’ 개최 수산인신문",
+      "summary": {
+        "phenomenon": "FIPA가 '기후변화 대응 스마트양식 전환 포럼'을 개최했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "FIPA",
+        "기후변화 대응",
+        "스마트양식",
+        "포럼",
+        "수산"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "20",
+      "title": "[심층분석] 고려아연, CDP 기후변화 대응 A- 획득…제련산업의 탄소경쟁력은 ESG에서 갈린다 - 뉴스밸류",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80TWM3NTR1RmhQSGNIbllDWXJna243cVRrMXEyNHhHRWQ4NDNGLUVNVDJROUZBQmcxYkFQb1MwUEhlQmVyYnRRYmRscml4c3NCR0Ywejl6d0ZFcnkwWjFCTzZyZlViei16Mnc?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T04:00:00",
+      "description": "[심층분석] 고려아연, CDP 기후변화 대응 A- 획득…제련산업의 탄소경쟁력은 ESG에서 갈린다 뉴스밸류",
+      "summary": {
+        "phenomenon": "고려아연이 CDP 기후변화 대응 평가에서 'A-' 등급을 획득했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화",
+        "탄소경쟁력",
+        "ESG"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "21",
+      "title": "KAIST, 경북 `극한 산불` 발생 가능성 10배 급증…‘기후변화’ 원인 규명 - 경상매일신문",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0c3poT2xjZmREelkxd1hqaVVnaUNHSERydk45Y01VQ3Y0YURwaHJnRzgtcURPM3NQalFyeWN3SVNwcm1pY0V2c1hEem1VQ0h6am9RckVhZGJUbEJjOERF?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T09:49:50",
+      "description": "KAIST, 경북 `극한 산불` 발생 가능성 10배 급증…‘기후변화’ 원인 규명 경상매일신문",
+      "summary": {
+        "phenomenon": "KAIST 연구진에 의해 경북 지역의 '극한 산불' 발생 가능성이 10배 급증한 것으로 나타났다.",
+        "cause": "기후변화가 극한 산불 발생 가능성을 높인 주요 원인으로 규명되었다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "KAIST",
+        "극한 산불",
+        "기후변화",
+        "경북",
+        "발생 가능성"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "22",
+      "title": "고려아연, CDP 기후변화 평가 ‘리더십 A-’ 획득 … 수자원 관리도 개선 - 워크투데이",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VOVFUc0lMV2FRN2tpLXVoUlk0NmVyNXdxdXl0OHowNWxySjBoSmFKdlRSRWNpekNFaVpyYUtmZEctRUREcDRmVnpjeFVhVWJLM3lycU9YbzZoYU5NLXZoZWhDaGxQSWJRbVJtbA?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T11:22:24",
+      "description": "고려아연, CDP 기후변화 평가 ‘리더십 A-’ 획득 … 수자원 관리도 개선 워크투데이",
+      "summary": {
+        "phenomenon": "고려아연이 CDP 기후변화 평가에서 '리더십 A-' 등급을 획득하고 수자원 관리 부문 평가도 개선되었다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화",
+        "리더십 A-",
+        "수자원 관리"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "23",
+      "title": "NH투자증권, CDP 기후변화 평가 2년 연속 A등급 받아 - 비즈월드",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JM0lLejBOY0ZsSVBfNWdkSEZBNjBuYk5UTmlFY3lvUk92NWRRNndmdE55eV80OEU4S1ItTkdvWThxWnNKOWxIbWNjVjhZRnRwRU1GSmlJcnRXbXlzNXpqbFFqYkFFeUkyRXc?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T05:21:00",
+      "description": "NH투자증권, CDP 기후변화 평가 2년 연속 A등급 받아 비즈월드",
+      "summary": {
+        "phenomenon": "NH투자증권이 CDP 기후변화 평가에서 2년 연속 A등급을 받았다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "NH투자증권",
+        "CDP",
+        "기후변화",
+        "A등급",
+        "ESG평가"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "24",
+      "title": "고려아연, 글로벌 기후변화 대응 평가 ‘A-’ 획득 - 이데일리",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZGRBYzJSUU1ocXl3VE9LRFJidWM1OWZmd2pzcG83QXZLR3pEWk9Namh4Sk5ieE5pYTlpUFpxUC1xdjI5VllrR3loelJNNVhQTVhpVnJuU0tFYkZSOFVudzdrMWUzS1pNN1Q4d2ZObkNjaS0tS3llUEtnb0FqUHVsSQ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T04:38:14",
+      "description": "고려아연, 글로벌 기후변화 대응 평가 ‘A-’ 획득 이데일리",
+      "summary": {
+        "phenomenon": "고려아연이 글로벌 기후변화 대응 평가에서 'A-' 등급을 획득했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "기후변화",
+        "대응 평가",
+        "A- 등급",
+        "글로벌"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "25",
+      "title": "고려아연, CDP 기후변화 대응 평가서 'A-' 획득…환경경영 역량 인정 - 핀포인트뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81eHB3ZjhtajNTSDFIeFpNTXQ1emgzVFVYdG54am5rNnFRdDlnTTZhbDQyOE1La2NyRnkzckEyaXpwb2JXbFdGVGpGaEdxMEJ0cWVxOHJtSWFMLXdvZVdycW53c2tLMmJkSzV4MWFldDZCTW_SAXdBVV95cUxQcnhTMlRmTURkXzkyRFAzdzBGd1ExMmQwVGFyUWREZjZGZUVBRWIza2FMb3Zyb1RJVU0yalF5bXNxOE1PcGRCT1cxc1JwUzJBZURBMy1hbDFtRW85OTVETE9aUXZnN2lRelVFZ1JuSDZlaGZmVUJBMA?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T09:14:41",
+      "description": "고려아연, CDP 기후변화 대응 평가서 'A-' 획득…환경경영 역량 인정 핀포인트뉴스",
+      "summary": {
+        "phenomenon": "고려아연이 CDP 기후변화 대응 평가에서 'A-' 등급을 획득했다.",
+        "cause": "고려아연의 환경경영 역량을 인정받았기 때문이다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화 대응",
+        "환경경영",
+        "평가등급"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "26",
+      "title": "고려아연, CDP 기후변화 대응 평가 'A-' 등급 획득 - 더팩트",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UR0RQdzRGRXRyLXhCNlk2N0JBbmJSYUVrbEpUMEcwLWduLVIxeTByRHVYSVJfYy02TnNkdkFtVzhZaDhXdXZQUFA2YXNSUklwSW4zNzkyZDRDd9IBVEFVX3lxTFA4aWxSQkxUNl95ZWhVVjgtUzBmeTBUeHQwQmZJSVc2U2Z0TzdBU213ZV9LQ2VJUlVhdzBFbFNfUnBQcFRteDZLRXdCS3JZQmNmek1LRg?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T08:02:07",
+      "description": "고려아연, CDP 기후변화 대응 평가 'A-' 등급 획득 더팩트",
+      "summary": {
+        "phenomenon": "고려아연이 CDP 기후변화 대응 평가에서 'A-' 등급을 획득했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화 대응",
+        "A- 등급",
+        "평가"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "27",
+      "title": "고려아연, CDP 기후변화 대응 평가서 ‘리더십 A-’ 등급 - 서울경제",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QT2RTUmNKNEN0ejd4ZFJDMUFKVGZVWnVUX3BOaHZsSmZxb2xUaDZsczJTY3FWcEszdGpCVVdObGkxd3VhUHRPVzNTeFM2VkQ1TFHSAVNBVV95cUxNeWJfWS1kS3FVZXM1SEhxZ05wLWIzbWVmLVZTNE5hRmYtQUR6RVlzUFltS2hwRkNjdlJVV041TkxvRzcyQjR4VloyenJHdFlnTXVGdw?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T05:04:04",
+      "description": "고려아연, CDP 기후변화 대응 평가서 ‘리더십 A-’ 등급 서울경제",
+      "summary": {
+        "phenomenon": "고려아연이 CDP 기후변화 대응 평가에서 '리더십 A-' 등급을 획득했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화 대응",
+        "리더십 A-",
+        "평가"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "28",
+      "title": "고려아연, CDP 기후변화 평가 A-…수자원 관리도 두 단계 상승 - 파이낸셜투데이",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBteXBrMVJfQXNMSVZiWWxjcmZaWXB1Vmx4ZDM1MVotRGE5c1RZdnVOcUcxZnFYLUc5V3VXUFlIUTQ1dlNtTHFGcl9RbFc0QzNXcGEzRHdUU09nYmxCMTRhX1A0LVVFdm5RSXfSAW5BVV95cUxOSE9tcGJOZEdIbkt6cFdHWDliSF8yU3BmVUJVUHp0ZGdxaXZXbGo2NFpLZDBSSlMxMWhlTlFYWjlmNThpaUgzb2pzaTNUcHFTb3pHQWt1Yy11R21keEE4N3BIcnBCbVE0Sy02emItdw?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T05:09:16",
+      "description": "고려아연, CDP 기후변화 평가 A-…수자원 관리도 두 단계 상승 파이낸셜투데이",
+      "summary": {
+        "phenomenon": "고려아연이 CDP 기후변화 평가에서 A- 등급을 받았으며, 수자원 관리 평가도 두 단계 상승했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화 평가",
+        "수자원 관리",
+        "A- 등급"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "29",
+      "title": "HD건설기계, CDP 기후변화 평가 2년 연속 최고 'A' 등급 - 팍스경제TV",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JclFLVm5sUEVIVlJodmlWWW5LTXpiRDJvTkFYZGZwU1M5Uk5qQUZkNG9WeV80cGVISzA4UldDamd2UDlhTkpMMXNfMlVRM0Vta3JJLVMwV1RzaEVfY3NTNTlGbzRremc?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T04:56:33",
+      "description": "HD건설기계, CDP 기후변화 평가 2년 연속 최고 'A' 등급 팍스경제TV",
+      "summary": {
+        "phenomenon": "HD건설기계가 CDP 기후변화 평가에서 2년 연속 최고 등급인 'A' 등급을 획득했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "HD건설기계",
+        "CDP",
+        "기후변화 평가",
+        "A등급",
+        "2년 연속"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "30",
+      "title": "고려아연, CDP 기후변화 평가 '리더십 A-'···수자원 부문도 2단계 올라 - 팍스경제TV",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YTEZNQVR1X0F4STYtZ015RjlrQzBsb2c0Tm45bkZYeDF4SWJYQ0d3NEs5VEdqSVdhT1NoZW8yZ1NVNmU4cERTRG9fQ1FYbEkyN0xwb2JCSkZuUEV6R2M5MXhYUFNPNkU?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T04:56:33",
+      "description": "고려아연, CDP 기후변화 평가 '리더십 A-'···수자원 부문도 2단계 올라 팍스경제TV",
+      "summary": {
+        "phenomenon": "고려아연이 CDP 기후변화 평가에서 '리더십 A-' 등급을 받고 수자원 부문 평가에서도 2단계 올랐다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화",
+        "리더십 A-",
+        "수자원"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "31",
+      "title": "HD건설기계, CDP 기후변화 대응 평가서 2년 연속 최고등급 획득 - 핀포인트뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NYTBJVldRbTZzMGV1dzZtMHdzc2x3VVBNMDExZkp6NUNmNWNmcjVtU2pBVkNpNVNMSmh3MFFzR0REUk5CUktsTFZSVmFzeWdKTkM3T0k1aTA4SkZaNldLTTJhYUhIUHhud1lsWTE3TWQ2NUXSAXdBVV95cUxOaDJIbTZvUTZINUFjaHhXSjk3QlhDU1dJemJVcFFSLTdvaVViTk1MeHUycE5yOEd4VWpHdXk4SE52N0tqdGZoUDhIeUtETFl3MHdxZGNxcDZLbnBZX0dIb0MwZXU0NndiQUVQQnJhRjM3RGlrUTd0dw?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T09:04:50",
+      "description": "HD건설기계, CDP 기후변화 대응 평가서 2년 연속 최고등급 획득 핀포인트뉴스",
+      "summary": {
+        "phenomenon": "HD건설기계가 CDP(탄소정보공개프로젝트) 기후변화 대응 평가에서 2년 연속 최고 등급을 획득했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "HD건설기계",
+        "CDP",
+        "기후변화 대응",
+        "최고등급",
+        "2년 연속"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "32",
+      "title": "HD건설기계, 기후변화 대응 평가 2년 연속 최고 등급 - 서울경제",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Jbkt6VWJGdkRNX2dYWTQxeGI3dlIwbl9sRXNFREFsSzNUd21xamVMcFBpR0dScWRqRHFjZHNvNXdTVHFydXZLU21wZWF0Q193QVHSAVNBVV95cUxNRWJ1ZDd2em9adzJoeUpWSzc2LXk3OGdHT2pnbHVvRGdiNVBGdEd0LXJmN0owRXJOa1QzUENtTFBVanU3NjZQclgzNTgtQTZuYUNiUQ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T02:27:22",
+      "description": "HD건설기계, 기후변화 대응 평가 2년 연속 최고 등급 서울경제",
+      "summary": {
+        "phenomenon": "HD건설기계가 기후변화 대응 평가에서 2년 연속 최고 등급을 받았습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "HD건설기계",
+        "기후변화 대응",
+        "최고 등급",
+        "평가",
+        "2년 연속"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "33",
+      "title": "고려아연, CDP 기후변화 대응 평가 ‘리더십 A-’ 등급 획득 - 서울타임즈뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ianZFVkFNTWMtQXNUNzFycnFmRmFWbnozYkNFbFQyQWkyRHFibDlKb3ljUlI3SkFNR055WDI0R0RLVUgyb3pfZ3pTTHI0dXdqSUszUEpSWkZ3TXVZMnlTMDVTVXJQMWhkMDJr?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T08:01:58",
+      "description": "고려아연, CDP 기후변화 대응 평가 ‘리더십 A-’ 등급 획득 서울타임즈뉴스",
+      "summary": {
+        "phenomenon": "고려아연이 CDP 기후변화 대응 평가에서 '리더십 A-' 등급을 획득했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화 대응",
+        "리더십 A-",
+        "ESG 평가"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "34",
+      "title": "고려아연, CDP 기후변화 평가 A-등급⋯재생에너지 전환 확대 - 엠투데이",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93aTg0RFdZSGFIOEU4bHV5V0p0Ti1KQm96WHJfcUtoWXl2VjlZaFdBQU9kWVVmd3Vpc1pqOEZwLU1zemdZQ1pKUmNLd2pqUGNJM0l4dm9EZG5FMGZ6M2hOTUJLQlQ0QzBGOXptbmdVdw?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T08:55:00",
+      "description": "고려아연, CDP 기후변화 평가 A-등급⋯재생에너지 전환 확대 엠투데이",
+      "summary": {
+        "phenomenon": "고려아연이 CDP 기후변화 평가에서 A- 등급을 획득했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "재생에너지 전환을 확대할 것으로 나타났습니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화 평가",
+        "재생에너지",
+        "A-등급"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "35",
+      "title": "고려아연, 환경 경영 노력 지속..2026 CDP 기후변화대응 평가서 ‘리더십 A-’ - 한국정경신문",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KZzlfVFF4bFNFQWpIdngtbXo0ZDR5THpwQ3lyXzJnM0R1U3lVazA5cloxWEtfWjBPcmx1endRWkoxbUdoZXpZNXVfT0xYQVVhUkE?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T05:44:50",
+      "description": "고려아연, 환경 경영 노력 지속..2026 CDP 기후변화대응 평가서 ‘리더십 A-’ 한국정경신문",
+      "summary": {
+        "phenomenon": "고려아연이 2026 CDP 기후변화대응 평가에서 '리더십 A-' 등급을 획득했습니다.",
+        "cause": "환경 경영 노력을 지속한 결과로 나타났습니다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "환경 경영",
+        "CDP",
+        "기후변화대응",
+        "리더십 A-"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "36",
+      "title": "HD건설기계, 2년 연속 CDP 기후변화 대응 최고 등급 'A' 획득 - IT타임스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84OFBFeHhfT29ibnllN21NdTREZFFJMHJEdG85emhoMlJNbUt5SURyTDBEV3BOSk5ScEdqeWk3XzRsSV8tajVYZjB1QVgzR0FaS0txSGd2VE9zVmpEVy1KWjVsRTIxWEFZ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T06:47:59",
+      "description": "HD건설기계, 2년 연속 CDP 기후변화 대응 최고 등급 'A' 획득 IT타임스",
+      "summary": {
+        "phenomenon": "HD건설기계가 CDP 기후변화 대응 평가에서 2년 연속 최고 등급인 'A'를 획득했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "HD건설기계",
+        "CDP",
+        "기후변화 대응",
+        "A등급",
+        "2년 연속"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "37",
+      "title": "고려아연, CDP 기후변화 대응 평가서 '리더십 A-' 획득…\"ESG 경영 역량 증명\" - 뉴시스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jX2preE8zbVBzSHZUMnhacElQZjBFTV81ZE1jQmlBcDdhbW9scHpXSWpWYWlPRFlHY3Atc2lkZUlLeFlKZG9WdzZtRk9QZTNrazJYWHlPNnhaOVdEcHV1b0RB?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T06:54:23",
+      "description": "고려아연, CDP 기후변화 대응 평가서 '리더십 A-' 획득…\"ESG 경영 역량 증명\" 뉴시스",
+      "summary": {
+        "phenomenon": "고려아연이 CDP 기후변화 대응 평가에서 '리더십 A-' 등급을 획득했습니다.",
+        "cause": "ESG 경영 역량을 입증한 결과로 평가되었습니다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화 대응",
+        "리더십 A-",
+        "ESG 경영"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "38",
+      "title": "[경제계 단신]LG전자, 스페인 기후변화 대응 프로젝트 확대 - 동아일보",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1LbkRMNF9Oc0xxam9uYnlzRVk1WTc4T2ZDTEZteFpOZW5TNE16cUliSFZTdEdWc2tNRnpTLUJTT1paZDFJZklQbWtkSHhJLVRpMTVCSmRnWEZsLUlqNTAxVDRpNHhYdEh2aXVnNTZXeG1DbExIUmfSAWZBVV95cUxOdFc4cUp4WHVjZzNWclVyRkJtZ2RYc3JQQjZuSmp4QUhyb3dzdnBFZGF1Rmk1dXRseF9kWnVRanlUNU5VTUxaNUprVlQyVWM1VTdZRUlxVlhLcXROVVM5bnFYQ3hHSGc?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T15:30:00",
+      "description": "[경제계 단신]LG전자, 스페인 기후변화 대응 프로젝트 확대 동아일보",
+      "summary": {
+        "phenomenon": "LG전자가 스페인에서 기후변화 대응 프로젝트를 확대합니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "LG전자",
+        "스페인",
+        "기후변화 대응",
+        "프로젝트 확대",
+        "ESG경영"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "39",
+      "title": "HD건설기계, CDP 기후변화 대응 평가 2년 연속 최고 등급 'A' 획득 - 미래경제",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vY2Zkc25QWVNVYmFrVzlkNXY0Vk1ibXdUQnZYTmhhbkFLXzFYTk16a1I3OENJU1BrNUJDTTRyRjRpSk8xcFBudUNVTHRDc0xnZVpyOVpyaEc0bmxsZzdGeFZVeWRqd3Q5bWdnNQ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T05:30:00",
+      "description": "HD건설기계, CDP 기후변화 대응 평가 2년 연속 최고 등급 'A' 획득 미래경제",
+      "summary": {
+        "phenomenon": "HD건설기계가 CDP 기후변화 대응 평가에서 2년 연속 최고 등급인 'A'를 획득했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "HD건설기계",
+        "CDP",
+        "기후변화 대응",
+        "최고 등급",
+        "A등급"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "40",
+      "title": "고려아연, CDP 기후변화 평가 리더십 A- 획득 - 데일리바이트(DAILY BYTE)",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONVN2VFRIbDZxMDNJTno1bXhvVlpjU3B2ZGZqcUdTUWM5VjFfcEtQdkc1blNJVnlIQkR5OUMxeDVpckZQdHI1ZUltNC1zTG05LXJybEQyRWZqWlB1YkNqc3pRZGY4OENQMXdfV2Z0NmlvZFB2R2xRQUdZQ2dqVnd3aTBuUjZ5bm51WkRKcDVlWHdGalJZX0E?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T04:31:55",
+      "description": "고려아연, CDP 기후변화 평가 리더십 A- 획득 데일리바이트(DAILY BYTE)",
+      "summary": {
+        "phenomenon": "고려아연이 CDP 기후변화 평가에서 리더십 A- 등급을 획득했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화",
+        "리더십 A-",
+        "평가"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "41",
+      "title": "고려아연, CDP 기후변화 평가 ‘A-’…수자원 관리도 두 등급 상승 - 이투데이",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yS18zYlVMakRIS1JybE1DOHBnQm1lU1dCWWtOdnlRbTZIdGRYbzQ1c3BCV1kyXzRRZEpPRnpsLWNYZHlxN0lGVUhURmVLSVNSTTZxcA?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-06T04:15:00",
+      "description": "고려아연, CDP 기후변화 평가 ‘A-’…수자원 관리도 두 등급 상승 이투데이",
+      "summary": {
+        "phenomenon": "고려아연이 CDP(탄소정보공개프로젝트) 기후변화 평가에서 'A-' 등급을 획득하고 수자원 관리 부문에서도 두 등급 상승했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화 평가",
+        "수자원 관리",
+        "등급 상승"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "42",
+      "title": "서구 주민들 탄소중립포인트 인센티브 기탁 - 대전일보",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1Cb2V6YW1MNDlUZHNZTTRULW5MQ1VmZHprZk9RbWszRlIzN3VPclJZa0ZweEpBbV9ob0hPY05ya2VhZVljUFRNeTl3UWZaUUtOVEUtUW5oSjBURm5UdEZGOHRITmFYd2dZai0ycHNEONIBc0FVX3lxTFBUMFBwdjlrRWJvUGhadXlZT1FOMHJ1OUIwNDN0T0pUMEt1MGU4OGlOVTliUERpYzZjdGgxWnVKS1NqWmtWS1gtNmt2Y3UtT1pncURsQ3hueUFLaE5FNUl0eWtUeWlydkFtVzJ2bUlCV1hpaDQ?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-06T04:51:00",
+      "description": "서구 주민들 탄소중립포인트 인센티브 기탁 대전일보",
+      "summary": {
+        "phenomenon": "서구 주민들이 탄소중립포인트 인센티브를 기탁했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "탄소중립포인트",
+        "인센티브",
+        "기탁",
+        "서구",
+        "주민"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "43",
+      "title": "대전 서구, 탄소중립포인트 기부금 3천732만원 기탁 - 충청매일",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zcHdMRmlDU3l5aC1NclFPLTZNY2kxSTFUVnhqTmw5RkNLc1hiWkhIZGF2cVZLejVZZVF4blY3SDZUZ1BuVFVwRzd2LXJfRDBWYkVKT0FhZnByVG1QdkZETnJ3RlJ6MmYwVkE?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-06T05:45:05",
+      "description": "대전 서구, 탄소중립포인트 기부금 3천732만원 기탁 충청매일",
+      "summary": {
+        "phenomenon": "대전 서구에서 탄소중립포인트 기부금 3,732만 원이 기탁되었습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "대전 서구",
+        "탄소중립포인트",
+        "기부금",
+        "기탁",
+        "탄소중립"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "44",
+      "title": "HD건설기계, 탄소중립 노력 인정받아···CDP 2년 연속 최고등급 - 이뉴스투데이",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MVWxpOXh4RkU2WDVRMHNaeUlGTGkzcFZMVWFWQ3JZbnZ3UFRua0VYOHhpNnZFQkNLQ01jUHo0eUNPcUtNRjJtdjNSRlRLc3EyNkVWbENxaWJWazBhX0xNRHN6RWNHbE1YQjFjWXlnY1jSAXRBVV95cUxObkdwcy1qTi1ZUEtDZVNocmpNSWxvUTRwTzNTTExiSFRFYUEzR3hOUTFMUm5ZSXllZzV0amlRRFJ6R3hzN2QwWGpvNG1ZdVEwQ2JXUERtbDJIY2t4T3NWUC1kZmQyWTJkUjNFRVRQVUluVjRuZg?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-06T08:46:05",
+      "description": "HD건설기계, 탄소중립 노력 인정받아···CDP 2년 연속 최고등급 이뉴스투데이",
+      "summary": {
+        "phenomenon": "HD건설기계가 CDP로부터 2년 연속 최고등급을 획득했습니다.",
+        "cause": "회사의 탄소중립 노력을 인정받았기 때문입니다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "HD건설기계",
+        "탄소중립",
+        "CDP",
+        "최고등급",
+        "인정"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "45",
+      "title": "대전 서구, 탄소중립포인트 인센티브 3732만원 기탁 - 충청도민일보",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83cFJUS1lxNUgtRHlXakwxZDVjQ01ZbzBFVXRoOWVTTGhTa1gzemFjdnlSSWIyX0ROQmMwZW5Rc2lUVWRGbnRmNS1WT1UxU3BHZGdZem82TzBubS0zZmVlQ0FEQ3QxZkNNSDdjZg?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-06T02:16:09",
+      "description": "대전 서구, 탄소중립포인트 인센티브 3732만원 기탁 충청도민일보",
+      "summary": {
+        "phenomenon": "대전 서구에서 탄소중립포인트 인센티브 3,732만 원이 기탁되었습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "대전 서구",
+        "탄소중립포인트",
+        "인센티브",
+        "기탁",
+        "탄소중립"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "46",
+      "title": "[안양 민선9기 공약 대해부⑧] 최대호, 하천·정원·탄소중립 잇는다 - 뉴스타운",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41OXpWVnc2TkxKckRSU1BuVUNYRWpqWTVZcGJ5TGo4bkRxOFN0RDNlWUNMYWJZamNFbHZPRkNiUV9odG1xVlhoM05nX2lpakZuMy1CZnJUVzVudTBVNGNZNjN2ZGo1cGlBTUlwT3Rn?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-06T13:11:58",
+      "description": "[안양 민선9기 공약 대해부⑧] 최대호, 하천·정원·탄소중립 잇는다 뉴스타운",
+      "summary": {
+        "phenomenon": "최대호가 안양 민선 9기 공약으로 하천, 정원, 탄소중립을 연계하는 계획을 제시했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "안양",
+        "최대호",
+        "공약",
+        "탄소중립",
+        "정원"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "47",
+      "title": "전남광주통합특별시 남구, 내년 온실가스 1만 3,542톤 줄인다 - 산경일보",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1icEtYbmx5OVg4bG5KbWVDUjZzZFdBbVF1bTR1dzVTUkRsZWo2Z0dldHpJX2s5dzhwX0lMbGVaZ3BLTkVoeThZbjhrVmFYNFJoUVM2eFlpcHE2dUZ1N1hFLWZGMjZTM2xTLTNZNnFwZ2E?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-06T04:30:47",
+      "description": "전남광주통합특별시 남구, 내년 온실가스 1만 3,542톤 줄인다 산경일보",
+      "summary": {
+        "phenomenon": "전남광주통합특별시 남구가 내년에 온실가스를 감축하기로 계획했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "내년에 온실가스 1만 3,542톤이 감축될 예정입니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "온실가스",
+        "온실가스 감축",
+        "전남광주통합특별시",
+        "남구",
+        "탄소중립"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "48",
+      "title": "충북보건과학대, 제주서 신재생에너지 현장 견학 - 충북뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uOThNZ0JMeDBqMy1qOHZhc2tCQzhHSGJwNlRISW1keEZDLS04eUxGNXhOXzFLeWp3TFdnYTNQVGpzaENNaWxLNE1QVE5aUHcyMGl0eUNkdDRLeDhPdUZVVTZRRVNjQQ?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-06T13:11:34",
+      "description": "충북보건과학대, 제주서 신재생에너지 현장 견학 충북뉴스",
+      "summary": {
+        "phenomenon": "충북보건과학대학교가 제주에서 신재생에너지 현장 견학을 진행했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "충북보건과학대",
+        "제주",
+        "신재생에너지",
+        "현장 견학",
+        "에너지"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "49",
+      "title": "[ESG시프트] 아이에스동서, 풍력·태양광 재생에너지 ‘속도’ - 이뉴스투데이",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41S1NxMVp5N0Z6UnRvdlRILVE3XzFNTDhDdWpYNXladEh1U1FVcFdadmxTTEw2WXBWbE1DbzZzSW1YalhtUUxjNWl2U1FHSVNUQU9kczRXcVd1Wng4QWNKNlRaUmZLQ2pTNVBQU01BSjLSAXRBVV95cUxQbzRFTWxXN1BYeGRoaDg5dlNJeVJrNkJ0aTIyQzhHeGlaSnhCUkxHc3JYUklrbWtfSkwzM2cwam9UWWQySmV3clVMRjYyeFp1MHhqUWIwVG9Zb0dFUkIyTE1DR0syTmo4X21zNTJxSktkNHVpbA?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-06T05:41:28",
+      "description": "[ESG시프트] 아이에스동서, 풍력·태양광 재생에너지 ‘속도’ 이뉴스투데이",
+      "summary": {
+        "phenomenon": "아이에스동서가 풍력 및 태양광 등 재생에너지 사업 추진에 속도를 내고 있습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "아이에스동서",
+        "풍력",
+        "태양광",
+        "재생에너지",
+        "ESG"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "50",
+      "title": "고려아연, CDP기후변화 대응 평가 A-획득 - 경상일보",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OYTgzS3A3MFQwc1B6cEF0VkpIYmVGOWtIUzJwS250dVMyMk9hSFFHWWRMaDE0bGxpR29hTUhTWlpFYnFYdTRReExwLTB3VHlUY2NibWV5ck9pVWwyYU9weFNiMWg2a3VXdzRUYg?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-06T15:00:00",
+      "description": "고려아연, CDP기후변화 대응 평가 A-획득 경상일보",
+      "summary": {
+        "phenomenon": "고려아연이 CDP 기후변화 대응 평가에서 A- 등급을 획득했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화 대응",
+        "평가",
+        "A-등급"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "51",
+      "title": "인천 남동구 곳곳에 8.15MW 태양광발전 구상 - 경기일보",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13ZVk3UXRuVHBMY0NtSDRudWNzVGpJOWFmWURWbjJHelpncFpTektzNVZFUHE2OWEwOTQxN200M1FMam1LaEprN3dac1o0Q1AtSEJsWkt2RVBXdjQ?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-06T04:58:01",
+      "description": "인천 남동구 곳곳에 8.15MW 태양광발전 구상 경기일보",
+      "summary": {
+        "phenomenon": "인천 남동구 일대에 8.15MW 규모의 태양광발전 시설 조성이 구상되었습니다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "기사에서 언급되지 않음."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "인천",
+        "남동구",
+        "태양광발전",
+        "신재생에너지",
+        "발전구상"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "52",
+      "title": "HD건설기계, 글로벌 기후대응 평가에서 2년 연속 최상위권 평가받아 - 비즈니스포스트",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LU2loSGRxbWFaVWh6THFwRER6SUM3MEhVdUloNTZzYzc3VXdsOC1iQ2tQb2wydEI0YkNnUk1UWUgycTdubXVyOG5IUWJ5ajM0Q0tDVlczX0x5d05MYkhLWEg1RWFIREcyY09zeVNPZDh4Ulk?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-06T03:30:27",
+      "description": "HD건설기계, 글로벌 기후대응 평가에서 2년 연속 최상위권 평가받아 비즈니스포스트",
+      "summary": {
+        "phenomenon": "HD건설기계가 글로벌 기후대응 평가에서 2년 연속 최상위권 평가를 받았습니다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "기사에서 언급되지 않음."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "HD건설기계",
+        "기후대응",
+        "글로벌 평가",
+        "최상위권",
+        "ESG"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "53",
+      "title": "인천 남동구, 일상 공간 활용 8.15MW 태양광발전 및 주민 참여형 발전소 방안 논의 - 한국미디어뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tLUJjbjd0Sm83eFoteWJVUHdNd3BKQ1NjNzlqZ2Y0VUFLdFZuVVdLWmdveTQ5MWthS0M1Q2JNcUZoTlRsSmoxaGZSX0lMcTNVZS1nVHRacDJJaWhQajE2MHBIOG02UQ?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-06T07:16:54",
+      "description": "인천 남동구, 일상 공간 활용 8.15MW 태양광발전 및 주민 참여형 발전소 방안 논의 한국미디어뉴스",
+      "summary": {
+        "phenomenon": "인천 남동구에서 일상 공간을 활용한 8.15MW 태양광발전 시설 조성 및 주민 참여형 발전소 도입 방안이 논의되었습니다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "기사에서 언급되지 않음."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "인천 남동구",
+        "태양광발전",
+        "주민 참여형 발전소",
+        "일상 공간 활용",
+        "재생에너지"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "54",
+      "title": "[에너지전환2050] 한전KPS, 화력 정비 넘어 풍력·수소로 확장 - 이뉴스투데이",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zeGRCSVFRNnd2eGtRUC1aNGd1aEJPSkpJd1FMZjJ4NVdQUk5tZGIwYm9rTlVPVTBIbmRndkYybVc5UzVBYU1xMTlaQ014ZjJWUWlyV3NyaERLaVlWS1NqT1lXM2tfZTlMQmZwYy05bTjSAXRBVV95cUxNbjZuWGVlenZPMGFCUXVGZU00RFdHR2NOQ2c1eWpRMTZCVTBwTGZsTE8wY0ZUSnF1V3hUMGE2MEI0SmFNcGN2a2l2Wk9XWmEwd09mN0YzWEhmTDlhWU03RmxpVVdvY3MwX01yd1ZuR2otZXlsNA?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-06T02:52:48",
+      "description": "[에너지전환2050] 한전KPS, 화력 정비 넘어 풍력·수소로 확장 이뉴스투데이",
+      "summary": {
+        "phenomenon": "한전KPS가 기존 화력발전 정비 중심의 사업 영역을 풍력 및 수소 분야로 확장하고 있습니다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "기사에서 언급되지 않음."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한전KPS",
+        "에너지전환",
+        "풍력",
+        "수소",
+        "화력정비"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "55",
+      "title": "해남군, ‘국·시비 3,901억 원 확보...’내년엔 박지원 의원과 초고속道·재생에너지선도단지·농어촌기본소득 확보 총력 - 투어코리아",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fMmJjTU1CdUp1NEU0OVYxanZTZmhOUFBBeVJtei1aTDR0UldxbndyN0g5ZWMtRGtPWkdrTGFqdjZGZ29QQnlEVmZadGFuTVZwUzlkRG9lNTdteUFHemJoeVBJZDRNelEyOGJyd0dR?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-06T03:05:56",
+      "description": "해남군, ‘국·시비 3,901억 원 확보...’내년엔 박지원 의원과 초고속道·재생에너지선도단지·농어촌기본소득 확보 총력 투어코리아",
+      "summary": {
+        "phenomenon": "해남군이 국·시비 3,901억 원을 확보했습니다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "해남군은 내년에 초고속도로, 재생에너지선도단지, 농어촌기본소득 등의 관련 예산 확보에 총력을 기울일 계획입니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "해남군",
+        "재생에너지선도단지",
+        "국비 확보",
+        "농어촌기본소득",
+        "초고속도로"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "56",
+      "title": "세계 최초 수소연료전지 크루즈선 운항…‘완전 무공해’ 해운 시대 향한 첫 ‘항해’",
+      "original_title": null,
+      "url": "https://www.khan.co.kr/article/202612062033015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "source": "khan_society",
+      "published_at": "2026-12-06T11:33:01",
+      "description": "내년 지중해·북유럽 일대에 투입풍력발전기 1~2기 출력과 맞먹어‘탄소제로’로 가는 징검다리 역할13시간 이상 중장거리 아직 ‘한계’세계 첫 수소연료전지 탑재 크루즈선 ‘바이킹 리브라’가 시험 운항을 하고 있다. 바이킹 제공수소연료전지에서 동력을 얻는 세계 첫 크루즈선이 내년부터 본격 운항에 들어간다. 탑재된 수소연료전지의 출력은 세계 최대급이다. 향후 운항···",
+      "summary": {
+        "phenomenon": "세계 최초의 수소연료전지 크루즈선인 '바이킹 리브라'가 시험 운항을 진행 중이며 내년부터 본격 운항에 들어갈 예정입니다.",
+        "cause": "해운 부문의 '탄소제로'를 달성하기 위해 풍력발전기 1~2기 출력과 맞먹는 세계 최대급 수소연료전지를 동력원으로 채택했습니다.",
+        "outlook": "내년 지중해와 북유럽 일대에 투입되어 탄소 감축의 징검다리 역할을 할 것으로 기대되나, 13시간 이상의 중장거리 운항에는 여전히 한계가 지적됩니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "수소연료전지",
+        "크루즈선",
+        "탄소제로",
+        "무공해 해운",
+        "바이킹 리브라"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "57",
+      "title": "비싸진 LNG에 ‘석탄 의존’…탄소배출권 부채 3배로",
+      "original_title": null,
+      "url": "https://www.khan.co.kr/article/202612062029025/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "source": "khan_society",
+      "published_at": "2026-12-06T11:29:02",
+      "description": "올해 발전량 31.3%…1위 발전원5141억 낸다 해도 가격 우위 여전“탄소비용 포함 원가 논의를” 지적석탄발전이 3년 만에 다시 국내 최대 발전원 자리를 차지한 것으로 나타났다. 중동전쟁으로 액화천연가스(LNG) 가격이 급등한 영향이다. 6일 한국전력 전력통계월보를 보면, 올해 1~9월 누적 석탄발전량은 14만199GWh(기가와트시)로 전체 발전량(44만···",
+      "summary": {
+        "phenomenon": "올해 1~9월 누적 석탄발전량이 14만 199GWh(전체 발전량의 31.3%)를 기록하며 석탄발전이 3년 만에 국내 최대 발전원 자리를 차지하고 탄소배출권 부채가 3배로 증가했습니다.",
+        "cause": "중동전쟁 등의 여파로 액화천연가스(LNG) 가격이 급등하면서 석탄발전의 가격 경쟁력이 상대적으로 높아졌기 때문입니다.",
+        "outlook": "탄소배출권 비용을 부담하더라도 석탄의 가격 우위가 지속되고 있어, 향후 탄소비용을 발전 원가에 적절히 반영해야 한다는 지적이 나오고 있습니다."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "석탄발전",
+        "LNG 가격",
+        "탄소배출권",
+        "발전원",
+        "탄소비용"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "58",
+      "title": "내 파트너는 항상 기후변화 이야기만 해요. 어떻게 멈추게 할 수 있을까요? - SFGATE",
+      "original_title": "My partner always talks about climate change. How can I get him to stop? - SFGATE",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRlJWSmgxNTZiaGZZTzA0YmRfNjc3TzRZWWZkemxJcnhnM3ZBNzF0RDRnTncyNkVqdk41c2Jkal8zaUU0YVU4SGIta1lrdEpQMVNTRjB3cXJPZVFFR2VMOW5OWlJDbXh6dDd6ajRoOHVqMUluVW8xeEhtWmQwQV82Nkd1YThxSGlhbEZRSkZySXc0a2MtQzBvTg?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-06T14:14:54",
+      "description": "My partner always talks about climate change. How can I get him to stop? SFGATE",
+      "summary": {
+        "phenomenon": "기후변화 이야기만 반복하는 파트너를 어떻게 멈추게 할 수 있는지 묻는 독자 사연이 게시되었습니다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "기사에서 언급되지 않음."
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "기후변화",
+        "파트너",
+        "대화",
+        "기후피로감",
+        "인간관계"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "59",
+      "title": "오피니언: 사붕가에서 바라본 기후변화의 시각과 행동 촉구 - 앵커리지 데일리 뉴스",
+      "original_title": "Opinion: The view of climate change from Savoonga brings with it a call to action - Anchorage Daily News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeml2YnV2LXZYdjFDa2I3NFVodlp4SEVENkNpRl9neFBfdFFTNE14d3dyUkFicG1KWjBQakRTS24xQjRkWFBJSjgtclJiSU9GVkc0emlWaGVmRUdJMzBOSVRKR1NEX0VyWkU1VXgxVzFHcE15OUxWSEtwd0RjMWhEQ3U2SHF2NXRLakJYaVZiLV9SMy02WWlmd2JxdWxraFNYS0tWVHd0ZjlQQmlxaWRSc3JNdm5OM3VYTXc2QUh3?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-06T05:19:48",
+      "description": "Opinion: The view of climate change from Savoonga brings with it a call to action Anchorage Daily News",
+      "summary": {
+        "phenomenon": "미국 알래스카주 사붕가(Savoonga) 지역의 관점에서 기후변화를 바라보고 행동을 촉구하는 오피니언이 발표되었습니다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "기사에서 언급되지 않음."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "기후변화",
+        "사붕가",
+        "행동 촉구",
+        "알래스카",
+        "환경 위기"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "60",
+      "title": "독자 투고: 기후변화가 유타주에 미치는 영향을 살펴보고 그에 맞게 행동하자 - 솔트레이크 트리뷴",
+      "original_title": "Letter: Let’s count the ways climate change is affecting Utah — and act accordingly - The Salt Lake Tribune",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaXo3cF9zVGhHdy1zaXVOZW5XdUhvLV95MG5UMGw2NDBoX1laSEQ4SF95Mml1UWtyWDRCZjlhV2tXZjZ3bGtCdzNtUkxoblJySTl4OEVyeXNRN20yNkxlQV95cjZ6T1RMc2hoT1UyR05POWVMSFpoalJ2SW5UMWVEUWZ4QnEta0lp?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-06T13:03:12",
+      "description": "Letter: Let’s count the ways climate change is affecting Utah — and act accordingly The Salt Lake Tribune",
+      "summary": {
+        "phenomenon": "미국 유타주에 미치는 기후변화의 영향을 확인하고 이에 맞춰 대응 행동에 나서자는 독자 투고가 게재되었습니다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "기사에서 언급되지 않음."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "기후변화",
+        "유타주",
+        "환경영향",
+        "기후행동",
+        "독자투고"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "61",
+      "title": "독자 투고: 기후변화가 우리 주에 미치는 영향 - 애리조나 데일리 선",
+      "original_title": "Letter to the Editor: How climate change is affecting our state - Arizona Daily Sun",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVEtlME16aFlqYXE0TWFoR3BWb2psSFhmUjJIUjBSdkViTmFfU0xUcHRqbHprRFdmMWVSMTd1aEsyd240X05fVTR5QkF6ZUZfT1NzbGNVMHQ0ZnI4NWZPUmFJci1iMWQxNy1wTUo0R0dfcUlGNHJuVGVKczFMSUdSdlRjUEs1YWNhYWY4U3k4dXFVR2t3bE51emM0Tk9QSkRoZHFaUE5TM3VTRjlJUEFIVU53c1RwZ0Q5eUJ6YnNRWmp2elktRmdBTldWU0FrTlNNS2VhTE1DZWJ4NEhDQ2d3?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-06T15:15:00",
+      "description": "Letter to the Editor: How climate change is affecting our state Arizona Daily Sun",
+      "summary": {
+        "phenomenon": "미국 애리조나주에 기후변화가 미치는 영향에 대한 독자 투고가 애리조나 데일리 선(Arizona Daily Sun)에 게재되었습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "기후변화",
+        "애리조나",
+        "독자투고",
+        "환경영향",
+        "기후위기"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "62",
+      "title": "만평: 데이브 그랜룬드가 본 기후변화 부정론자들 - 데일리 프리먼",
+      "original_title": "Cartoonist’s take: Climate change deniers by Dave Granlund - Daily Freeman",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc05MX0F4dmpxVWFDZmZBWkRWYnZseVpISWxMblI3MzVGb3JCRGZseGJwQzc3VzM5MmVwZ0Myak9QM1dKbDRNV2FkNUxneVVWS0ZrUDI4UGhJRHFWeHg3cTAwVVNHNmw0ZDhzY0FqVnB3Sk0yRTMxQ3NZWUJ3Ty1ZckdlMVJOV3Z6LWRyc2lITDEyRUZHZXlKUGlibjRNdw?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-06T05:01:19",
+      "description": "Cartoonist’s take: Climate change deniers by Dave Granlund Daily Freeman",
+      "summary": {
+        "phenomenon": "만평 작가 데이브 그랜룬드가 기후변화 부정론자들을 주제로 한 만평을 데일리 프리먼(Daily Freeman)에 발표했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "기후변화",
+        "기후변화 부정론자",
+        "만평",
+        "시사만화",
+        "풍자"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "63",
+      "title": "고려아연, CDP 기후변화 평가서 '리더십 A-' 획득… 수자원 점수도 2단계 상승 - 빅고 파이낸스",
+      "original_title": "South Korea's Korea Zinc Earns 'Leadership A-' in CDP Climate Change Assessment; Water Score Also Rises Two Notches - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yMlliREFjUWF4RVQ0aGcxb2xOOVZ2R2VILTN2dDN5UU9zRXlCbVgxOFpGUkNzT2FQUzA0d2dSV0QzbHhrX01FTFlNaFdReWRMbkFBdi0zMzZ3WDhLeE1DU1Zyd2xJdjBBY1BDWlJIRm9mWG4xcVE?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-06T05:25:00",
+      "description": "South Korea's Korea Zinc Earns 'Leadership A-' in CDP Climate Change Assessment; Water Score Also Rises Two Notches BigGo Finance",
+      "summary": {
+        "phenomenon": "한국의 고려아연이 CDP 기후변화 평가에서 '리더십 A-' 등급을 획득하고 수자원 점수도 2단계 상승했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화",
+        "리더십 A-",
+        "수자원 관리"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "64",
+      "title": "HD현대건설기계, 2년 연속 CDP 기후변화 'A' 등급 획득… 브라질 사업장 RE100 달성 - BigGo Finance",
+      "original_title": "HD Hyundai Construction Equipment Wins CDP Climate Change 'A' Grade for Second Straight Year; Brazil Site Achieves RE100 - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zcTBDUmxFMVJRdnZFaFJMLXV1Q3N4ZDdyZzh6TGlNNVpCWHN3RTAzVDVxY1luOUhnb1E3cGdsN01JRjBsMXZwUXBQdFBQalR5dmxsWkFWWERVZ0FiS2dBVXRacXFYc0lNUXJiWnkzd1ZZaFpRVHc?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-06T05:25:00",
+      "description": "HD Hyundai Construction Equipment Wins CDP Climate Change 'A' Grade for Second Straight Year; Brazil Site Achieves RE100 BigGo Finance",
+      "summary": {
+        "phenomenon": "HD현대건설기계가 CDP 기후변화 평가에서 2년 연속 'A' 등급을 획득하고 브라질 사업장에서 RE100을 달성했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "HD현대건설기계",
+        "CDP",
+        "기후변화",
+        "RE100",
+        "브라질사업장"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "65",
+      "title": "고려아연, 2026 CDP 기후변화 평가에서 ‘리더십 A-’ 등급 획득",
+      "original_title": "Korea Zinc earns ‘Leadership A-’ rating in 2026 CDP climate change assessment - The Korea News Plus",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tTDhVZ2FScU81Q1BoRXVvajRxRFZ3Mk5IQ1ZmUHY4LW9ES0FGWks0SEdYRk1FaDN6LS1kMVVycXZRRWFTS2drcXNwUUppWk9GUThTbHY4WS0wZjM5c0tZVDdUdTlJaC0xRmZOU0tndEtEVHduWm1N?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-06T07:05:47",
+      "description": "Korea Zinc earns ‘Leadership A-’ rating in 2026 CDP climate change assessment The Korea News Plus",
+      "summary": {
+        "phenomenon": "고려아연이 2026 CDP 기후변화 평가에서 '리더십 A-' 등급을 획득했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고려아연",
+        "CDP",
+        "기후변화",
+        "리더십 A-",
+        "ESG경영"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "66",
+      "title": "지구 온난화로 낙뢰 140% 증가할 수 있어 - New Age BD",
+      "original_title": "Global warming could drive 140pc rise in lightning strikes - New Age BD",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN1VqWjdRZUx2RjNBVnVZajlpVnFfQV9fZkFWNlpRUGJiQjV2Mm1qQWZQdlF0QUtHNGt2VXB3Wk04NlphY0szQU1fY3ItUGoyMzdhWnI3N01CUFZWTlFkQjBqVE9GTTdzcHQxN05VOFVHWmowWEZoalVEVmh0QnRpWWlLZldnYlhnSlhtQVJkU0xyUFhBYTcxUHdxZ2xlbUI2bVdRckg2X3BfNVozSlJn?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-06T07:07:00",
+      "description": "Global warming could drive 140pc rise in lightning strikes New Age BD",
+      "summary": {
+        "phenomenon": "지구 온난화의 영향으로 전 세계 낙뢰 발생이 140% 증가할 수 있다는 보도가 나왔습니다.",
+        "cause": "지구 온난화가 낙뢰 증가의 과학적 배경 원인으로 제시되었습니다.",
+        "outlook": "향후 낙뢰 발생이 최대 140%까지 늘어날 수 있다고 전망했습니다."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "지구 온난화",
+        "낙뢰",
+        "벼락",
+        "기후 변화",
+        "기상이변"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "67",
+      "title": "캐나다가 기후변화 대응을 충분히 하고 있다고 생각하시나요? - 캐스타넷",
+      "original_title": "Do you feel Canada is doing enough to fight climate change? - Castanet",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQUQ1czR4UkpnTl9qTndrbmRKamFJQ3BkcEllaWdoRHF4cFB3SjdaMDJqVThwZEJkdVFnS2oyUVRnZUNXdzhVeVJOdnk1RUxDbGtkMTFYcXFsQ2cxcHBrWFpFQUlMSERELTBlMzQtbGtzR01TdmpjaHhGcjhSSmZWWVpvMXRCX3VHSm1JX3pLX1ZoYXpCOXlZQjdzdnhoSnBSQVFn?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-06T14:32:33",
+      "description": "Do you feel Canada is doing enough to fight climate change? Castanet",
+      "summary": {
+        "phenomenon": "캐나다가 기후변화 대응을 충분히 수행하고 있는지에 대한 질문 및 여론 조사가 캐스타넷(Castanet)을 통해 제기되었습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "캐나다",
+        "기후변화",
+        "기후대응",
+        "여론조사",
+        "환경정책"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "68",
+      "title": "케냐 통신사: 음팔라 연구센터 넬리 팔메리스 소장, 기후변화 대응 및 정책 결정을 위한 연구의 중요성 강조",
+      "original_title": "Kenya News Agency - KNA. . Mpala Research Centre Executive Director Nelly Palmeris has underscored the importance of research in informing policy decisions, addressing challenges such as climate change, invasive species and food security, and driving - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVlFGSHlpTjR4RmFSQzcyakZPNFF1dmxpVGJiZEdvNjVCVUxDQTFqZEE0Tnk3WldCV0lOOFd0Vm8wbDV0MlpTNzhLQ0VVSk5sUkxmYTJfbENBOVlacXBMWTFNVEdtYzVkNFE0RGY3X2h3akw4UDZ5Z2U1RVgxejZiTlRqQldDeEgxcThxZ0EwQl9XeWluNzF6WnBhS2FEcHR2OTBXT2J3NFcyZnctZG9LSklBVjBQUTdsX0FCbko2UVU5eWVyN3lUMlZXRllFZjQ1SS1mVXpDSm5FZ292Z01n?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-06T10:42:01",
+      "description": "Kenya News Agency - KNA. . Mpala Research Centre Executive Director Nelly Palmeris has underscored the importance of research in informing policy decisions, addressing challenges such as climate change, invasive species and food security, and driving Facebook",
+      "summary": {
+        "phenomenon": "음팔라 연구센터의 넬리 팔메리스 소장이 기후변화, 외래 침입종, 식량 안보 등의 문제 해결과 정책 결정을 뒷받침하는 연구의 중요성을 강조했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "기후변화",
+        "식량 안보",
+        "외래 침입종",
+        "정책 결정",
+        "환경 연구"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "69",
+      "title": "기후변화로 인한 여름철 고온 현상, 비만 증가와 연관: 연구",
+      "original_title": "Climate change-driven high summer temperatures linked to increase in obesity: Study - Inshorts",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSFItUW1DUGN4UGM2TWlpRmRKOVJxYTQ3RU5pOGlqM05FU0ZzcjdhZ3ExRVNyTWxyNzZqWXJwOTAyanBfVkVyVW4tZEhtTXllRkpSWkR1N1d2R241eENhZ2tLZmp5X2dERUtlZnJDTzNGTVczNXhtdzJSR3lETy1JekVHU0JnQTl4aTBuQy1zZHRmbHhlckdiamphZThfb0hmWkRRZnNNMmwwVHZWdXRFUkRUWFM4QWZwOU9FV0RSUUE1V1Fr?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-06T14:02:49",
+      "description": "Climate change-driven high summer temperatures linked to increase in obesity: Study Inshorts",
+      "summary": {
+        "phenomenon": "연구 결과에 따르면 여름철 고온 현상과 비만 증가 사이에 연관성이 있는 것으로 나타났습니다.",
+        "cause": "기후변화로 인해 심화된 여름철 고온 현상이 비만 증가와 연계된 원인적 요인으로 제시되었습니다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "기후변화",
+        "여름 기온",
+        "비만",
+        "고온 현상",
+        "건강"
+      ],
+      "language": "en",
+      "category": "international"
+    }
+  ],
+  "summary": {
+    "total_count": 69,
+    "domestic_count": 57,
+    "international_count": 12,
+    "top_keywords": [
+      "CDP",
+      "고려아연",
+      "기후변화 대응",
+      "기후변화",
+      "리더십 A-"
+    ],
+    "sentiment_breakdown": {
+      "positive": 57,
+      "negative": 8,
+      "neutral": 4
+    }
+  },
+  "period": "morning",
+  "period_label": "오전"
+}
