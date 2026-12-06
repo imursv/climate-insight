@@ -1,16 +1,16 @@
 {
   "date": "2026-12-06",
   "metadata": {
-    "collected_at": "2026-12-05T16:48:47.544627",
-    "total_articles": 21,
+    "collected_at": "2026-12-06T03:49:35.997054",
+    "total_articles": 52,
     "sources": {
-      "korean": 10,
-      "international": 11
+      "korean": 36,
+      "international": 16
     },
     "sentiment_distribution": {
-      "positive": 7,
-      "negative": 10,
-      "neutral": 4
+      "positive": 28,
+      "negative": 18,
+      "neutral": 6
     }
   },
   "articles": [
@@ -579,6 +579,827 @@
           "기후위기",
           "자연재해",
           "생계피해"
+        ]
+      }
+    },
+    {
+      "id": "c22fba84383b2924",
+      "title": "LG전자, 스페인서 기후변화 대응 사회공헌활동 확대 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0ZFh1d0ZRdWJNR2JFcGpYcmNiNzVmSVNXV2FaTVhfMlVJNW9XYy1zdVpVbzlBaF93X0lQend3QVZnYloycXFBcnRJSVo3cmRPSjBVbm1JQTMtZVnSAWBBVV95cUxOVnFzTUREM1JLencwZWpid1dBR1hHRkhSN2RKVTVDTlV5X1NTMWJyWmJLTjljVkdoRnE0TGpCUUhld0hxb3NPaWtLV0Q5dk4wR2hMdmZIcXZ0cHdPYmt2OTQ?oc=5",
+      "summary": null,
+      "source": "google_climate_ko",
+      "language": "ko",
+      "published_at": "2026-12-06T01:00:00",
+      "collected_at": "2026-12-06T03:45:41.348572",
+      "keywords_matched": [
+        "기후변화"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "LG전자",
+          "스페인",
+          "기후변화",
+          "사회공헌활동",
+          "기후변화 대응"
+        ]
+      }
+    },
+    {
+      "id": "f66d81ee2b56b587",
+      "title": "LG전자, 스페인서 기후변화 대응…사회공헌 확대 - 연합인포맥스",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1M3JXSlp4Tkl5OWpQSWNHTklmN1dCVHNNMzNJZF9OTkIxRlVOOHFkMExlZFZFbVh1YkoxSDA1RjFuUktLVDFQdEI4aWNyUW9NNVVuYmQ5UVNOX1U3Nlc4cVY3eXVMQjFwaFZlbFQ1VXQ?oc=5",
+      "summary": null,
+      "source": "google_climate_ko",
+      "language": "ko",
+      "published_at": "2026-12-06T02:03:29",
+      "collected_at": "2026-12-06T03:45:41.348596",
+      "keywords_matched": [
+        "기후변화"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "LG전자",
+          "스페인",
+          "기후변화 대응",
+          "사회공헌",
+          "친환경"
+        ]
+      }
+    },
+    {
+      "id": "3b3ef422cad0c9b6",
+      "title": "LG전자 \"현무암 가루로 이산화탄소 잡는다\"…스페인서 기후변화 대응 앞장 - 뉴시스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10cmQxYUo3VkZtUElFVkE2czk1aGF5MzBsM0M3bWZtcDlTY0xXMVVybGRaMEM1OTBHekp0NmdfTElndmJERWxWLUVaUU9rdWtRcG5pQy15TGVUc093RGdUSNIBeEFVX3lxTE15T25OSHBCb3A3MzJvV1lPS3o5Xzg4a0tBcnpPRGI0bmhCa1FyV2twVTF4NzRVUFEzZ19aUi05MUsxNUtBVUt6WGE5RV9JSWMyQ0owa0RqRlhQbDlTVUpDUi1jSVdWMWFVODBGN3RtY1QzUERJVlVmaQ?oc=5",
+      "summary": null,
+      "source": "google_climate_ko",
+      "language": "ko",
+      "published_at": "2026-12-06T01:00:00",
+      "collected_at": "2026-12-06T03:45:41.348616",
+      "keywords_matched": [
+        "기후변화"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "LG전자",
+          "현무암 가루",
+          "이산화탄소",
+          "기후변화",
+          "스페인"
+        ]
+      }
+    },
+    {
+      "id": "7425ad9c5a9d5cad",
+      "title": "HD건설기계, CDP 기후변화 대응 평가 2년 연속 최고 등급 - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5jb2lMcUJkd2IxVjN2QmFuVjNjWnl6RFRER0xkUGw0ZHI1d0Rkc2J4LTdCZk1LX2w2ZEJadmVJZGNWM0k4bnBTd2V1U0gyZDZCbG52X20ydWowM1Q1NHdteFRwVklQU19VM1dJZdIBckFVX3lxTE01NnM5M003MVFXeW5abE00Yld1bXpTaHdleDFXNTZiQkpoUWFaT3VxOWtoM3c0OXQwV2NYdTlzLXZFR3RRZ0VfUDVtbWhrbDI5OU5kVXREZGhUVmJvc1lpRWNJUmlLNXFEWHNWdFh5S1lIdw?oc=5",
+      "summary": null,
+      "source": "google_climate_ko",
+      "language": "ko",
+      "published_at": "2026-12-06T01:34:08",
+      "collected_at": "2026-12-06T03:45:41.348637",
+      "keywords_matched": [
+        "기후변화"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "HD건설기계",
+          "CDP",
+          "기후변화 대응",
+          "최고 등급",
+          "평가"
+        ]
+      }
+    },
+    {
+      "id": "b19b96c853151463",
+      "title": "HD건설기계, 기후변화 대응 성과…CDP 2년 연속 최고 등급 - 마켓인",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvbkQwcjJndkxLSERPZlFpS1V6MmFzbkY2OWFBSW1Sd3p0UV9aXy1wUzI2SzVFOXdUOFEtWFdlRlkyVHk2dGxkNnl2VWpJMXdKUGgtNFcyRzQ2RnljNk5BbWZWZk5Yb0ZzWG5HZy01cGRmR2c?oc=5",
+      "summary": null,
+      "source": "google_climate_ko",
+      "language": "ko",
+      "published_at": "2026-12-06T00:31:55",
+      "collected_at": "2026-12-06T03:45:41.348656",
+      "keywords_matched": [
+        "기후변화"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "HD건설기계",
+          "기후변화 대응",
+          "CDP",
+          "최고 등급",
+          "ESG"
+        ]
+      }
+    },
+    {
+      "id": "e92a69acf94961dc",
+      "title": "HD건설기계, 기후변화 대응 평가 2년 연속 최고 등급 - 서울경제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Jbkt6VWJGdkRNX2dYWTQxeGI3dlIwbl9sRXNFREFsSzNUd21xamVMcFBpR0dScWRqRHFjZHNvNXdTVHFydXZLU21wZWF0Q193QVHSAVNBVV95cUxNRWJ1ZDd2em9adzJoeUpWSzc2LXk3OGdHT2pnbHVvRGdiNVBGdEd0LXJmN0owRXJOa1QzUENtTFBVanU3NjZQclgzNTgtQTZuYUNiUQ?oc=5",
+      "summary": null,
+      "source": "google_climate_ko",
+      "language": "ko",
+      "published_at": "2026-12-06T02:27:22",
+      "collected_at": "2026-12-06T03:45:41.348675",
+      "keywords_matched": [
+        "기후변화"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "HD건설기계",
+          "기후변화",
+          "대응 평가",
+          "최고 등급",
+          "2년 연속"
+        ]
+      }
+    },
+    {
+      "id": "fd588db7d46dc1db",
+      "title": "[KHARN칸] 신성이엔지, CDP 기후변화평가 ‘B’ 등급 - kharn.kr",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qUzdicndOcWxYc2p2WnFHZmdzbnRWeXlzb2lkM3lfcjhmZDhmQ3JLWFZmb2hjdVRTclN5Qm1CZTMybktxYTMtb0FvdWFTRS1KNUVEcUdyeXdrLWM?oc=5",
+      "summary": null,
+      "source": "google_climate_ko",
+      "language": "ko",
+      "published_at": "2026-12-06T02:12:41",
+      "collected_at": "2026-12-06T03:45:41.348706",
+      "keywords_matched": [
+        "기후변화"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "신성이엔지",
+          "CDP",
+          "기후변화평가",
+          "B등급",
+          "기후변화"
+        ]
+      }
+    },
+    {
+      "id": "003b26093772582a",
+      "title": "HD건설기계, 기후변화 대응 평가 2년 연속 최고 등급 - 뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tZ3R3T0JXRG1wb0NpckVrZTJ5V3otam4xZjNvdWVJRzJMVWxpYzcwbFoxcno4ZV95MldERjgzQ3ZmZHdDcHVSSVY5OENLSDR0OFljWWUzUjJOTEpubDZCelkzZW0?oc=5",
+      "summary": null,
+      "source": "google_climate_ko",
+      "language": "ko",
+      "published_at": "2026-12-06T00:53:51",
+      "collected_at": "2026-12-06T03:45:41.348773",
+      "keywords_matched": [
+        "기후변화"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "HD건설기계",
+          "기후변화",
+          "대응 평가",
+          "최고 등급",
+          "2년 연속"
+        ]
+      }
+    },
+    {
+      "id": "cb3125ef4981599a",
+      "title": "LG전자, 스페인서 기후변화 대응 ‘스마트 그린’ 확대 - 아시아경제",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jOHRBN2R0SjhPa1pGQzhPdVZBcmI3U052NFRZZzRwczlURkZKaTNIbFBVWl9feXZlcTRfUUIwMDUxU2NQZWxrWUNVd0hFRlRrOEZYWWtqTUx3MXIyS3l1Rw?oc=5",
+      "summary": null,
+      "source": "google_climate_ko",
+      "language": "ko",
+      "published_at": "2026-12-06T01:00:00",
+      "collected_at": "2026-12-06T03:45:41.348788",
+      "keywords_matched": [
+        "기후변화"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "LG전자",
+          "스페인",
+          "기후변화 대응",
+          "스마트 그린",
+          "확대"
+        ]
+      }
+    },
+    {
+      "id": "0e07e897fb5a171b",
+      "title": "HD건설기계, 기후변화 대응 평가 2년 연속 최고 등급 - Chosunbiz",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSGxCc0dIOFgwSlV5WGtmbExMcDhuaV9rZFJ0ZUt4SlVMa0RwVHdXb3loM3BweXJTTE9pQjVNVEJpZElXTUVQSmVtTkFLVlcwYWNJQ3M4MmdzSDkwaHJ1OVpjYUlhVUJTRWJVczBJZVpWNzM3Q212YTNUMlE5UVh0eXY5dTLSAZgBQVVfeXFMUHRYRjlod1FFRk4wSE1Ub0RrQ1pJMGZ1T1ItRVhEcUZXV1V6MVl0WU9WbkNIMWR0X3VFeUQ5SjlQQm1YWXRPMHdvQWhSVmJhT3pPbF9TWEJjTnE0alk4SWk4Vk0walI5azJ3WmxVblJqRE14T21OUGt2Wm43NktHUzZpNWVUTmlOTXB5cExQY0ViNlg3eThFb1A?oc=5",
+      "summary": null,
+      "source": "google_climate_ko",
+      "language": "ko",
+      "published_at": "2026-12-06T01:06:00",
+      "collected_at": "2026-12-06T03:45:41.348807",
+      "keywords_matched": [
+        "기후변화"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "HD건설기계",
+          "기후변화 대응",
+          "최고 등급",
+          "평가",
+          "2년 연속"
+        ]
+      }
+    },
+    {
+      "id": "f632baad03b31180",
+      "title": "HD건설기계, CDP 기후변화 평가 2년 연속 'A등급' - 데일리안",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQzlrTEdQLWQxeUxhOXNRZFpmVmhyUDB2TnZ4YnBzQlF3T3p0dmRqZW95dWkyUGNmSWJWUVp6d1ZDZ2JYdGtjeUN3U1lDNklrLVBCM0NtaUZ4Si1WUko3MkhaS29hb2NNam5NbEFLeDJvc05XdlFUdld3M2QzTzhiMkxwVlp5TkZMbnpRTUtUWEg0WTlOZUk4T3dvaDJtdmwxUjMzLUhEZk9ONzlNeHgxNTIxdEpkcDQ5TjdWRjcyMWdkOE1RNDRjb1lic3RCVDRCTXpzLUhQaW9LTlgxLUxRUFY5WQ?oc=5",
+      "summary": null,
+      "source": "google_climate_ko",
+      "language": "ko",
+      "published_at": "2026-12-06T00:15:00",
+      "collected_at": "2026-12-06T03:45:41.348841",
+      "keywords_matched": [
+        "기후변화"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "HD건설기계",
+          "CDP",
+          "기후변화 평가",
+          "A등급",
+          "ESG"
+        ]
+      }
+    },
+    {
+      "id": "2b2be1a09096e20b",
+      "title": "잦은 비에 수온 상승...이상기후가 덮친 농어업계 - 조선일보",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPN2hsSVdvSDNSd2JoS3JvTHVfb0loU3VreDFUQkdiYk9Sby1McktncWJsQnBmdUM5VzR5RzBQOGlyV1Rhc2dSdHpSNlhfbzg5ZFNrZGJGME5MWEdYTVBSVW5HOUowNFJxX3pPamd0MVpudFlQb1djZzFQajBIMEpyUXZZcWJUZ0FOMy1hQTRB?oc=5",
+      "summary": null,
+      "source": "google_climate_ko",
+      "language": "ko",
+      "published_at": "2026-12-06T01:01:00",
+      "collected_at": "2026-12-06T03:45:41.348891",
+      "keywords_matched": [
+        "이상기후"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "negative"
+      },
+      "keywords": {
+        "keywords": [
+          "이상기후",
+          "수온 상승",
+          "농어업계",
+          "잦은 비",
+          "기후위기"
+        ]
+      }
+    },
+    {
+      "id": "db5aad84c9132497",
+      "title": "[기후위기-문명을 재설계하라 ⑩] 자연을 소비하던 문명에서, 자연과 공존하는 문명으로 - 뉴스버스",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjanl1Q0xFZmtYWUxLZ1lPN21pYk9GUVZSeVVsVF80VDdkQXlSWUFGbHktcVljYVBXSnBEVzBhekttVW9PTUtObHUyTGlRZ2VaMWEyNDJwblA1RDVma0dGRGhadVBLX2hIeFHSAW5BVV95cUxNLVFmd09iSFl1N0h4Q0t4TzhDY2prTGFwaG5OUTl4M1o4UU9aNFFfZnB2akg3aEtyd01OclcwajQ4TE1WN3gtSWxqSTZmdEY3dHFYcDNjWjk3RUZkdzFwVGdpa2RHLUR6blV4RUo5QQ?oc=5",
+      "summary": null,
+      "source": "google_climate_ko",
+      "language": "ko",
+      "published_at": "2026-12-05T18:36:20",
+      "collected_at": "2026-12-06T03:45:41.348923",
+      "keywords_matched": [
+        "기후위기"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "기후위기",
+          "문명",
+          "재설계",
+          "자연",
+          "공존"
+        ]
+      }
+    },
+    {
+      "id": "11452eb114c1b297",
+      "title": "지구 온난화 가속하면 금세기 말 ‘낙뢰’ 최대 140% 급증 - ESG비즈니스리뷰",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1aUk9zclBuaV9RUm96NzR0QzlWRGw3TDc1WFZGQU53dlJNQ0Rid3p6akJZb3RacmtZTFNpSmlrLTJrbmhpQXczMlNMd1o1NkhIbmFSWGJhb1lycGdJdWlUdXRMVmZYNGtfZ2Rqam4zZmJTWUk?oc=5",
+      "summary": null,
+      "source": "google_climate_ko",
+      "language": "ko",
+      "published_at": "2026-12-06T01:32:08",
+      "collected_at": "2026-12-06T03:45:41.349413",
+      "keywords_matched": [
+        "ESG"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "negative"
+      },
+      "keywords": {
+        "keywords": [
+          "지구 온난화",
+          "낙뢰",
+          "금세기 말",
+          "가속",
+          "급증"
+        ]
+      }
+    },
+    {
+      "id": "9553cc594d5fb0ce",
+      "title": "'고온·건조·강풍’ 경북 대형 산불 위험 날씨 발생 가능성 10배↑ … KAIST, 기후변화 영향 분석 - 워크투데이",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHWnNlZjZUS1N4amMtM2xOZmpYclZOQUxNT0JteHRtMDMxVFBTRTJFZ2o5dldLUFR0WUhqRHZ6TGVHNmxuYnMzWG5LdVFJaEk2ODYxUVVhT2tfeE1aMUU3aTVsT05KWWQxamtIdA?oc=5",
+      "summary": null,
+      "source": "google_climate_ko",
+      "language": "ko",
+      "published_at": "2026-12-06T03:00:00",
+      "collected_at": "2026-12-06T03:45:41.349649",
+      "keywords_matched": [
+        "기후변화"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "negative"
+      },
+      "keywords": {
+        "keywords": [
+          "대형 산불",
+          "기후변화",
+          "산불 위험",
+          "경북",
+          "KAIST"
+        ]
+      }
+    },
+    {
+      "id": "e6efe2873528b079",
+      "title": "[KHARN칸] [녹색건축한마당] 건물 탄소중립 해법 모색 - kharn.kr",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9McVNYaTlyU0hlb2Q1MzdfUEpwZktTTTZBUFBvZnJ3RlZ0UzRpSkhiUlBnSk80WVB2QU9mWkwwZlFDRXJhZmJSekxleVI0VzF1enFvNW9CMGN2UGc?oc=5",
+      "summary": null,
+      "source": "google_carbon_ko",
+      "language": "ko",
+      "published_at": "2026-12-06T00:21:18",
+      "collected_at": "2026-12-06T03:45:41.237043",
+      "keywords_matched": [
+        "탄소중립"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "녹색건축",
+          "탄소중립",
+          "녹색건축한마당",
+          "건물",
+          "해법모색"
+        ]
+      }
+    },
+    {
+      "id": "b3b60a95a93f5c2b",
+      "title": "동해시, ‘탄소중립포인트제’ 상반기 인센티브 1641만 원 지급 - 강원도민일보",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fQkFCQXlZNkJoMU5LRG1QYnJjSWQ5LWlQQzNqblBOSU1yY0pmRXcyT1FPbUc3VC0tYnJWc3ZjRkJqdGV4RUVhU25HMlF1YW9oUGU3b3pabEYya1F6MzZ5Yzg2eTVrYWM?oc=5",
+      "summary": null,
+      "source": "google_carbon_ko",
+      "language": "ko",
+      "published_at": "2026-12-06T00:16:06",
+      "collected_at": "2026-12-06T03:45:41.237071",
+      "keywords_matched": [
+        "탄소중립"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "동해시",
+          "탄소중립포인트제",
+          "인센티브",
+          "탄소중립",
+          "온실가스 감축"
+        ]
+      }
+    },
+    {
+      "id": "92a25796bf331035",
+      "title": "AI로 만든 탄소중립 보드게임…전남광주통합특별시 시소센터 청소년 동아리, 전국 경연대회 우수상 - 피앤피뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KVjc1ajFXUEo1OHJHNkQ3Xzh0eU5jbC1PeWRXUjdmenRkM1JvQ09zb0R1bXJNOE1xLVVMeWVPR3hlYWZIUnF6U241dWZjN3lDUDJCaUlNalRQalFjRnc?oc=5",
+      "summary": null,
+      "source": "google_carbon_ko",
+      "language": "ko",
+      "published_at": "2026-12-05T23:17:27",
+      "collected_at": "2026-12-06T03:45:41.237125",
+      "keywords_matched": [
+        "탄소중립"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "탄소중립",
+          "AI",
+          "보드게임",
+          "청소년 동아리",
+          "우수상"
+        ]
+      }
+    },
+    {
+      "id": "b9734c895b39ed90",
+      "title": "재생에너지 최대 약점 '변동성'…태양광·풍력 섞으면 줄어든다 - 연합뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1samZhT1I4eDhkRE13aktUbmw4cWtDbnZENjBxWk5iRUF0OFpjaHRzTXJWbnlBbGs5Tllnek12ZG95QzFCTEplaUROeGVsUzZnUVA5ZzNKRjNaelBiYUtyUNIBYEFVX3lxTE1samZhT1I4eDhkRE13aktUbmw4cWtDbnZENjBxWk5iRUF0OFpjaHRzTXJWbnlBbGs5Tllnek12ZG95QzFCTEplaUROeGVsUzZnUVA5ZzNKRjNaelBiYUtyUA?oc=5",
+      "summary": null,
+      "source": "google_energy_ko",
+      "language": "ko",
+      "published_at": "2026-12-05T21:03:01",
+      "collected_at": "2026-12-06T03:45:41.449999",
+      "keywords_matched": [
+        "재생에너지",
+        "태양광",
+        "풍력"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "재생에너지",
+          "변동성",
+          "태양광",
+          "풍력",
+          "약점 극복"
+        ]
+      }
+    },
+    {
+      "id": "efe8c037f7fb21de",
+      "title": "속도 못 내는 재생에너지 보급…내년 전망도 밝지 않다 [이슈분석] - 에너지경제신문",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xUHU5OFF6M21LUm1LUTZORGxmQjF0eS1NU1AycWdONzhoYTRXZXJyby05TXlGZzVJVjBXa1VGeGp3OTlIUU9Mb0N3ckU0V3RJRkk3bnBKYmR6Znc?oc=5",
+      "summary": null,
+      "source": "google_energy_ko",
+      "language": "ko",
+      "published_at": "2026-12-06T00:00:00",
+      "collected_at": "2026-12-06T03:45:41.450024",
+      "keywords_matched": [
+        "재생에너지"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "negative"
+      },
+      "keywords": {
+        "keywords": [
+          "재생에너지",
+          "보급",
+          "전망",
+          "에너지",
+          "이슈분석"
+        ]
+      }
+    },
+    {
+      "id": "44f7ff8ae7b4e00a",
+      "title": "태양광·풍력 최적 조합으로 발전 변동성 절반…재생에너지 확대 해법 - 산경투데이",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE16MnVWMGdOemxRekc3aXh6SnlVdThid3JzRGVZRnZyNmpGV2ZmZG5VRkhseFJic0pBa2JqQ2x6X1FKc0dkVXczVmVxU294d0ZYSXRkZ2JlaTdabnM3SnF6Y2l2SDJYNldibmRSaXZIdlPSAXRBVV95cUxOR0poTmdScnVBSGcyQU1OaG05SWpSWVBrbk9qWVJQc3VOSFk2VWFfenFZZjAyZHliT3h6RkQ3RjRCclozSHlobDk5NV9XUUdqcjY5RGxMdFpVb2E3dXNXZkFhdW1RZ2JiQVBHcHNJZHU4UkhvLQ?oc=5",
+      "summary": null,
+      "source": "google_energy_ko",
+      "language": "ko",
+      "published_at": "2026-12-06T01:43:19",
+      "collected_at": "2026-12-06T03:45:41.450044",
+      "keywords_matched": [
+        "재생에너지",
+        "태양광",
+        "풍력"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "태양광",
+          "풍력",
+          "발전 변동성",
+          "재생에너지",
+          "최적 조합"
+        ]
+      }
+    },
+    {
+      "id": "3b26568398d27c22",
+      "title": "HD건설기계, 기후대응 평가 2년 연속 최고 등급...인천캠퍼스 등 재생에너지 사용 비중 확대 - 중부일보",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tdzJWc0xZY2FseGFscGtoWmRPWVoyY24zOXgxVXFaWTM1bTFjQU52MndSekxvZi0yQlNvSkFKQTFKVkotcGlwTFQ3ZVFkNXFQb01zQnU5cElYUlNIWnlXT0lFZG5MVDNNZWZhMEh0QQ?oc=5",
+      "summary": null,
+      "source": "google_energy_ko",
+      "language": "ko",
+      "published_at": "2026-12-06T00:14:50",
+      "collected_at": "2026-12-06T03:45:41.450135",
+      "keywords_matched": [
+        "재생에너지",
+        "기후대응"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "HD건설기계",
+          "기후대응",
+          "최고 등급",
+          "재생에너지",
+          "인천캠퍼스"
+        ]
+      }
+    },
+    {
+      "id": "72f4485ed4c85378",
+      "title": "[에너지전환2050] 한전KPS, 화력 정비 넘어 풍력·수소로 확장 - 이뉴스투데이",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zeGRCSVFRNnd2eGtRUC1aNGd1aEJPSkpJd1FMZjJ4NVdQUk5tZGIwYm9rTlVPVTBIbmRndkYybVc5UzVBYU1xMTlaQ014ZjJWUWlyV3NyaERLaVlWS1NqT1lXM2tfZTlMQmZwYy05bTjSAXRBVV95cUxNbjZuWGVlenZPMGFCUXVGZU00RFdHR2NOQ2c1eWpRMTZCVTBwTGZsTE8wY0ZUSnF1V3hUMGE2MEI0SmFNcGN2a2l2Wk9XWmEwd09mN0YzWEhmTDlhWU03RmxpVVdvY3MwX01yd1ZuR2otZXlsNA?oc=5",
+      "summary": null,
+      "source": "google_energy_ko",
+      "language": "ko",
+      "published_at": "2026-12-06T02:52:48",
+      "collected_at": "2026-12-06T03:45:41.450395",
+      "keywords_matched": [
+        "풍력"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "한전KPS",
+          "에너지전환",
+          "풍력",
+          "수소",
+          "화력정비"
+        ]
+      }
+    },
+    {
+      "id": "128e7bbe8ffd2bee",
+      "title": "정전압 조정기 시장 2035년 전망: 재생에너지 연계와 전력망 현대화가 성장 견인 - 뉴스 및 통계 - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY3R1WThtbDJaSHhEMHIxX1BCbDl5Q1k1ME1Pc050TGtVNmc1cWUzNDlra0FQUjZBTUJTQ1dvTXc0SW9vcUdkWEctcTVFemNlNXRqVVVoLTRFSmdXNVl4T0NOcFFGX3gwWkVHQk9iVWNQSUVEa2QzdzZTZlNHTjY3Qkx1dFJYbFhENDM5SG9EdUJZejdmdFA0Tm9ISDlhcjVVTEVkQTlkT0IyMUVuUnRPdk1BMHFtSFl2Mi1BOGN5VXhhWmJFN0NfY0kzRndkcm9nVGEw?oc=5",
+      "summary": null,
+      "source": "google_energy_ko",
+      "language": "ko",
+      "published_at": "2026-12-05T17:46:05",
+      "collected_at": "2026-12-06T03:45:41.450995",
+      "keywords_matched": [
+        "재생에너지"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "정전압 조정기",
+          "재생에너지",
+          "전력망 현대화",
+          "시장 전망",
+          "전력망"
+        ]
+      }
+    },
+    {
+      "id": "4e29896fb0c5a417",
+      "title": "2035년 전력용 단자대 시장 전망: 전력망 현대화와 재생에너지가 성장 견인 - 뉴스 및 통계 - IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMFl4RnE3aU81LThPWFpaMkktb2dKOE9mQlpjWnNpeUVXQ3FoZTZJVnJTeHoyaUJ2M21PZTR6VzloOWIzZk5BSkQwUE5hQWEyMzd4MVJyRW9OSmt3MlJGaHV5VFZmcFJncERSNGJqMGdGaWdCR3p1dzVKMXlaZ3FQd2w3T2NzQmdTVDRtd0JiaXIzVzR5a2otU0JDYkdJNU5IZndEQWVabV9iN2t2b1cwMkRpZEJRLU5hLXN3VWV2dGdSZThkYVBnckE2Sk9xZlN5MENB?oc=5",
+      "summary": null,
+      "source": "google_energy_ko",
+      "language": "ko",
+      "published_at": "2026-12-05T17:41:05",
+      "collected_at": "2026-12-06T03:45:41.451092",
+      "keywords_matched": [
+        "재생에너지"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "positive"
+      },
+      "keywords": {
+        "keywords": [
+          "전력용 단자대",
+          "전력망 현대화",
+          "재생에너지",
+          "시장 전망",
+          "성장 견인"
+        ]
+      }
+    },
+    {
+      "id": "1a10d88e9d919c19",
+      "title": "[타보니]“그래도 4천만원 넘는 아반떼는 좀···” 신형 하이브리드, 좋아졌지만 가격·페달은 ‘숙제’",
+      "link": "https://www.khan.co.kr/article/202612061000001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "summary": null,
+      "source": "khan_society",
+      "language": "ko",
+      "published_at": "2026-12-06T01:00:00",
+      "collected_at": "2026-12-06T03:45:41.761574",
+      "keywords_matched": [
+        "전기차"
+      ],
+      "translation": null,
+      "sentiment": {
+        "sentiment": "neutral"
+      },
+      "keywords": {
+        "keywords": [
+          "아반떼 하이브리드",
+          "연비",
+          "가격",
+          "정숙성",
+          "시승기"
+        ]
+      }
+    },
+    {
+      "id": "f99f7931c09c6180",
+      "title": "Opinion: The view of climate change from Savoonga brings with it a call to action - Anchorage Daily News",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOeml2YnV2LXZYdjFDa2I3NFVodlp4SEVENkNpRl9neFBfdFFTNE14d3dyUkFicG1KWjBQakRTS24xQjRkWFBJSjgtclJiSU9GVkc0emlWaGVmRUdJMzBOSVRKR1NEX0VyWkU1VXgxVzFHcE15OUxWSEtwd0RjMWhEQ3U2SHF2NXRLakJYaVZiLV9SMy02WWlmd2JxdWxraFNYS0tWVHd0ZjlQQmlxaWRSc3JNdm5OM3VYTXc2QUh3?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-05T17:20:43",
+      "collected_at": "2026-12-06T03:45:42.271167",
+      "keywords_matched": [
+        "climate change"
+      ],
+      "translation": {
+        "title_ko": "오피니언: 사붕가에서 바라본 기후변화의 시각은 행동을 촉구한다"
+      },
+      "sentiment": {
+        "sentiment": "negative"
+      },
+      "keywords": {
+        "keywords": [
+          "기후변화",
+          "사붕가",
+          "행동 촉구",
+          "기후위기",
+          "알래스카"
+        ]
+      }
+    },
+    {
+      "id": "db3a4c7909cfacbd",
+      "title": "Climate change poses a direct risk to Southeast Asia’s power systems - Nation Thailand",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55TzBhNUlnNWxxM0t1bkhDUEw4MzJnRE11LXNnU09waC1CSl9LcWRIZG1oWXZfeF9wZnJfT2JhY0Zob3g1ZERRNVNSdkVuT09NT2dVTkZ4bF9JV2JxNnNBSTJR?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-06T01:24:00",
+      "collected_at": "2026-12-06T03:45:42.271582",
+      "keywords_matched": [
+        "climate change"
+      ],
+      "translation": {
+        "title_ko": "기후변화, 동남아시아 전력 시스템에 직접적인 위험 초래 - 네이션 타일랜드"
+      },
+      "sentiment": {
+        "sentiment": "negative"
+      },
+      "keywords": {
+        "keywords": [
+          "기후변화",
+          "동남아시아",
+          "전력시스템",
+          "전력망",
+          "위험"
+        ]
+      }
+    },
+    {
+      "id": "65847b385f855f18",
+      "title": "Bold action needed on climate change - Modern Ghana",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMmh1ZzF2bDFFQ3RNT1RES240NUNoVy1iVkZfOTdsRUxOVmlGM0NWcEd5TGpLaG1RcFU1QjVSaVdIRGg1dFhudHlucTFqTzk4ZExQRE9YVDZoRHlpOTdtdkZhc2hVdVFHeHY5QXpPdTdHVVd0ZVE3UVBWTEh0UGszejlkOFdaLU5CTEHSAYgBQVVfeXFMTXJZLVFFNGZxNm51cDd3TmllNkRvYWpuSmQ2V0ZDMWZfYnhrZXh4c1lxdTh0Z1RKMXh0dlUtMWxhU3Z1VjFpbUY5RW13dmpmampNYjZNS1RZeXlNbXh6cDV3ZzFVRXBNLWgyY2ZDNV9rWFpINjNKX0hGSWFmZ2Z4RER4OVgydFd2Qw?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-05T22:16:00",
+      "collected_at": "2026-12-06T03:45:42.271855",
+      "keywords_matched": [
+        "climate change"
+      ],
+      "translation": {
+        "title_ko": "기후변화에 대한 과감한 조치 필요 - 모던 가나"
+      },
+      "sentiment": {
+        "sentiment": "negative"
+      },
+      "keywords": {
+        "keywords": [
+          "기후변화",
+          "과감한 조치",
+          "기후위기",
+          "행동 촉구",
+          "가나"
+        ]
+      }
+    },
+    {
+      "id": "67fab4915f0d28bd",
+      "title": "Global warming could be making you fat — why hotter summers are bad for your waistline - New York Post",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOHp1c01YNHFCSHNNNzhYX1M5SGFfaDR2T1JrdktlOUVkYWtkMVQ0NFNJM0dGZHRUQUdOcjQ3d28wR0xtb1ZKYWZTQmxVSHdFcGV0THJyeWxxSEd3RkZNVXhGT2lWUWZEamh5ak5iSGoxZTZYM3M1SGJsSlZzOGhwcmlWWmxTVjF0QXdHXzVyV19kUktMbkE?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-05T16:50:00",
+      "collected_at": "2026-12-06T03:45:42.272287",
+      "keywords_matched": [
+        "global warming"
+      ],
+      "translation": {
+        "title_ko": "지구 온난화가 당신을 살찌게 만들 수 있다 — 더 더워진 여름이 허리둘레에 안 좋은 이유 - 뉴욕 포스트"
+      },
+      "sentiment": {
+        "sentiment": "negative"
+      },
+      "keywords": {
+        "keywords": [
+          "지구온난화",
+          "비만",
+          "체중 증가",
+          "폭염",
+          "건강"
+        ]
+      }
+    },
+    {
+      "id": "fa3ba246bd09e043",
+      "title": "COP31: the case for a standing review between conferences - Devpolicy Blog from the Development Policy Centre",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNblhWS2pKMVlha3VSQkp0SjNzTjRhWEV2YmJQM0FPSEFjcnZseEJFVkpMdzhoVDZic2QzeHY1c1hTLS1mSk1ReW1tOEh4MkJZMUpGeFZhR0xqcTVZODdiQUdnZU9vTExmN09xY0RMTUtmdVFxcVpTZHNZZ2ppQnZRTkc3UmY2Zw?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-05T19:08:54",
+      "collected_at": "2026-12-06T03:45:42.272359",
+      "keywords_matched": [
+        "COP"
+      ],
+      "translation": {
+        "title_ko": "COP31: 총회 간 상설 검토 체계 도입의 필요성 - 개발정책센터 Devpolicy 블로그"
+      },
+      "sentiment": {
+        "sentiment": "neutral"
+      },
+      "keywords": {
+        "keywords": [
+          "COP31",
+          "유엔기후변화협약 당사국총회",
+          "상설 검토",
+          "기후 정책",
+          "국제 협약"
         ]
       }
     }
