@@ -1,0 +1,1659 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T01:06:54.219213",
+  "briefing": {
+    "opening": "Good day. We now begin today's climate briefing for December 11, 2026.",
+    "sections": [
+      {
+        "title": "⚠️ Global Extreme Weather and Record High Temperature Crisis",
+        "content": "This past November, the Earth crossed a critical climate change threshold, once again breaking global temperature records [35]. The climate science community has expressed deep shock, projecting that extreme heatwaves in 2027 will surpass even the records set in 2026 [10, 58, 61]. These climate anomalies have already hit agriculture and broader ecosystems hard; the United Kingdom, for instance, suffered historic low crop yields and massive economic losses due to record-breaking heatwaves and drought [59]. Furthermore, medical research continues to emerge indicating that climate change is escalating human disease and health risks [36, 38, 51].",
+        "tone": "urgent"
+      },
+      {
+        "title": "🔴 Ecosystem Disruption and Threats to Key Logistics and Marine Infrastructure",
+        "content": "Climate change is rapidly destabilizing natural ecosystems, causing seasonal timetable anomalies such as winter magnolia blooms [9]. While topsoil loss from erosion and urbanization comes under sharp focus, transit disruptions in the Panama Canal driven by the climate crisis are straining the global logistics system [11, 54]. In addition, concerns over coastal damage are mounting as a massive subsurface warm-water surge, known as a 'coastal trapped Kelvin wave,' is forecast to reach the California coast [62]. The Food and Agriculture Organization of the United Nations (FAO) has also highlighted climate change as a primary driver shaping future food safety risks [42].",
+        "tone": "urgent"
+      },
+      {
+        "title": "🇰🇷 Climate Policy and Institutional Realignment Amid a Crisis in Multilateralism",
+        "content": "Ahead of COP31, concerns have been raised that a crisis in multilateralism is surfacing within global climate crisis response efforts [6]. Amid these developments, the South Korean government officially approved its Second Biennial Transparency Report (BTR), the nation's carbon neutrality scorecard to be submitted to the United Nations [17]. On the regulatory front, greenhouse gas emissions management for buildings is being substantially tightened [7]. In addition, the Ministry of Climate is reviewing regulatory exemptions for grid interconnection of small-scale solar power and seeking to ease renewable energy bottlenecks by granting preferential grid access to 'Sunlight Income Villages' [29, 31].",
+        "tone": "neutral"
+      },
+      {
+        "title": "🌱 Mitigation Achievements of Domestic and International Industries and Local Governments",
+        "content": "In the domestic industrial sector, companies including DL E&C, Hanwha, and Samyang Corporation proved their global greenhouse gas reduction capabilities by earning the highest 'A' rating and Leadership A status in the CDP Climate Change assessment [1, 2, 3, 4, 8]. Grassroots communities also delivered notable progress, with 70 apartment complexes in Gwangju Metropolitan City reducing 2,028 tons of greenhouse gas emissions through energy conservation practices [26]. Local governments are actively promoting carbon neutrality points, eco-friendly vehicle deployment, and the expansion of charging infrastructure [12, 16, 24]. Internationally, momentum toward accelerating the energy transition continues, with the German government approving a renewable energy reform package [63].",
+        "tone": "positive"
+      }
+    ],
+    "closing": "As global temperature rise and extreme weather events intensify, multifaceted mitigation efforts across governments, businesses, and civil society remain urgently required. This concludes today's climate briefing."
+  },
+  "articles": [
+    {
+      "id": "1",
+      "title": "DL E&C Receives Top 'A' Grade in Climate Change Response Assessment - The Hankyoreh",
+      "original_title": "DL이앤씨, 기후변화 대응 평가 최고 A등급 획득 - 한겨레",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uV1d0QmJwSUpnd09HT0FFSWRpX0t6c2JxeFM4NHYxcFpzdHpQSHctRVcyeEpXZE94WWNYaFdtajRNTDhLNjY2LTJwUl9HV09UY2k2eWVkeXZ4bTNKcHdRTzRGeUhFeFVfMUJBM29NZ1NhQQ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-10T12:46:00",
+      "description": "DL E&C receives top 'A' grade in climate change response assessment - The Hankyoreh",
+      "summary": {
+        "phenomenon": "DL E&C has obtained the highest rating of 'A' in a climate change response assessment.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "DL E&C",
+        "Climate Change Response",
+        "Grade A",
+        "Assessment",
+        "Top Grade"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "DL이앤씨, 기후변화 대응 평가 최고 A등급 획득 한겨레"
+    },
+    {
+      "id": "2",
+      "title": "Hanwha Secures CDP 'Leadership A' in Climate Change Response for 3 Consecutive Years - Kosca News",
+      "original_title": "한화, CDP 기후변화대응 3년 연속 '리더십 A' - 전문건설신문",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOYWpSZjhnN24xdWF6c3FFbExsT1NJdUYtdXI3YU4yMVVoT0NEbVFEeTd0WDdpLVl1eU5nRVpmYWlXZjR5TFdKTnVyWW16R2VKaEM1MFY4ajFWSFl2M0VfQTFXZ3V1emRfN0xR?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-11T00:00:00",
+      "description": "Hanwha secures CDP 'Leadership A' in climate change response for 3 consecutive years - Kosca News",
+      "summary": {
+        "phenomenon": "Hanwha has achieved the 'Leadership A' rating in the CDP Climate Change assessment for three consecutive years.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Hanwha",
+        "CDP",
+        "Climate Change Response",
+        "Leadership A",
+        "Three Consecutive Years"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "한화, CDP 기후변화대응 3년 연속 '리더십 A' 전문건설신문"
+    },
+    {
+      "id": "3",
+      "title": "Samyang Corporation Obtains 'Grade A' in CDP Climate Change Assessment - C1 News",
+      "original_title": "삼양사, CDP 기후변화 평가 ‘A등급’ 획득 - 씨원뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YZEQzRW5PdzBEWnUwdS1rTWZoblpVSDlDUlRPNGFXNE4ya3pYdmo5aS1IV01tYURyUkVEd29taDBQMU9LM1VseFRoVmtQUHhTYlFDNHdxV1ZSZEFlejR4UUxYazVOMDg?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-10T17:29:56",
+      "description": "Samyang Corporation obtains 'Grade A' in CDP climate change assessment - C1 News",
+      "summary": {
+        "phenomenon": "Samyang Corporation has earned an 'A' grade in the CDP Climate Change assessment.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Samyang Corporation",
+        "CDP",
+        "Climate Change",
+        "Grade A",
+        "Assessment"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "삼양사, CDP 기후변화 평가 ‘A등급’ 획득 씨원뉴스"
+    },
+    {
+      "id": "4",
+      "title": "DL E&C Earns 'Top CDP Climate Change Rating'… Spotlight on Greenhouse Gas Reduction Performance - BizWorld",
+      "original_title": "DL이앤씨, 'CDP 기후변화 최고등급'…온실가스 감축 실적 주목 - 비즈월드",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40TDZvQzRBN0gxRzk5VHRjZFRFZ281Y1hqNklxVlpXN2VfaEVRQWd3SW1sb0NLQm1UTWpRMDZCYzFvNHlvY2dMSmY0NzV4bm9mMWZGMU1GbnVqRF9yVFN4ak50czcwQUV6SHc?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-10T14:34:00",
+      "description": "DL E&C earns 'top CDP climate change rating'… Spotlight on greenhouse gas reduction performance - BizWorld",
+      "summary": {
+        "phenomenon": "DL E&C garnered attention for its greenhouse gas reduction performance after achieving the highest rating in the CDP Climate Change assessment.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "DL E&C",
+        "CDP",
+        "Climate Change",
+        "Top Grade",
+        "Greenhouse Gas Reduction"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "DL이앤씨, 'CDP 기후변화 최고등급'…온실가스 감축 실적 주목 비즈월드"
+    },
+    {
+      "id": "5",
+      "title": "DL E&C Achieves Highest Grade 'A' in CDP Climate Change Response Assessment - BizTribune",
+      "original_title": "DL이앤씨, CDP 기후변화 대응 평가 최고등급 ‘A’ 획득 - 비즈트리뷴",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9xdDlKaFNWMDg5b0J3bTNNMlVvU2tyOXFucktBRnNKY0xfTVRZU3g5d2h0VFk5OUg4aUZhbE9vOTVVMXBudzZqYnRwWmJnS2pKN08tSzhOcUw5c0VkUVMweVBMRFJqZlpTbDBGQmVxMGw?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-10T14:06:00",
+      "description": "DL E&C achieves highest grade 'A' in CDP climate change response assessment - BizTribune",
+      "summary": {
+        "phenomenon": "DL E&C has obtained the top grade of 'A' in the CDP Climate Change response assessment.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "DL E&C",
+        "CDP",
+        "Climate Change Response",
+        "Top Grade",
+        "Assessment"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "DL이앤씨, CDP 기후변화 대응 평가 최고등급 ‘A’ 획득 비즈트리뷴"
+    },
+    {
+      "id": "6",
+      "title": "COP31: Crisis of Multilateralism Surfacing Ahead of Climate Crisis - Future Korea",
+      "original_title": "COP31, 기후위기보다 먼저 드러난 다자주의의 위기 - 미래한국",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tMjVQWjdHenFESnRIVVBFV3doVEdZaFJaNEtISXBUaE8tYkczdFhYOWNoS2h5NEczTmtqempwazdWZUFZbWxwUGdFRUJtQ0stZlpvNlhLREdSVWxqWHR1bzNheU9pRHAtcVlMcXE2NUs2UQ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-10T10:06:39",
+      "description": "COP31: Crisis of multilateralism surfacing ahead of the climate crisis - Future Korea",
+      "summary": {
+        "phenomenon": "In relation to COP31, a crisis of multilateralism has begun to emerge even before addressing the climate crisis itself.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "COP31",
+        "Climate Crisis",
+        "Multilateralism",
+        "International Cooperation",
+        "Crisis"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "COP31, 기후위기보다 먼저 드러난 다자주의의 위기 미래한국"
+    },
+    {
+      "id": "7",
+      "title": "Strengthening the Management of Building Greenhouse Gas Emissions - Eco-Times",
+      "original_title": "건축물 온실가스 배출량 관리 강화 - 환경일보",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBYZDdhNlp1UDFkUkhvUlRkLTJraFNpVXNSYmp6d1RPWi1zR0I1Uko0ZC1WRnc4SWxYQ1NPY3BkeVhhdjE2by1jbnNZTHBtRWMwYzFKa1NXTlRTSmVhbHR0VUlULWNmejZr?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-11T00:10:41",
+      "description": "Strengthening the management of building greenhouse gas emissions - Eco-Times",
+      "summary": {
+        "phenomenon": "Regulations and management oversight regarding greenhouse gas emissions from buildings are being tightened.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Buildings",
+        "Greenhouse Gas",
+        "Emissions",
+        "Strengthened Management",
+        "Environment"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "건축물 온실가스 배출량 관리 강화 환경일보"
+    },
+    {
+      "id": "8",
+      "title": "DL E&C Attains Top 'A' Grade in Climate Change Response Assessment, Proving Global Environmental Management Competitiveness - Herald Economy",
+      "original_title": "DL이앤씨, 기후변화 대응 평가 최고 A등급 획득…글로벌 환경경영 경쟁력 입증 - 헤럴드경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hUElTV2dSY0p1azVLMU1FZUE1VHMxRC11bFptekxLMFJidTZPZGg0T2pOUndpVEdJNFRRdUtSOEcwTC1pU0g3R1RaUHZ6UGpuSHNuM19n?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-10T11:58:47",
+      "description": "DL E&C attains top 'A' grade in climate change response assessment, proving global environmental management competitiveness - Herald Economy",
+      "summary": {
+        "phenomenon": "DL E&C demonstrated its global environmental management competitiveness by securing the highest 'A' grade in a climate change response assessment.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "DL E&C",
+        "Climate Change Response",
+        "Grade A",
+        "Environmental Management",
+        "Competitiveness"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "DL이앤씨, 기후변화 대응 평가 최고 A등급 획득…글로벌 환경경영 경쟁력 입증 헤럴드경제"
+    },
+    {
+      "id": "9",
+      "title": "[Environment Special Feature] Magnolias Mistaking Winter for Spring… Nature's Timetable Altered by the Climate Crisis - Korea Media News",
+      "original_title": "[환경 기획특집] 겨울에 봄을 착각한 목련… 기후위기가 바꾸는 자연의 시간표 - 한국미디어뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PT0pqX1MwRlNzbTJzc2ZjRjZLRC02OHRlNUtLWEFwa3cyVnowcDhialVTczhUWC1IeHFxTHNKUU5QM2d2UHhpbHFmU1RZUnJLUEVVdXh2WlBTSk9GcHBpYnpHS01kQQ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-10T14:25:58",
+      "description": "[Environment Special Feature] Magnolias mistaking winter for spring… Nature's timetable altered by the climate crisis - Korea Media News",
+      "summary": {
+        "phenomenon": "Disruptions in nature's timetable have been observed, with phenomena such as magnolias blooming prematurely in winter after mistaking it for spring.",
+        "cause": "Attributed to the impacts of the climate crisis; however, specific scientific details were not specified in the article.",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate Crisis",
+        "Magnolia",
+        "Nature",
+        "Winter",
+        "Ecosystem"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "[환경 기획특집] 겨울에 봄을 착각한 목련… 기후위기가 바꾸는 자연의 시간표 한국미디어뉴스"
+    },
+    {
+      "id": "10",
+      "title": "Climate Change: 2027 Heatwaves Projected to Break 2026 Records - Vietnam.vn",
+      "original_title": "기후 변화: 2027년 폭염은 2026년 기록을 깰 것으로 예측됩니다. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ01VVTRWVHpIRDE3V091QU1WbldkUUFweG9tajd3QUR0VUJXLTJiazhyR0NkVktBaTdVRVVOb01SZkFzRWR0TG53cjVQZjhCZFF3MHc3TEdJd2ZDZ0xSb29YVGtkcjcydUNUV1BXWFNrSW5fbFBEV0RSRVY1cTdQYUNkLW40U0dtZkpfcUN0WQ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-11T00:30:57",
+      "description": "Climate change: 2027 heatwaves projected to break 2026 records - Vietnam.vn",
+      "summary": {
+        "phenomenon": "Driven by climate change, heatwaves in 2027 are projected to surpass the heatwave records set in 2026.",
+        "cause": "Climate change (specific scientific causes were not mentioned in the article)",
+        "outlook": "Heatwaves in 2027 are forecast to break the records set in 2026."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate Change",
+        "Heatwave",
+        "Record-Breaking",
+        "Forecast",
+        "Abnormally High Temperatures"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "기후 변화: 2027년 폭염은 2026년 기록을 깰 것으로 예측됩니다. Vietnam.vn"
+    },
+    {
+      "id": "11",
+      "title": "[C1 Environmental Report] Dec. 11, 2026 In-Depth Soil Series ⑥ Soil is Disappearing: Soil Erosion, Climate Change, and Urban Soil - C1 News",
+      "original_title": "【C1 환경보고서】 2026.12.11 토양환경 집중기획 ⑥ 흙이 사라지고 있다, 토양 침식과 기후변화 그리고 도시의 흙 - 씨원뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KSl9KTGg1WmM2c1RhQnVHdVkyWkpUQzlTeE56QlU2bFBVLWIwS2hPV1NtbHFKRmFoV0FpMi11ZUFEOWhRV3pHV213VkZkV25LOFdZTXhJc2lDLUJZYVEzUHF1V0tteVk?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-10T21:41:47",
+      "description": "[C1 Environmental Report] Dec. 11, 2026 In-Depth Soil Series ⑥ Soil is Disappearing: Soil Erosion, Climate Change, and Urban Soil C1 News",
+      "summary": {
+        "phenomenon": "According to a report by C1 News on December 11, 2026, the issue of soil depletion driven by soil erosion, climate change, and urbanization was highlighted.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "soil environment",
+        "soil erosion",
+        "climate change",
+        "urban soil",
+        "environmental report"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "【C1 환경보고서】 2026.12.11 토양환경 집중기획 ⑥ 흙이 사라지고 있다, 토양 침식과 기후변화 그리고 도시의 흙 씨원뉴스"
+    },
+    {
+      "id": "12",
+      "title": "Gangneung City Disburses KRW 45 Million in Carbon Neutrality Points; 100 Households Donate - Yonhap News",
+      "original_title": "강릉시, 탄소중립 포인트 4천500만원 지급…100가구는 기부 - 연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tbnVwLXlYZFFZSmU3MTZlV3FBb3RtRWtmX0JwU3liaENNT3hib2s2aERHZEtTdW5EUlFYVGU1R2VFempPZDlKMkpZS3l2cWZha1hhNDFSZUpYQ2fSAWBBVV95cUxQeDR0andYYjNvcU1JdU81bEpMeFJ3WEt0RHRvdzR5c1ZGLUVSaVRrazlUMVRfeEs2SVpMWGRYNERHNTk2ZW1ucFNIbE1wT2hqTjNGMnRONmxqZWlOSE80bEo?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-11T00:35:28",
+      "description": "Gangneung City Disburses KRW 45 Million in Carbon Neutrality Points; 100 Households Donate Yonhap News",
+      "summary": {
+        "phenomenon": "Gangneung City disbursed 45 million KRW in Carbon Neutrality Points, with 100 households donating their reward proceeds.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Gangneung City",
+        "Carbon Neutrality Point",
+        "donation",
+        "greenhouse gas reduction",
+        "incentive"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "강릉시, 탄소중립 포인트 4천500만원 지급…100가구는 기부 연합뉴스"
+    },
+    {
+      "id": "13",
+      "title": "Seogwipo City Successfully Concludes 2026 Carbon Neutrality Practice Leading Villages Performance Review - Headline Jeju",
+      "original_title": "서귀포시, 2026년 탄소중립 실천 선도마을 성과보고회 성황리 개최 - 헤드라인제주",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIRWpSalg0LV9jdHhiVG9walNndk5WaWRWYTFKZmpRbmw1NXJqc0V4UEpOR3J1TkE5TEFmRUlrZkVoVFRLOU9HSGtkYU9TVDlUZG9jUkdOcWZyY1YzTGRpVWdFNENYa0tUTFRnNnVGUWlBSzg?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-11T00:18:47",
+      "description": "Seogwipo City Successfully Concludes 2026 Carbon Neutrality Practice Leading Villages Performance Review Headline Jeju",
+      "summary": {
+        "phenomenon": "A performance reporting conference for the 2026 Carbon Neutrality Practice Leading Villages was held in Seogwipo City.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Seogwipo City",
+        "carbon neutrality",
+        "leading village",
+        "performance review",
+        "climate action"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "서귀포시, 2026년 탄소중립 실천 선도마을 성과보고회 성황리 개최 헤드라인제주"
+    },
+    {
+      "id": "14",
+      "title": "Rice Straw, Chaff, and Livestock Manure Repurposed as Carbon Reduction Resources: Paving a New Way for Agricultural Carbon Neutrality - Food Icon",
+      "original_title": "볏짚·왕겨·가축분이 탄소 감축 자원으로… 농업 탄소중립 새 길 열린다 - 푸드아이콘",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RMFdyUW42bHQ4TVA4RGdobTA3ZzFDbVlLeGJnMjljNlJfWHVyQV90NEJpR3hyTnR2TnZldzJPSjU2dEllbjN0V0l3UU9TN3AzTWtleUVKS0tJb0c0bnJHMjV1eGdISUZMNzlhVQ?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-11T00:12:00",
+      "description": "Rice Straw, Chaff, and Livestock Manure Repurposed as Carbon Reduction Resources: Paving a New Way for Agricultural Carbon Neutrality Food Icon",
+      "summary": {
+        "phenomenon": "Agricultural by-products such as rice straw, chaff, and livestock manure are being utilized as carbon abatement resources, presenting a new pathway toward carbon neutrality in agriculture.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "rice straw",
+        "chaff",
+        "livestock manure",
+        "carbon reduction",
+        "carbon neutrality"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "볏짚·왕겨·가축분이 탄소 감축 자원으로… 농업 탄소중립 새 길 열린다 푸드아이콘"
+    },
+    {
+      "id": "15",
+      "title": "Gangneung City Turns Energy Conservation into Incentives, Disbursing Carbon Neutrality Points - Newszoom",
+      "original_title": "강릉시, 에너지 절약이 인센티브로... 탄소중립포인트 지급 - 뉴스줌",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBudjdEWHgwOE8zTFlCWWZpTXpFdWtrbjA1a19FWkwyTEVlRmVvN0dDaUhDd2wxZlBDcHZXRlNMb3ZmaUdz?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-10T22:20:00",
+      "description": "Gangneung City Turns Energy Conservation into Incentives, Disbursing Carbon Neutrality Points Newszoom",
+      "summary": {
+        "phenomenon": "Gangneung City disbursed Carbon Neutrality Points as incentives for energy conservation efforts.",
+        "cause": "Awarding incentives to citizens in recognition of their energy-saving practices.",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Gangneung City",
+        "energy conservation",
+        "incentive",
+        "Carbon Neutrality Point",
+        "disbursement"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "강릉시, 에너지 절약이 인센티브로... 탄소중립포인트 지급 뉴스줌"
+    },
+    {
+      "id": "16",
+      "title": "Jincheon County Expands Eco-Friendly Vehicles and Eases Charging Inconvenience, Leading Carbon Neutrality Realization - K-Life TV",
+      "original_title": "진천군, 친환경차 보급↑ 충전 불편↓…탄소중립 실현 앞장 - K-Life TV",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBb2FPLS16d3cxU0RjaGtiUkc0VnNwOHNJczA2Nk5pN3drVXhySHFCdkYwMHExdGswR2lQbl9FWktOZXR0STZTcC1jVWdIbWdMYTg2MjVsdXVfX0dqYWVlZXJYMDREek50dmczUw?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-10T21:36:06",
+      "description": "Jincheon County Expands Eco-Friendly Vehicles and Eases Charging Inconvenience, Leading Carbon Neutrality Realization K-Life TV",
+      "summary": {
+        "phenomenon": "Jincheon County has expanded the deployment of eco-friendly vehicles and taken steps to resolve charging inconveniences to advance carbon neutrality.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Jincheon County",
+        "eco-friendly vehicle",
+        "carbon neutrality",
+        "charging infrastructure",
+        "deployment expansion"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "진천군, 친환경차 보급↑ 충전 불편↓…탄소중립 실현 앞장 K-Life TV"
+    },
+    {
+      "id": "17",
+      "title": "Government Approves South Korea's 2nd Biennial Transparency Report (BTR), the Nation's Carbon Neutrality Scorecard for the UN - https://www.climatepol.com/",
+      "original_title": "정부, 유엔에 제출하는 한국의 탄소중립 성적표 제2차 격년투명성보고서(BTR) 의결 - https://www.climatepol.com/",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iVlJVemNIdGxrSEdkLWh4NGl4eVlERDJ3WDNIay1renZsc1Jvd3pIYW9GbzRaSjViYW1xLUlfeXBRNGVrZlZod0UtWXZUYkpxTUpNUDdvdWRIOEIzOGRBekJrSGdMTkZoTEtVVA?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-10T16:01:59",
+      "description": "Government Approves South Korea's 2nd Biennial Transparency Report (BTR), the Nation's Carbon Neutrality Scorecard for the UN https://www.climatepol.com/",
+      "summary": {
+        "phenomenon": "The South Korean government has passed the 2nd Biennial Transparency Report (BTR), which serves as the country's carbon neutrality progress report to be submitted to the United Nations (UN).",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "carbon neutrality",
+        "Biennial Transparency Report",
+        "BTR",
+        "United Nations",
+        "government"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "정부, 유엔에 제출하는 한국의 탄소중립 성적표 제2차 격년투명성보고서(BTR) 의결 https://www.climatepol.com/"
+    },
+    {
+      "id": "18",
+      "title": "Jincheon County Accelerates Carbon Neutrality by Expanding Eco-Friendly Vehicles and Reducing Charging Bottlenecks - Korea Sisa Economic News",
+      "original_title": "진천군, 친환경차 보급 늘리고 충전 불편 줄이고…탄소중립 실현 앞장 - 한국시사경제",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zTHVLUXRzVkFySlVQaENKQTRZSGxCWXFaS2o5U2JjOS1fS2dnN3JPakJ0RUw3Z01sLXhYUnpQQTI3eHhWUFlEQ3l6ZmEwTjVwQ1U3eHY4R0prdXFmZ1ZqQnBxY0hiaW41M3c?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-10T23:31:43",
+      "description": "Jincheon County Accelerates Carbon Neutrality by Expanding Eco-Friendly Vehicles and Reducing Charging Bottlenecks Korea Sisa Economic News",
+      "summary": {
+        "phenomenon": "Jincheon County is pursuing carbon neutrality by expanding the rollout of eco-friendly vehicles and upgrading charging infrastructure.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Jincheon County",
+        "eco-friendly vehicle",
+        "carbon neutrality",
+        "charging infrastructure",
+        "deployment expansion"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "진천군, 친환경차 보급 늘리고 충전 불편 줄이고…탄소중립 실현 앞장 한국시사경제"
+    },
+    {
+      "id": "19",
+      "title": "Jincheon County Supplies 669 Eco-Friendly Vehicles, Accelerating Carbon Neutrality with Expanded Charging Facilities - Public News",
+      "original_title": "진천군, 친환경차 669대 보급...충전시설 확충으로 탄소중립 속도 - 퍼블릭뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aNEg1ZXZHYWhETU1BUVdULWZYMDVlMUhIQzNiNE04U19WYml5bEMzcm9jeXFwQTZ4VUxBZmxudkxWUjlINjdPTGw0VHpoVTV1UlUyOFZsM2tCX2pvQXdtN3hiUG43bTZDMmNj?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-10T23:38:51",
+      "description": "Jincheon County Supplies 669 Eco-Friendly Vehicles, Accelerating Carbon Neutrality with Expanded Charging Facilities Public News",
+      "summary": {
+        "phenomenon": "Jincheon County deployed 669 eco-friendly vehicles and expanded its network of charging facilities.",
+        "cause": "Not mentioned in the article",
+        "outlook": "The expansion of charging infrastructure is expected to accelerate progress toward carbon neutrality, though specific long-term projections were not detailed in the report."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Jincheon County",
+        "eco-friendly vehicle",
+        "carbon neutrality",
+        "charging facility",
+        "deployment"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "진천군, 친환경차 669대 보급...충전시설 확충으로 탄소중립 속도 퍼블릭뉴스통신"
+    },
+    {
+      "id": "20",
+      "title": "Gangneung Disburses KRW 45 Million in Carbon Neutrality Points: Up 40.6% from Prior Half, Yet GHG Reductions Drop - Kuki News",
+      "original_title": "강릉 탄소중립포인트 4500만원 지급…직전 반기보다 40.6% 늘고 온실가스 감축량은 줄어 - 쿠키뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBRlF3eDFBSlByanpHY0hhOERtRmY1clJjZ2hJaHBjRjZpNFZNNFdwNEVsYlE3ZXFneDJzWFFsYm1fNmoxWTBUWExWeGtmTXprZTFqMVdJQnF1MDJhblFWbVFOWQ?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-10T22:33:25",
+      "description": "Gangneung Disburses KRW 45 Million in Carbon Neutrality Points: Up 40.6% from Prior Half, Yet GHG Reductions Drop Kuki News",
+      "summary": {
+        "phenomenon": "Gangneung City disbursed 45 million KRW in Carbon Neutrality Points, marking a 40.6% increase from the previous half-year, despite an overall decline in greenhouse gas emission reductions.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "Gangneung",
+        "Carbon Neutrality Point",
+        "greenhouse gas",
+        "reduction volume",
+        "incentive"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "강릉 탄소중립포인트 4500만원 지급…직전 반기보다 40.6% 늘고 온실가스 감축량은 줄어 쿠키뉴스"
+    },
+    {
+      "id": "21",
+      "title": "3,656 Residents Participate in Gyeryong City Environmental Education, Expanding Carbon Neutrality Practices - Naewae Ilbo",
+      "original_title": "계룡시 환경교육 3656명 참여…탄소중립 실천 확산 - 내외일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9kMGRkc000dDNXcDV6aWlMR2VhekdDanQzb1JOU24zdkg1V0pydXc3akpXNEp1VFRqbHJaMWR3Y2RqNXh1ZW9PamtYSUxjSUpyR3NjU0NNSlBqckdxTS1wZFFVSjZhQWNscE4tQXpmSQ?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-10T23:16:09",
+      "description": "3,656 Residents Participate in Gyeryong City Environmental Education, Expanding Carbon Neutrality Practices Naewae Ilbo",
+      "summary": {
+        "phenomenon": "A total of 3,656 participants engaged in environmental education programs conducted in Gyeryong City, fostering a culture of carbon neutrality practices.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Gyeryong City",
+        "Environmental Education",
+        "Carbon Neutrality",
+        "Expansion of Practice",
+        "Participation"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "계룡시 환경교육 3656명 참여…탄소중립 실천 확산 내외일보"
+    },
+    {
+      "id": "22",
+      "title": "Jeonnam-Gwangju Integrated Special City: Carbon Neutrality Achievements Driven by Apartment Communities Bear Fruit in GHG Reductions - Sisa Uichang",
+      "original_title": "전남광주통합특별시, 아파트 공동체가 만든 탄소중립 성과…광주 온실가스 감축 결실 - 시사의창",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQX0s1bXdLUGFMTjkxWWR5eGtQb2ZWM0Ria1hvZkV1Y1ZMNlNRZS1KYUpUZ2oycWplcUlodGp1NEVwTVFkbG9KS1VhaDhlSXRuWmdFWg?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-10T15:24:46",
+      "description": "Jeonnam-Gwangju Integrated Special City: Carbon Neutrality Achievements Driven by Apartment Communities Bear Fruit in GHG Reductions Sisa Uichang",
+      "summary": {
+        "phenomenon": "Apartment communities in the Jeonnam-Gwangju Integrated Special City achieved significant greenhouse gas reductions through grassroots carbon neutrality initiatives.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Carbon Neutrality",
+        "Greenhouse Gas Reduction",
+        "Apartment Community",
+        "Gwangju",
+        "Achievements"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "전남광주통합특별시, 아파트 공동체가 만든 탄소중립 성과…광주 온실가스 감축 결실 시사의창"
+    },
+    {
+      "id": "23",
+      "title": "NH Investment & Securities Spearheads Carbon Neutrality with Industry-First Transition Finance Milestone - BizTribune",
+      "original_title": "NH투자증권, 업계 첫 전환금융 성과… 탄소중립 앞장 - 비즈트리뷴",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fZFBpMEJ6Q2l0SnBlUlh0UGJwblR4NGU1Nzc3MVVaV0lYaUVfb25TVXN2V1ZxQk04OGV3cElQNExhV0Z6TlU5MzB0VUNibHphQkFpTDVKWDlyZzRKQmp4QlFPQlRNTi02Q3p2ZVBsRDk?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-10T13:57:24",
+      "description": "NH Investment & Securities Spearheads Carbon Neutrality with Industry-First Transition Finance Milestone BizTribune",
+      "summary": {
+        "phenomenon": "NH Investment & Securities has advanced its carbon neutrality initiatives by achieving the securities industry's first milestone in transition finance.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "NH Investment & Securities",
+        "Transition Finance",
+        "Carbon Neutrality",
+        "Performance",
+        "Finance"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "NH투자증권, 업계 첫 전환금융 성과… 탄소중립 앞장 비즈트리뷴"
+    },
+    {
+      "id": "24",
+      "title": "Gangneung City Distributes Carbon Neutrality Point Incentives to Energy-Saving Households - Web Economy",
+      "original_title": "강릉시, 에너지 절약 가구에 탄소중립포인트 인센티브 지급 - 웹이코노미",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1SZFRBOVIxRWpOQXhSb2tHX2xXQ2owNmVVOVZfVjB3aFFqMkd5azh1ck0wd3hXNEs3OER4WndiTFk5QXBIeE5xU0Y2LTRac2ZWWmNzT1dRMFJuNG14SjA0WWFocExhLXRWd3ZzbWs1N2F5dw?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-11T00:23:09",
+      "description": "Gangneung City Distributes Carbon Neutrality Point Incentives to Energy-Saving Households Web Economy",
+      "summary": {
+        "phenomenon": "Gangneung City is disbursing Carbon Neutrality Point incentives to households that have successfully conserved energy.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Gangneung City",
+        "Energy Conservation",
+        "Carbon Neutrality Points",
+        "Incentive",
+        "Carbon Neutrality"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "강릉시, 에너지 절약 가구에 탄소중립포인트 인센티브 지급 웹이코노미"
+    },
+    {
+      "id": "25",
+      "title": "Yuseong District Certifies 'Carbon Footprint Exemplary Apartments' for Practicing Carbon Neutrality - Gyeongnam Post",
+      "original_title": "유성구, 탄소중립 실천 ‘탄소발자국 우수아파트’ 인증 - 경남포스트",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBXang3QWRKcDB0bEUtemZISTZ5ei1xeXpoWTVnck80Z0xrc1o3Q3FNLXh1NG5pRS1EZE81eUpfbHNuUi1GdnUwYnkwbTdFektY?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-10T10:42:00",
+      "description": "Yuseong District Certifies 'Carbon Footprint Exemplary Apartments' for Practicing Carbon Neutrality Gyeongnam Post",
+      "summary": {
+        "phenomenon": "Yuseong District has granted 'Carbon Footprint Exemplary Apartment' certifications to residential complexes actively practicing carbon neutrality.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Yuseong District",
+        "Carbon Neutrality",
+        "Carbon Footprint",
+        "Exemplary Apartment",
+        "Certification"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "유성구, 탄소중립 실천 ‘탄소발자국 우수아파트’ 인증 경남포스트"
+    },
+    {
+      "id": "26",
+      "title": "Over 44,000 Households Across 70 Gwangju Apartments Embark on 'Carbon Diet,' Reducing 2,028 Tons of GHG - Break News",
+      "original_title": "광주 70개 아파트 4만4천여 세대 ‘탄소 다이어트’…온실가스 2,028톤 감축 - 브레이크뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9KcXBnQmZpQ3hSRmpmRHVnaTdTelMzYzRSV2VrdHFzMzAzS2hsYm1aaTVvNE5vNnFNS0h3TGM4WFNidw?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-10T22:56:00",
+      "description": "Over 44,000 Households Across 70 Gwangju Apartments Embark on 'Carbon Diet,' Reducing 2,028 Tons of GHG Break News",
+      "summary": {
+        "phenomenon": "Over 44,000 households across 70 apartment complexes in Gwangju Metropolitan City reduced 2,028 tons of greenhouse gas emissions through energy conservation efforts.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Gwangju",
+        "Apartment",
+        "Carbon Diet",
+        "Greenhouse Gas",
+        "Reduction"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "광주 70개 아파트 4만4천여 세대 ‘탄소 다이어트’…온실가스 2,028톤 감축 브레이크뉴스"
+    },
+    {
+      "id": "27",
+      "title": "Hanwha Solutions Appoints New Head for Q ENERGY's German Division, Strengthening Push into Renewable Energy Market - Pinpoint News",
+      "original_title": "한화솔루션, 큐에너지 獨 사업부 새 수장 선임…재생에너지 시장 공략 강화 - 핀포인트뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SMHIxU3hHZ2VkVjRjdmJENzBRY1RIYnhDT1lrMm5iZ2NEZ0FERTJIbFNIeG9JbGlvZFNwSmc4ZnA4R3daQU9PQlV2NzhtaUV5RVhFMDdzLVQyQ1JwRGhUSDdtWDdKbVNXN2RHTkQ3LWxBdnPSAXdBVV95cUxOUnNZTDJyNWdZSXZQZS13MDQ3S3ktTE9zaGVURlN3WUNHQ3RmTzNuSFFyd2R5R2ZLOHp2Z0RKeDJBdnpMVGhHLUpVZk5JMnJPQ21mLTZrYlpWaGdYUllTM0Y0eTNFSC1vN3RKT1o4NGJBbk1seE5TNA?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-10T23:30:00",
+      "description": "Hanwha Solutions Appoints New Head for Q ENERGY's German Division, Strengthening Push into Renewable Energy Market Pinpoint News",
+      "summary": {
+        "phenomenon": "Hanwha Solutions has appointed a new head for Q ENERGY's German business division.",
+        "cause": "The move aims to strengthen the company's expansion into the renewable energy market.",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Hanwha Solutions",
+        "Q ENERGY",
+        "Renewable Energy",
+        "Germany",
+        "Market Penetration"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "한화솔루션, 큐에너지 獨 사업부 새 수장 선임…재생에너지 시장 공략 강화 핀포인트뉴스"
+    },
+    {
+      "id": "28",
+      "title": "KIEP: 'Customized Bilateral Cooperation Needed for Renewable Energy in Developing Asian Nations' - Sejong Simin Ilbo",
+      "original_title": "KIEP \"아시아 개도국 재생에너지, 국가별 맞춤 협력 필요\" - 세종시민일보",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40d2dHa0tpQ19OYU5oNjY1V1dUUjIxSzA2aE0ycF9RRjhaaVlUU2dBU09HWDBsWmY5NWtOQVQ5dDdNLWhGQ0Q0Q1NoQTFoTkR4UUc3LUJQUXdyYjdWbk55UjRWSE5sSEU2ZGNMVDhDMmN4ZkE?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-10T15:10:40",
+      "description": "KIEP: 'Customized Bilateral Cooperation Needed for Renewable Energy in Developing Asian Nations' Sejong Simin Ilbo",
+      "summary": {
+        "phenomenon": "The Korea Institute for International Economic Policy (KIEP) suggested that customized country-by-country cooperation is essential to accelerate renewable energy deployment across developing nations in Asia.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "KIEP",
+        "Asia",
+        "Developing Countries",
+        "Renewable Energy",
+        "Customized Cooperation"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "KIEP \"아시아 개도국 재생에너지, 국가별 맞춤 협력 필요\" 세종시민일보"
+    },
+    {
+      "id": "29",
+      "title": "Climate Ministry Considers Regulatory Exemption for Small Solar Grid Interconnection... Will 'Solar Income Villages' Benefit? - Climate & Energy Data Bank",
+      "original_title": "기후부, 소규모 태양광 전력망 접속 규제 면제 검토…햇빛소득마을 더 유리해지나 - 기후에너지데이터뱅크",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzWkNrSU9MNTkwemUtajZraldVa3gyWHNxeUQ2Q1BMRnA5QkpPSlA2QXJGbDNRaDRJdDV4a29jVDRua01HRWFWVFBfb3F6bUdoLW1wbkZzQVpXWG85TFE?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-10T10:10:02",
+      "description": "Climate Ministry Considers Regulatory Exemption for Small Solar Grid Interconnection... Will 'Solar Income Villages' Benefit? Climate & Energy Data Bank",
+      "summary": {
+        "phenomenon": "The Ministry of Climate is reviewing regulatory exemptions regarding grid interconnection for small-scale solar power facilities.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Potential benefits or impacts on initiatives like 'Solar Income Villages' were raised, but specific details were not elaborated in the article."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Small-Scale Solar",
+        "Grid Interconnection",
+        "Regulatory Exemption",
+        "Solar Income Village",
+        "Ministry of Climate"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "기후부, 소규모 태양광 전력망 접속 규제 면제 검토…햇빛소득마을 더 유리해지나 기후에너지데이터뱅크"
+    },
+    {
+      "id": "30",
+      "title": "GP JOULE Acquires Majority Stake in 50MW 'Bosbüll III Citizen Solar Park' in Germany - www.2news.co.kr",
+      "original_title": "GP 줄 에너지, 독일 50MW 규모 ‘보스뷜 III 시민태양광발전소’ 과반 지분 인수 - www.2news.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9NNEFVODNNT1JFZlNGVXhFVTJpaFRGM2FvYXNMUDNSei1pY3h0Q2RDd25BMExvTkNBcnFxek5sZm1JNEN6UDZFVlNEclo4TXdJVXJKeGVBT3hjcVFuSkRneTRrcFJEUUxo?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-11T00:50:13",
+      "description": "GP JOULE Acquires Majority Stake in 50MW 'Bosbüll III Citizen Solar Park' in Germany www.2news.co.kr",
+      "summary": {
+        "phenomenon": "GP JOULE has acquired a majority stake in the 50MW 'Bosbüll III Citizen Solar Park' located in Germany.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "GP JOULE",
+        "Solar Power Plant",
+        "Equity Acquisition",
+        "Germany",
+        "50MW"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "GP 줄 에너지, 독일 50MW 규모 ‘보스뷜 III 시민태양광발전소’ 과반 지분 인수 www.2news.co.kr"
+    },
+    {
+      "id": "31",
+      "title": "Power Grid Bottlenecks Hinder Solar Power… Priority Grid Interconnection Granted to 'Sunlight Income Villages' - https://www.climatepol.com/",
+      "original_title": "태양광 발전의 최대 병목 전력망…햇빛소득마을에 우선 접속권 부여 - https://www.climatepol.com/",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9TVjZPSFJtWnU4M0FvWENtTFhmLVBJSlhubXFmSkd5VHdKS0c4NGxSZ3dRemRFY2xHOWJaR3MwNGdnRE4xUmUxbjFnUW94dV9TdmhjcXJSblNOeDhtZHJYOEVCOXFPN1djRGJBQg?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-10T15:43:49",
+      "description": "Power Grid Bottlenecks Hinder Solar Power… Priority Grid Interconnection Granted to 'Sunlight Income Villages' https://www.climatepol.com/",
+      "summary": {
+        "phenomenon": "Amid power grid bottlenecks for solar power generation, priority grid interconnection rights have been granted to Sunlight Income Villages.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Solar power generation",
+        "Power grid",
+        "Sunlight Income Village",
+        "Priority grid interconnection",
+        "Grid bottleneck"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "태양광 발전의 최대 병목 전력망…햇빛소득마을에 우선 접속권 부여 https://www.climatepol.com/"
+    },
+    {
+      "id": "32",
+      "title": "LS Materials Share Price Falls 210 Won… Market Eyes Growth Opportunities in AI Data Centers and Renewable Energy - CBC News",
+      "original_title": "LS머트리얼즈 주가 210원 하락…AI 데이터센터·신재생에너지 성장 수혜 주목 - CBC뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Mc0JhOE1peldYMDQwUFlxY29KLXZLS2VzUUs2MmRUMDlXWnlZX1hwZUdZc084b0tjMTdmTjJiWWh4eFBleHowUDU3bHBTbUZZM0ZYazg4cl85UVVqSjgybUdod3lmV1pm?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-11T00:24:53",
+      "description": "LS Materials Share Price Falls 210 Won… Market Eyes Growth Opportunities in AI Data Centers and Renewable Energy CBC News",
+      "summary": {
+        "phenomenon": "LS Materials' share price dropped by 210 won.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "The company is drawing attention as a potential beneficiary of growth in AI data centers and renewable energy."
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "LS Materials",
+        "Share price",
+        "AI data center",
+        "Renewable energy",
+        "Beneficiary"
+      ],
+      "language": "ko",
+      "category": "domestic",
+      "original_description": "LS머트리얼즈 주가 210원 하락…AI 데이터센터·신재생에너지 성장 수혜 주목 CBC뉴스"
+    },
+    {
+      "id": "33",
+      "title": "궁전 옆 야자수: 기후변화에 맞춰 런던 공원을 새롭게 바꾸는 왕실 정원사들",
+      "original_title": "Palms by the Palace: Royal Gardeners Remake London’s Parks for Climate Change - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSWVqX1EybVcyT3lCeHAyYzl5M1pTbzJITHVVMWFOYklqekFmTWpTMFJkeWhfQnplVHhzYVhieUVWMFhyWDhvTmNWd2xxYW55ODZkLW9wRTBpanNmbm1HNFpNOTg1SHhHQXhMblE0YU5mcnNtQi02dEZmcUdHb3d0OThTNS1VdlB1eUc4YkMySnJjUnU1WWc?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T10:00:20",
+      "description": "Palms by the Palace: Royal Gardeners Remake London’s Parks for Climate Change The New York Times",
+      "summary": {
+        "phenomenon": "Royal gardeners in London are redesigning park landscapes to adapt to climate change, including planting palm trees.",
+        "cause": "These measures are taken to adapt to climate change.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "Climate change",
+        "London parks",
+        "Royal gardeners",
+        "Palm trees",
+        "Climate adaptation"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Palms by the Palace: Royal Gardeners Remake London’s Parks for Climate Change The New York Times"
+    },
+    {
+      "id": "34",
+      "title": "새로 발표된 북극 성적표, 기후변화의 지속적인 영향 상세히 다뤄 - 앵커리지 데일리 뉴스",
+      "original_title": "Newly released Arctic Report Card details continued effects of climate change - Anchorage Daily News",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdGRXNXp1eXJRVm1wa3hQNm1lXzNkanlqUThXUzBfTHUyTmpDek5UYWk3ZU0yLXF1SndzWlY0UGhBbGxvcWRXQWxXNWJxM2NNS3o2S2ljUWZzZ0hGYVhYVnB3bUJrUzBnb2FJWDd1VzhFZUxNQ0hSSDRjWVlqV1VrME9oSXhUU3JWWGo0MTFscEdUd2VzbHl1NmR2T1BsSWdHYUhOSWlvMVVPdDJ6NjhLOG9rSXBENjlybmgxaXp4RkN6R2E0ZzRVWg?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T16:28:09",
+      "description": "Newly released Arctic Report Card details continued effects of climate change Anchorage Daily News",
+      "summary": {
+        "phenomenon": "The newly released Arctic Report Card details the ongoing impacts of climate change across the Arctic region.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Arctic Report Card",
+        "Climate change",
+        "Arctic",
+        "Global warming",
+        "Environmental impact"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Newly released Arctic Report Card details continued effects of climate change Anchorage Daily News"
+    },
+    {
+      "id": "35",
+      "title": "지구, 11월 기후변화 중대 기점 넘어서며 전 세계 기온 기록 경신 - 라이브 사이언스",
+      "original_title": "Earth just crossed a climate change milestone in November — a global temperature record is shattered - Live Science",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMUF6MlhGTEppQVRKOExNUkpMdlNDbmY0T2pBVVlPd1Fub1NVeXBfOXlLQVA3OUE3VjA1bnlXZm9JRXVOcG9OOWdVd3FDTmdieFpJcXExOS1iZDAwOXFIMjNwYXN6amtScmdRNWoxdi1PT1FpMVI5ajBfM185bFVmWlVtWHBydVE2dVpXNnZFRWhRS2RIZ0s5SHJGYkpURnBxUTJvN3g5RGs1YUtHMEZIVGFxb0I4ZzJoNFNPZy0wWVFfSUlvMFpPbjlmMDFDemxPQTFaYg?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T19:07:00",
+      "description": "Earth just crossed a climate change milestone in November — a global temperature record is shattered Live Science",
+      "summary": {
+        "phenomenon": "Earth crossed a critical climate change threshold in November, shattering global temperature records.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate change",
+        "Global temperature",
+        "New temperature record",
+        "Global warming",
+        "Climate crisis"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Earth just crossed a climate change milestone in November — a global temperature record is shattered Live Science"
+    },
+    {
+      "id": "36",
+      "title": "기후변화가 건강에 미치는 영향에 대한 증거가 계속해서 늘어나고 있다 - 사이언스 뉴스",
+      "original_title": "Evidence for climate change’s impact on health continues to mount - Science News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12d0lpMTd4MkQtWHJDZ1plX3FtcVJhRENNcjB2Wk5oQjI2VjRKQkFUbFRKMmpCOUstdlFXRG1MX2JQX1JfTWtzMUlSbGs0aDdYb29IejA1TkRBVVNrSEVpNEZpclh6OXZVVHY4OHZUbm9JRVY2QmNpZXRB?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T15:00:00",
+      "description": "Evidence for climate change’s impact on health continues to mount Science News",
+      "summary": {
+        "phenomenon": "Scientific evidence demonstrating the adverse impacts of climate change on human health continues to mount.",
+        "cause": "Driven by the ongoing progression and escalating impacts of climate change.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate change",
+        "Health impacts",
+        "Public health",
+        "Scientific evidence",
+        "Environmental crisis"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Evidence for climate change’s impact on health continues to mount Science News"
+    },
+    {
+      "id": "37",
+      "title": "기후변화 및 기타 글로벌 위기 해결을 가속화하기 위한 지속가능한 시스템 가이드",
+      "original_title": "A sustainable systems guide for speeding up solutions to climate change, other global crises | Newswise - Newswise",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNS0doOFNQaVp6dXlmVGRWLTBGaXhoTkd1SUVUcWR0dTllWncyck5fOXBOa0xMREJObllwR1p4X3NnS0VtMGFKZGd6U3lDQTlXSThBYnpVcU5kY0tQYURNU3ZEVms5VE05UkJ4QjdHVXROSTM1aDZLLTlzMTM5TmVfR0pqc0tmMFZtLUtCbWVFYXJaTTAwVU5SeTRjZjVJUXpHSXg2SkZnZjJiN0hHekhhWGw3NllCcGFUWGdvTHBYMDlSRWPSAcMBQVVfeXFMTUtHaDhTUGlaenV5ZlRkVi0wRml4aE5HdUlFVHFkdHU5ZVp3MnJOXzlwTmtMTERCTm5ZcEdaeF9zZ0tFbTBhSmRnelN5Q0E5V0k4QWJ6VXFOZGNLUGFETVN2RFZrOVRNOVJCeEI3R1V0TkkzNWg2Sy05czEzOU5lX0dKanNLZjBWbS1LQm1lRWFyWk0wMFVOUnk0Y2Y1SVF6R0l4NkpGZ2YyYjdIR3pIYVhsNzZZQnBhVFhnb0xwWDA5UkVj?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T19:20:00",
+      "description": "A sustainable systems guide for speeding up solutions to climate change, other global crises | Newswise Newswise",
+      "summary": {
+        "phenomenon": "A sustainable systems guide has been introduced to accelerate solutions to climate change and other global crises.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Sustainable systems",
+        "Climate change",
+        "Accelerating solutions",
+        "Global crises",
+        "Systems guide"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "A sustainable systems guide for speeding up solutions to climate change, other global crises | Newswise Newswise"
+    },
+    {
+      "id": "38",
+      "title": "기후변화로 인한 건강 위험 증가, 400건의 연구 검토 결과 밝혀져 - 뉴스네이션",
+      "original_title": "Climate change health risks growing, review of 400 studies finds - NewsNation",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcVQ5SF9NZ3JOOUtOaDBsVWVSSERrVnNidlJNTFp1YXphczFZTmFPMl9BdFpfUS1pYUdfWk9zQkdZc0t6ZDQxTm5hZ2ktMTJSYUQzek1sMk5zVTJTMmFDZHplb3p2TnBka1ZJRmlZN2FxVlpPM2tkc05GQ25Tc0pKb1NMVdIBiAFBVV95cUxPYTQ0UGNyZ1JpUk9zdmFOeWxSSmRtZFJhMnBQUTBGcWQxZUs1Z0hXOU13YWIxeEpHUjBmSVk1ektTd0tvaXdYRkNRa3Zua0VmMW9XNTUxWkhkaFExTXk3ZER2eGxkdXBIOGlVWUNDRm9IQ2I5bmJuUktMZUFVWWdhSU9QYzgzQkQz?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T22:55:52",
+      "description": "Climate change health risks growing, review of 400 studies finds NewsNation",
+      "summary": {
+        "phenomenon": "A comprehensive review of 400 scientific studies reveals that health risks driven by climate change are escalating.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate change",
+        "Health risks",
+        "Public health",
+        "Study review",
+        "Escalating risks"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Climate change health risks growing, review of 400 studies finds NewsNation"
+    },
+    {
+      "id": "39",
+      "title": "유럽 기후변화 과학자문위원회 신임 위원 임명 - 유럽환경청(EEA)",
+      "original_title": "New member appointed to the European Scientific Advisory Board on Climate Change - European Environment Agency (EEA)",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ3IwSzh2aVN2amtBOTdERHF2c1lIeEtybHZvNFk0b3BHekxhaUs4OC13MEZSNm13ZHN3b2ZRWUZNck14ZkRtdWE1ZmItanJfTzc2cDVBaDJ4dzRKaWMtMDhEaDdPbHQ5NEN3dkFDT2pmRXJYaGNWN2N5aGJleGVmc3J1UVhYa1ZmcXgzX0FFUlVId1ZMX2Z6QWN3NC01ZnJsbG9vMWlkekFjZy1QUDVyd19EOUs3NEFTSFlUZlcyYlE?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T14:21:17",
+      "description": "New member appointed to the European Scientific Advisory Board on Climate Change European Environment Agency (EEA)",
+      "summary": {
+        "phenomenon": "A new member has been appointed to the European Scientific Advisory Board on Climate Change.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "European Environment Agency",
+        "Climate change",
+        "Scientific Advisory Board",
+        "Member appointment",
+        "Personnel"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "New member appointed to the European Scientific Advisory Board on Climate Change European Environment Agency (EEA)"
+    },
+    {
+      "id": "40",
+      "title": "전문가들 \"기후변화로 추수감사절 노스이스터 홍수 피해 악화\" - 베이 저널",
+      "original_title": "Climate change made flooding worse during Thanksgiving nor’easter, experts say - Bay Journal",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOc2tacmw5Nm1zX3dWbGJMbHJJVWhXT19HRVZDVmRVTnU2LVpocGpkZUtZazVhcTF2ZXg1SlY4T2lTM0tfSWY2cXNHWW9XTklwSVprQ3ZTaE9wV25RWEFzSkx0aGxFYVkwSkV1bmpTalY2eFd1WHRtMklSM3hrVHBVZ29GSm1SNU1PaHV3SERmU0tVWWVQZl9ZSlJJa0k1VWFzaEp4ZURBWXpDdjhpYWtHMGdsQmRUVGtpVjdYVVRpLVpaNDBtczlVakt2ZmcwNHpnTTVtQTVBYU5xSV81MTQxZ3JXMHVkSjVrNUJBSUlHZlFUbDE5UzlHRHhRd0psUDNzMWQ1NA?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T15:25:00",
+      "description": "Climate change made flooding worse during Thanksgiving nor’easter, experts say Bay Journal",
+      "summary": {
+        "phenomenon": "According to experts, flood damage during the Thanksgiving nor'easter was exacerbated by climate conditions.",
+        "cause": "The impacts of climate change worsened the severity of the flooding.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate change",
+        "Flooding",
+        "Nor'easter",
+        "Thanksgiving",
+        "Extreme weather"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Climate change made flooding worse during Thanksgiving nor’easter, experts say Bay Journal"
+    },
+    {
+      "id": "41",
+      "title": "기후변화와 강력한 엘니뇨가 이미 오리건주와 날씨에 큰 영향을 미치고 있다고 OSU 과학자가 밝혀 - 링컨 크로니클",
+      "original_title": "Climate change and strong El Nino already having big effect on Oregon and its weather, OSU scientist says - Lincoln Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeDdjcndLTUd4aUF6ZHhUb3ZVeVBCa3dka2RtSlBmaTl4ZkpIT0NadGFuZzZPNnJLRENXM3NrcjU1MFQ3d0ItUnlrRzRmeEpkLTdFMW9JWnZ4N0pRblFZRktzQlRzZmtUU0ZSZnBNYlhwenEtcGRsOG1HUklKSEVzbTIwUUZnRTE3VzBmbDF6dXgwXy03X3p1ZVBFVGpMbWdaaWxRQ09hd09qTGN1N2RUekotTUNLS3RYYzFuQjJVQTZzMkp5YWpXWUtqY3ZwbzA?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T21:13:17",
+      "description": "Climate change and strong El Nino already having big effect on Oregon and its weather, OSU scientist says Lincoln Chronicle",
+      "summary": {
+        "phenomenon": "According to an Oregon State University (OSU) scientist, climate change and a strong El Niño are already significantly impacting Oregon and its regional weather.",
+        "cause": "Attributed to the combined effects of climate change and a strong El Niño event.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate change",
+        "El Niño",
+        "Oregon",
+        "Extreme weather",
+        "Weather impact"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Climate change and strong El Nino already having big effect on Oregon and its weather, OSU scientist says Lincoln Chronicle"
+    },
+    {
+      "id": "42",
+      "title": "기후변화, AI, 플라스틱, PFAS: FAO, 미래 식품 안전 위험을 형성하는 주요 동향 규명",
+      "original_title": "Climate Change, AI, Plastics, and PFAS: FAO Identifies Trends Shaping Future Food Safety Risks - Food Safety Magazine",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMVRaWjhiNmJLU00xYko2cGluSXRoRnVzdDljVUZ1bTd2TjBwakE1ay1Jekg0WHlBNEZwOFFTdVBXblZfRFZ4LXM0d3BkZHZMcnNtbEVBaldjWGxUUjJ2WFNUcXdMcXNFX0RZekFybTRCN0tFMWpwQmtmSkZRT2E2YmxiajhtVU1BbE1kaUdWNTB3N1pXTXFxN2ozMjNmMGg0MkhobXFOSF9EbzQyQVVxRmJfelNfbUlHZ2JIaE03NEQyaWVGa2w3UjVqajZ3Zw?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T15:09:42",
+      "description": "Climate Change, AI, Plastics, and PFAS: FAO Identifies Trends Shaping Future Food Safety Risks Food Safety Magazine",
+      "summary": {
+        "phenomenon": "The Food and Agriculture Organization of the United Nations (FAO) has identified major trends shaping future food safety risks.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "Climate change, artificial intelligence (AI), plastics, and per- and polyfluoroalkyl substances (PFAS) are projected to emerge as key food safety risk factors in the future."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate change",
+        "Food safety",
+        "Artificial intelligence",
+        "Plastics",
+        "PFAS"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Climate Change, AI, Plastics, and PFAS: FAO Identifies Trends Shaping Future Food Safety Risks Food Safety Magazine"
+    },
+    {
+      "id": "43",
+      "title": "인간이 기후변화를 일으키고 있는가? - 크라이시스 매거진",
+      "original_title": "Are Humans Causing Climate Change? - Crisis Magazine",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSTDdaNzdIaWV1VkFuREtKM0dfNldzODRGOS0yd0p5b2M2QXUxRFh0NFgwc05iNVlEQkpzX0RyMVpqbFlrcXRaTUtxcFBUQWZRZzRpZmtvLWhxUG8xMzVNbk1wREdHMElxaGxQWl93T0xiRHVsNFZz?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T10:00:00",
+      "description": "Are Humans Causing Climate Change? Crisis Magazine",
+      "summary": {
+        "phenomenon": "Questions and discussions were raised regarding whether human activities are driving climate change.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "Climate change",
+        "Human activities",
+        "Causes",
+        "Global warming",
+        "Environment"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Are Humans Causing Climate Change? Crisis Magazine"
+    },
+    {
+      "id": "44",
+      "title": "사라진 장소들의 지도책: 기후변화가 우리 서가의 책들을 어떻게 다시 쓰고 있는가",
+      "original_title": "An Atlas of Vanished Places: How Climate Change Is Rewriting the Books on Our Shelves - CleanTechnica",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ3pfRVJ3SU1HeGFyWGp4SG9tOVRrMDFCdTY2MWw5a2lqMllDc2pZd1IzVkpUcUxlU3pJR29LTlJZQzFyUmVWSzlrRXlaOFpzQWhXWE10QXJqRkVwUWtEaER6a2JucnNXMl9zTnFhZGhVajFMb2lYN2FlbW5Jc0pJMHM0cm1Ua0NySHZTbmo1VUpYMlZlajBQS0VaQlBxTl9qRkRYeDlBei1XWHVOSjRtMjdyanBNbGFrZjZQR2I1dw?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T15:07:56",
+      "description": "An Atlas of Vanished Places: How Climate Change Is Rewriting the Books on Our Shelves CleanTechnica",
+      "summary": {
+        "phenomenon": "Places recorded in references such as atlases on library shelves are disappearing or being rewritten due to climate change.",
+        "cause": "Driven by shifts in geographical environments resulting from the impacts of climate change.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate change",
+        "Atlas",
+        "Vanished places",
+        "Geographical change",
+        "Environmental crisis"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "An Atlas of Vanished Places: How Climate Change Is Rewriting the Books on Our Shelves CleanTechnica"
+    },
+    {
+      "id": "45",
+      "title": "기후변화로 가장 큰 위협을 받는 국립공원들 - 월드아틀라스",
+      "original_title": "The National Parks Most Threatened By Climate Change - WorldAtlas",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd3JuUjRCV2pHWk1ieWozSjRIN0lwYkQtdkZfOHIwNzFJYjZYYm5pYWFXYTRfZ29qdER4VEp1eG1BWW9nVnhudU9MM1hCaDBycDFGUjBxY2ZLVEVObTdsYjJHaUZBN2JwNzZvYktxSEZ3ZXRVMGNmdmRJTERXNmFVcllkbWxxb3R0Q1lZX2ZFbUNCVmtmMUJlQ08zUi1IMmJj?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T21:30:00",
+      "description": "The National Parks Most Threatened By Climate Change WorldAtlas",
+      "summary": {
+        "phenomenon": "The article examines the severe threats facing national parks as a result of climate change.",
+        "cause": "Attributed to the environmental impacts driven by climate change.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "National parks",
+        "Climate change",
+        "Environmental threats",
+        "Ecosystem",
+        "Nature conservation"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "The National Parks Most Threatened By Climate Change WorldAtlas"
+    },
+    {
+      "id": "46",
+      "title": "영상: 런던, 기후변화에 대비해 왕립공원을 재조성하다 - 뉴욕타임스",
+      "original_title": "Video: London Remakes Royal Parks for Climate Change - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPakt5VTZ6UGpBTk9SRzdYRzRuUV9BSzAzTTV0dkxSRGRIRlZtTFI0ZjB3dnVzZlBBWjBqaUV2TWxqMTlYemFSZlprQmhxY0JVX052b2xKa1RXQnQxUUF0NnRUaUJFU1I5NDB3dFBYdTRMcFpsb3kxNFdzQUpYamVNZ2ZESmZjVHVZRDZNYW9rQW91RTNJVlk0aEhpNWJCUQ?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T10:07:05",
+      "description": "Video: London Remakes Royal Parks for Climate Change The New York Times",
+      "summary": {
+        "phenomenon": "Work is underway in London, UK, to redesign the Royal Parks.",
+        "cause": "This is a measure aimed at preparing for and adapting to climate change.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "London",
+        "Climate change",
+        "Royal Parks",
+        "Park redevelopment",
+        "Climate adaptation"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Video: London Remakes Royal Parks for Climate Change The New York Times"
+    },
+    {
+      "id": "47",
+      "title": "'단지 모래와 자갈 더미일 뿐': 해안에서 30마일 떨어진 난터켓, 기후변화와 사투를 벌이다",
+      "original_title": "‘Just a pile of sand and gravel’: Nantucket, 30 miles offshore, grapples with climate change - Boston.com",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPblAtdkV6NVFqMmJMREcwY29JLVVMdTBFMmVVR05OWlVCR3B2OWRERDMxQjk0cmdSNG5fbVVwdGIxMGN3ZVdtMlBJRVNETU4zWjVCVVFDT19YVFRkUF8yQlBoZ0RsUFpHcU00SW1meWt4TkxlMnRnSWxZS3FwSkx5M0lNaHJrTFZFQ2QzMUFvRHItdDloaEVSLXNmWmNoR010RWZoSVg1WUJsam1YSHVmWUs3OWtpT0gySlhjS2xuRkFDa0diVFVMbHgzOGw1RzF1TEJZV1ZYQmFtamln?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T16:04:00",
+      "description": "‘Just a pile of sand and gravel’: Nantucket, 30 miles offshore, grapples with climate change Boston.com",
+      "summary": {
+        "phenomenon": "Nantucket, an island located 30 miles offshore, is grappling with the severe impacts of climate change.",
+        "cause": "Driven by the island's vulnerable geological composition of sand and gravel, compounded by climate change.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate change",
+        "Nantucket",
+        "Coastal erosion",
+        "Sea level rise",
+        "Climate crisis"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "‘Just a pile of sand and gravel’: Nantucket, 30 miles offshore, grapples with climate change Boston.com"
+    },
+    {
+      "id": "48",
+      "title": "기후변화 위험으로부터 보호하는 탄소섬유 그리드 보강 박판 콘크리트 복합재 - CompositesWorld",
+      "original_title": "C-Fiber Grid-Reinforced Thin-Shell Concrete Composite Protects Against Climate Change Dangers - CompositesWorld",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQzRIbUNkNE51NXRkZzJaei0tZ2lkelMzNVp2NzMzWEdMcjQxZEUtS0llYVQ0a1ZqeE0wdmdQbTdFYlRJemh0YmhBSUJ4eUlLbFI0RXRTWFhaYk9sTGJ0QjNHX3NZaGZYTmNtNlhodzlIcnk2RThFNmprRV85d0Q0c2lPaG1wT3BMdEx3WG1MTy1kTFJmUnROdjVZODMxWjh6TjZ0dUE5NnJxOEJuZGlkOVR2c1dLbEVpR0tic3pVZ3JSMGgyRlJpeDRR?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T15:24:06",
+      "description": "C-Fiber Grid-Reinforced Thin-Shell Concrete Composite Protects Against Climate Change Dangers CompositesWorld",
+      "summary": {
+        "phenomenon": "A carbon fiber grid-reinforced thin-shell concrete composite designed to shield against climate change hazards was introduced.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "The composite material is anticipated to be deployed to mitigate and defend against hazard risks driven by climate change."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Carbon fiber",
+        "Concrete composite",
+        "Climate change response",
+        "Advanced building materials",
+        "Thin-shell concrete"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "C-Fiber Grid-Reinforced Thin-Shell Concrete Composite Protects Against Climate Change Dangers CompositesWorld"
+    },
+    {
+      "id": "49",
+      "title": "과거 성과로 미루어 볼 때 로드아일랜드 기후변화 법령 달성 부진 시사",
+      "original_title": "Past performance hints at poor results in meeting RI climate change mandates - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZUtyWGlaQ0dkZWR3NWU5NjVTYndjc2pCalBzTE16NHZER2RFTlpJYThfemM0TUFtRGdDdklTVUhVU1V4QjdLRHJJY3ZxWlQ0TXUxV3VUN1R4TEtPNnFoTmxRVUxZWjRiQmRWZ0ZDcG5BRmxxUVdVQk55TUc1b2FyYkJIbnJzaTFGS1l6TENuanBpTkxid0ZBeE1n?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T20:13:07",
+      "description": "Past performance hints at poor results in meeting RI climate change mandates Yahoo",
+      "summary": {
+        "phenomenon": "Past performance suggests that Rhode Island is lagging in meeting its statutory climate change mandates.",
+        "cause": "Not mentioned in the article.",
+        "outlook": "Based on historical underperformance, Rhode Island is projected to fall short of achieving its legally mandated climate change targets in the future."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate change",
+        "Rhode Island",
+        "Climate targets",
+        "Underperformance",
+        "Environmental policy"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Past performance hints at poor results in meeting RI climate change mandates Yahoo"
+    },
+    {
+      "id": "50",
+      "title": "더 웨더 데스크: 우려스러운 기후 데이터, 미국 가뭄 모니터 최신 소식, 겨울에 영향을 미치는 기후변화 - 13newsnow.com",
+      "original_title": "The Weather Desk: Concerning climate data, U.S. drought monitor update, and climate change impacting winter - 13newsnow.com",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPUTlpdXktNGJUWkk0aHVmVS01WmJSS0FSQlpoM1hTdE1HeFRUdXFoUVVfZDU2YkVXbWRYRy1rUUxwY0hhSmZKX2M1VHM5TWpEOXJHcnJUQ0lkdFJwdlljNEZsRUctd3p3RE55R2I3WXZldFBXZ3pjUTJmNHJ1ZEhVX3JTU2JUYVVpZlUyTXFfNEJsNUsyTWJONnhYOWdmZ1ZLdW92S2N0ZDdkUmU5c3o4dXBOZldmeUlTMkNseVpscjhwUG41ZzZZaEpiSm1YS3RkSE1HbFc1NDZqb0VTYktvem9Mci00NENjT29KdFNsSG02R0w2U09XeFgyRFRkbUF1ZkpIWjNWMEp3ZXNrS3JjMi03RnF0LWR0SV9mb0tJSm1pODZqZUdvOUt3STBiMER6NTlmZ3F1VEpPZw?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T15:22:00",
+      "description": "The Weather Desk: Concerning climate data, U.S. drought monitor update, and climate change impacting winter 13newsnow.com",
+      "summary": {
+        "phenomenon": "Reports covered concerning climate data, the latest update from the U.S. Drought Monitor, and the impacts of climate change on winter weather.",
+        "cause": "Climate change is driving shifts in observed climate metrics and winter weather conditions.",
+        "outlook": "Not mentioned in the article."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate data",
+        "U.S. drought",
+        "Climate change",
+        "Winter climate",
+        "Drought monitoring"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "The Weather Desk: Concerning climate data, U.S. drought monitor update, and climate change impacting winter 13newsnow.com"
+    },
+    {
+      "id": "51",
+      "title": "과학자들, 기후변화와 질병의 연관성을 뒷받침하는 증거가 2009년보다 더 강력해졌다고 밝혀 - 어라운드 프라하",
+      "original_title": "Scientists Say the Evidence Linking Climate Change to Illness Is Stronger Than in 2009 - Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMHR1djktYTFXNmZhUzZmX2s1bEVzUWN2OTl3YlBUd281SEdsVTkzam5sUldlNndhNjNwTWpLdEYzNGxpR1JPWnhaY0ZkYjlhVnFRSFIxZ2hBMTRiOHJ0dTBScVdSM3FtSVpVR2xrNE5zLTNqVWNXcXNJNmVpZ3N3MGRoU1pzSmlNdlRFMWZOZTBhV29XdFhDdUcySnQwcm5USXVVazg1MC1EazZ5UzBwWjhDM1A1YnhrTEE?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T16:49:08",
+      "description": "Scientists Say the Evidence Linking Climate Change to Illness Is Stronger Than in 2009 Around Prague",
+      "summary": {
+        "phenomenon": "Scientists state that the evidence linking climate change to the emergence of diseases has grown substantially stronger than in 2009.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate Change",
+        "Disease",
+        "Health Impacts",
+        "Scientists",
+        "Evidence"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Scientists Say the Evidence Linking Climate Change to Illness Is Stronger Than in 2009 Around Prague"
+    },
+    {
+      "id": "52",
+      "title": "기후 위기는 대체 얼마나 심각할까? - 보그",
+      "original_title": "Just How Bad Is the Climate Crisis? - Vogue",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9vSmV0SldGeHFGMk01MUhBdEdDaFNnUlItLTRqamZpcFRoRHpneFhualNKemhaN1hiSXFlb0ZQaGpROTRjN2l1b2lLNl9zbi1EdkhqcGZvcUI2UkR5enVLbmgwQmJPaWZ2Skd2NzdiWW12dw?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T10:30:00",
+      "description": "Just How Bad Is the Climate Crisis? Vogue",
+      "summary": {
+        "phenomenon": "The question of just how severe the climate crisis truly is was addressed.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate Crisis",
+        "Climate Change",
+        "Severity",
+        "Environmental Issues",
+        "Vogue"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Just How Bad Is the Climate Crisis? Vogue"
+    },
+    {
+      "id": "53",
+      "title": "기후변화가 북극과 남극을 오가는 북극제비갈매기의 연간 6만 2,000마일 비행에 미칠 수 있는 영향",
+      "original_title": "How climate change could affect the Arctic tern’s 62,000-mile yearly flight between the Arctic and Antarctica - Earth.com",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVmEzN0w3dUQwd25rTjFvLW51cnFVNHl1UUxlcGtQci00SFhYOWlFSWlWWEJPUWhzOXFIcHNueGJ5S0NYVVJBLXI4QVpkUkM4b3VBWUw5SENGaWtUbC1BSGxVSmg5YTRFVG0wQzdOSHdyUVExUFlETENJdjBVREFmNnJiZG5hUFl3WlpRQklZd2VDNUl2cUZjRkJBS0JCZFRGSGlXa051Z3RGdXF4d1pOd1RPdkRKdTc1Y2szZlIxWlM4N2c0c0FsS3FodWR5ODVRMmtnYw?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T12:11:00",
+      "description": "How climate change could affect the Arctic tern’s 62,000-mile yearly flight between the Arctic and Antarctica Earth.com",
+      "summary": {
+        "phenomenon": "Concerns have been raised that the Arctic tern’s 62,000-mile annual migration route between the Arctic and Antarctica could be impacted by climate change.",
+        "cause": "Attributed to the impacts of climate change, though specific scientific causes were not detailed in the article.",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate Change",
+        "Arctic Tern",
+        "Bird Migration",
+        "Arctic",
+        "Antarctica"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "How climate change could affect the Arctic tern’s 62,000-mile yearly flight between the Arctic and Antarctica Earth.com"
+    },
+    {
+      "id": "54",
+      "title": "기후변화, 파나마 운하 통항 위협 - DatamarNews",
+      "original_title": "Climate Change Threatens Panama Canal Transits - DatamarNews",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42N2NwUlVXbkNiQjVranlsOU1DdGNfSjlJSDdBTXNiYnB1MXFkYVlWWm41c0hQaFZXR1VEWjhuMzNLSm9EVVNhc0NYU1hqSkJkbkJkcjduMFFac19lUkUtQWVldVFsaDFDNll6eHNiQ2J0SXJhb3VJV2VR?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T19:59:12",
+      "description": "Climate Change Threatens Panama Canal Transits DatamarNews",
+      "summary": {
+        "phenomenon": "Vessel transits through the Panama Canal are facing increasing threats due to climate change.",
+        "cause": "Climate change was cited as the underlying context, though specific causes were not detailed in the article.",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Climate Change",
+        "Panama Canal",
+        "Transits",
+        "Maritime Shipping",
+        "Logistics"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Climate Change Threatens Panama Canal Transits DatamarNews"
+    },
+    {
+      "id": "55",
+      "title": "12월 조지아 전역을 덮친 토네이도, 홍수, 기록적 기온. 엘니뇨 때문일까, 기후변화 때문일까? - 콜럼버스 레저-인콰이어러",
+      "original_title": "Tornadoes, floods and record temps in December across Georgia. El Niño or climate change? - Columbus Ledger-Enquirer",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xQ1Vwd3d6aFA0a3lxT2M5WjduRjdNLXlra0NKVlI4MVB5dmVia1BhNUN1eThIZjhaZkV1UXQtNDFDMW5OV25La2h6TnNBS1ZUMWQ4OW12N0FjcjJILWo3a0VZOG5UdDZGUlU5OHh6MHNvQVdfZWNRYzZQdw?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T10:00:00",
+      "description": "Tornadoes, floods and record temps in December across Georgia. El Niño or climate change? Columbus Ledger-Enquirer",
+      "summary": {
+        "phenomenon": "Tornadoes, flooding, and record-high temperatures were observed across the state of Georgia throughout December.",
+        "cause": "The phenomena were suggested to be influenced by El Niño or climate change, though a definitive cause was not specified in the article.",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Tornado",
+        "Floods",
+        "Abnormal High Temperatures",
+        "El Niño",
+        "Climate Change"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Tornadoes, floods and record temps in December across Georgia. El Niño or climate change? Columbus Ledger-Enquirer"
+    },
+    {
+      "id": "56",
+      "title": "우리가 듣지 못하고 있는 기후변화에 대한 고무적인 신호들 - 더 텔레그래프",
+      "original_title": "The encouraging signs on climate change that we’re not being told - The Telegraph",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUzk5YTNfRG9VRmczODZ0UXZKdDRncDNDUGZxQVgyYmxEcDVTUXpuZXU0MHpYM3NrTnA4d18xenVyRFdoNlhNWkhxMmIwcUpBaU4zeUtaN3cxMjA1RzVkMnNjT3Y1VWM2U09ua3A0NkJ1cUhLQzBjVmZZNHE4U3VRUFJHZDJTb0RPbkhlV283VUFiQzd3ZU5YanBGdzdNcFV0RFE?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T13:56:00",
+      "description": "The encouraging signs on climate change that we’re not being told The Telegraph",
+      "summary": {
+        "phenomenon": "The article highlights positive and encouraging developments regarding climate change that remain largely underreported to the public.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Climate Change",
+        "Encouraging Signs",
+        "Positive Indicators",
+        "Climate Optimism",
+        "Environment"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "The encouraging signs on climate change that we’re not being told The Telegraph"
+    },
+    {
+      "id": "57",
+      "title": "우리가 듣지 못하고 있는 기후변화의 고무적인 신호들 - NewsCord",
+      "original_title": "The encouraging signs on climate change that we’re not being told - NewsCord",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rQ2VHREZJNTllZWdSblNzVE9xX0NGNDlQa2JpUmYyY3hYSE5jQl9jZGRNTVBsU3NvVGt3QzJRYUg2cU9nT0tvekJYc0RmYmRBS1F0UlpmeXZLYmd0MUdUWnBGU1RfLUVIcl9RRF83R2tKMHdtY3NEbEk3b2cteUE?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-10T19:06:29",
+      "description": "The encouraging signs on climate change that we’re not being told NewsCord",
+      "summary": {
+        "phenomenon": "Encouraging signs related to climate change that have not been adequately conveyed to the public were presented.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Climate Change",
+        "Encouraging Signs",
+        "Positive Change",
+        "Climate Action",
+        "Environment"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "The encouraging signs on climate change that we’re not being told NewsCord"
+    },
+    {
+      "id": "58",
+      "title": "기상청 과학자들이 2027년 기록적 고온 전망에 '정말 충격받은' 이유",
+      "original_title": "Why Met office scientists 'truly shocked' by record 2027 heat forecast",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_science",
+      "published_at": "2026-12-10T11:22:42",
+      "description": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
+      "summary": {
+        "phenomenon": "Meteorological office scientists were deeply alarmed by projections indicating record-breaking high temperatures for 2027.",
+        "cause": "The confluence of anthropogenic climate change and the El Niño phenomenon has driven up global temperatures.",
+        "outlook": "Global temperatures are projected to climb to unprecedented record levels."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Met Office",
+        "El Niño",
+        "Climate Change",
+        "Global Temperatures",
+        "Record Heatwave"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "El Niño stacked on top of human-induced climate change is forecast to raise global temperatures to new levels."
+    },
+    {
+      "id": "59",
+      "title": "기록적인 폭염과 가뭄으로 농작물 황폐화… 영국, 역대 최악의 수확 기록",
+      "original_title": "UK suffers worst ever harvest after record heat and drought devastate crops",
+      "url": "https://www.theguardian.com/world/2026/dec/10/uk-worst-ever-harvest-record-heat-drought-devastate-crops",
+      "source": "guardian_climate",
+      "published_at": "2026-12-10T13:53:57",
+      "description": "Extreme heat killed plants and made some farms economically unviable, with total losses of up to £322m according to the ECIUThe UK has suffered its worst harvest since records began, analysis shows, with the summer’s record heat and drought to blame.Four of the five worst harvests on record have taken place since 2020, according to analysis of government figures by the Energy and Climate Intelligence Unit (ECIU). Continue reading...",
+      "summary": {
+        "phenomenon": "The United Kingdom recorded its worst harvest on record, resulting in losses of up to £322 million, with four of the five poorest harvests in history occurring since 2020.",
+        "cause": "The losses were driven by record summer heatwaves and severe drought, which caused extensive crop failure.",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "United Kingdom",
+        "Reduced Crop Yields",
+        "Heatwave",
+        "Drought",
+        "Agricultural Damage"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Extreme heat killed plants and made some farms economically unviable, with total losses of up to £322m according to the ECIUThe UK has suffered its worst harvest since records began, analysis shows, with the summer’s record heat and drought to blame.Four of the five worst harvests on record have taken place since 2020, according to analysis of government figures by the Energy and Climate Intelligence Unit (ECIU). Continue reading..."
+    },
+    {
+      "id": "60",
+      "title": "가디언 독자들, 일주일도 안 돼 자선 모금 10만 파운드 돌파",
+      "original_title": "Guardian readers raise over £100,000 for charity appeal in less than a week",
+      "url": "https://www.theguardian.com/society/2026/dec/10/guardian-readers-raise-over-100000-for-charity-appeal-in-less-than-a-week",
+      "source": "guardian_climate",
+      "published_at": "2026-12-10T12:40:10",
+      "description": "Donations will fund emergency responses to climate-related disasters and recovery and resilience projectsDonate to the charity appeal hereGuardian readers have raised more than £100,000 in less than a week for the climate emergency appeal, supporting charities around the world that work with poorer communities devastated by severe floods, drought and fires.The 2026 annual charity appeal has partnered with three charities: Care International UK, the Global Greengrants Fund UK and the Gumbi Educat",
+      "summary": {
+        "phenomenon": "Guardian readers raised more than £100,000 in less than a week following the launch of an emergency climate appeal.",
+        "cause": "The fundraising campaign was launched to support international aid organizations assisting vulnerable communities devastated by severe flooding, drought, and wildfires.",
+        "outlook": "The raised funds will be used to finance emergency response initiatives for climate-related disasters, as well as recovery and resilience-building projects."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Climate Crisis",
+        "Charity Appeal",
+        "Guardian Readers",
+        "Disaster Recovery",
+        "Donations"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Donations will fund emergency responses to climate-related disasters and recovery and resilience projectsDonate to the charity appeal hereGuardian readers have raised more than £100,000 in less than a week for the climate emergency appeal, supporting charities around the world that work with poorer communities devastated by severe floods, drought and fires.The 2026 annual charity appeal has partnered with three charities: Care International UK, the Global Greengrants Fund UK and the Gumbi Educat"
+    },
+    {
+      "id": "61",
+      "title": "2027년 극심한 폭염 전망에 대한 벤 제닝스의 만평",
+      "original_title": "Ben Jennings on the forecast for extreme heat in 2027 – cartoon",
+      "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/10/ben-jennings-forecast-extreme-heat-2027-cartoon",
+      "source": "guardian_climate",
+      "published_at": "2026-12-10T17:36:42",
+      "description": "Continue reading...",
+      "summary": {
+        "phenomenon": "An editorial cartoon by Ben Jennings addressing the outlook for an extreme heatwave in 2027 has been published.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Heatwave",
+        "Weather outlook",
+        "Climate crisis",
+        "Editorial cartoon",
+        "Global warming"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Continue reading..."
+    },
+    {
+      "id": "62",
+      "title": "새로운 켈빈파, 큰 타격 입은 캘리포니아 해안에 더 큰 피해 몰고 올 수도",
+      "original_title": "New Kelvin wave could bring more devastation to battered California coast",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/california-kelvin-wave-el-nino-tides",
+      "source": "guardian_climate",
+      "published_at": "2026-12-10T14:00:30",
+      "description": "A pulse of warm water in the Pacific, along with El Niño and king tides, could produce floods, erosion and storm surgesAnother Kelvin wave is creeping along the North American coast, bringing more dangers to the shores of California as the state braces for increased threats from floods, coastal erosion and storm surges.The massive sub-surface and slow-moving pulse of warm water moving north from the equator is expected to reach California next week. The “coastally trapped Kelvin wave” follows se",
+      "summary": {
+        "phenomenon": "A \"coastally trapped Kelvin wave,\" a massive subsurface pulse of warm water moving northward from the equator, is expected to reach the California coast next week.",
+        "cause": "A warm water pulse in the Pacific is traveling along the North American coast, compounding the effects of El Niño and king tides.",
+        "outlook": "The risks of flooding, coastal erosion, and storm surges could further intensify across California's coastal regions."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "Kelvin wave",
+        "California",
+        "El Niño",
+        "Floods",
+        "Coastal erosion"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "A pulse of warm water in the Pacific, along with El Niño and king tides, could produce floods, erosion and storm surgesAnother Kelvin wave is creeping along the North American coast, bringing more dangers to the shores of California as the state braces for increased threats from floods, coastal erosion and storm surges.The massive sub-surface and slow-moving pulse of warm water moving north from the equator is expected to reach California next week. The “coastally trapped Kelvin wave” follows se"
+    },
+    {
+      "id": "63",
+      "title": "독일, 재생에너지 개혁 패키지 승인 - 로이터",
+      "original_title": "Germany approves renewable energy reform package - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPclpiQngzbE5VZzBRY2t4TXpLcmFYZnBGc2JGLVVNLWt1cGlhaE1fYVN0T1ptYksta19rQ3EwQWw4T21mV3J1X2t3R3E2VUM4MUZiekNlSUJ3X1JmMTk0QzdyS1RkSS1fMFQ0M2pRQ1ZqM2dXa3NLSWo0ZWIyVzFGLVRBR3JTSjRfU3NfOFF2UEkzZWMzVmtUcjF4Y1laNGQ5Rmc?oc=5",
+      "source": "reuters_env",
+      "published_at": "2026-12-10T22:33:16",
+      "description": "Germany approves renewable energy reform package Reuters",
+      "summary": {
+        "phenomenon": "The German government has approved a renewable energy reform package.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "Germany",
+        "Renewable energy",
+        "Reform package",
+        "Energy policy",
+        "Legislative approval"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Germany approves renewable energy reform package Reuters"
+    },
+    {
+      "id": "64",
+      "title": "게티이미지, AI 이미지 생성기 관련 영국 저작권 소송 항소심에서 패소 - 로이터",
+      "original_title": "Getty Images loses appeal in UK copyright lawsuit over AI image generator - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUDFGTW5sc0IyNGNZWVZqb29YU0pxNWYyOElybUJKVzYzaW9jWURMNG9rVEJkUk9YSEszLWpVNXJ3ekpGU1RrTE1IZXhGZldGSkRYeGlyMUk2ZFExWmdxZHp4NDgyVS1RZDZtQUxMRlVzVzZteGo0dVMyQzdiNnFnVldXSXNGZGZpbjhHamJwT2djT3lTZUw0SGgwR05JdXF1QTJrRQ?oc=5",
+      "source": "reuters_env",
+      "published_at": "2026-12-10T16:15:48",
+      "description": "Getty Images loses appeal in UK copyright lawsuit over AI image generator Reuters",
+      "summary": {
+        "phenomenon": "Getty Images has lost its appeal in a UK copyright lawsuit involving an AI image generator.",
+        "cause": "Not mentioned in the article",
+        "outlook": "Not mentioned in the article"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "Getty Images",
+        "Copyright lawsuit",
+        "AI image generator",
+        "Appeal dismissed",
+        "UK court"
+      ],
+      "language": "en",
+      "category": "international",
+      "original_description": "Getty Images loses appeal in UK copyright lawsuit over AI image generator Reuters"
+    }
+  ],
+  "summary": {
+    "total_count": 64,
+    "domestic_count": 32,
+    "international_count": 32,
+    "top_keywords": [
+      "Climate change",
+      "Carbon neutrality",
+      "DL E&C",
+      "Climate change response",
+      "CDP"
+    ],
+    "sentiment_breakdown": {
+      "positive": 31,
+      "negative": 25,
+      "neutral": 8
+    },
+    "original_top_keywords": [
+      "기후변화",
+      "탄소중립",
+      "DL이앤씨",
+      "기후변화 대응",
+      "CDP"
+    ]
+  },
+  "period": "morning",
+  "period_label": "오전",
+  "language": "en"
+}
