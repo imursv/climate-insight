@@ -1,6 +1,7 @@
 {
-  "last_updated": "2026-12-15T04:34:40.127475",
+  "last_updated": "2026-12-15T16:53:18.122434",
   "available_dates": [
+    "2026-12-16",
     "2026-12-15",
     "2026-12-14",
     "2026-12-13",
@@ -366,6 +367,13 @@
     "2025-12-17"
   ],
   "dates_detail": {
+    "2026-12-16": [
+      {
+        "period": "morning",
+        "file": "2026-12-16-morning.json",
+        "period_label": "오전"
+      }
+    ],
     "2026-12-15": [
       {
         "period": "afternoon",
@@ -4608,6 +4616,6 @@
       }
     ]
   },
-  "latest": "2026-12-15-afternoon",
-  "total_briefings": 703
+  "latest": "2026-12-16-morning",
+  "total_briefings": 704
 }

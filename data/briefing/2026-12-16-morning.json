@@ -1,0 +1,4587 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T16:53:18.000160",
+  "briefing": {
+    "opening": "안녕하십니까. 2026년 12월 15일 기후 브리핑을 시작하겠습니다.",
+    "sections": [
+      {
+        "title": "⚠️ 열대 구름 피드백 증폭과 해양 생태계 불균형",
+        "content": "최근 관측 연구에 따르면 열대 지역의 두꺼운 구름이 낮에는 줄어들고 밤에는 증가하는 현상이 확인되어 온난화를 한층 가속화하고 있는 것으로 나타났습니다 [1, 28, 162]. 이와 더불어 기후변화 영향으로 기록적인 엘니뇨가 발생할 확률이 6.5배나 높아졌다는 분석이 보고되었습니다 [160]. 이러한 기후 이변은 해양 생태계에도 직격탄이 되어, 바다거북의 성비가 9대 1이라는 극단적인 암컷 편중 수준에 도달하며 번식과 종 보존에 심각한 위기를 초래하고 있습니다 [2, 165]. 과학계는 대기 순환의 이상 징후와 생태계의 연쇄적 붕괴 위험을 엄중히 경고하고 있습니다 [152, 173].",
+        "tone": "urgent"
+      },
+      {
+        "title": "🌍 국제 기후 거버넌스 균열과 환경 정책 후퇴",
+        "content": "미국에서 열린 G20 정상회의에서 창설 회원국인 남아프리카공화국이 불참한 가운데 불평등 완화 및 기후위기 의제가 논의에서 공식 배제되었습니다 [151]. 이에 대해 캐나다 측은 국제 다자주의의 기후 공조 배제에 대해 깊은 유감을 표명했습니다 [177]. 영국에서는 정부가 무공해차(ZEV) 의무화 정책 축소를 추진하자 스코틀랜드 정부가 이에 공식 반대 입장을 표명하는 등 국가 간·지역 간 넷제로 갈등이 확산되고 있습니다 [174, 184, 186]. 여기에 미국 환경보호청(EPA)이 11만 6천 건 이상의 기후 및 환경 대응 정책 기록이 담긴 웹 아카이브를 12월 말 폐쇄하기로 결정하며 정책 투명성 후퇴 논란까지 더해졌습니다 [189].",
+        "tone": "urgent"
+      },
+      {
+        "title": "🇰🇷 2040년 온실가스 80% 감축… 국가환경종합계획 수정 의결",
+        "content": "정부는 '탈탄소·에너지대전환'을 골자로 2040년까지 온실가스를 최대 80% 감축하고 폐기물 순환이용률 82.1%를 달성하는 제5차 국가환경종합계획 수정안을 의결했습니다 [24, 140, 142]. 이번 계획을 통해 태양광과 풍력을 주력 전원으로 확대하여 2035년까지 재생에너지 발전 비중을 2024년 대비 3배 수준인 30% 이상으로 끌어올리기로 결정했습니다 [108, 126]. 해양수산부 역시 항만을 탄소중립 신산업 거점으로 육성하겠다고 발표하며 부처별 정책 연계를 강화하고 있습니다 [43]. 다만 대규모 재생에너지 보급 과정에서 제기되는 주민 수용성과 환경정의 확보는 여전히 주요 과제로 남아있습니다 [24, 31].",
+        "tone": "neutral"
+      },
+      {
+        "title": "🌱 기업 재생에너지 전환 확대와 데이터센터 배출량 과제",
+        "content": "산업계에서는 LS전선이 온실가스 간접 배출량을 19% 줄여 CDP 기후변화 평가에서 최고 등급인 'A'를 획득하며 글로벌 수주 경쟁력을 높였습니다 [4, 9, 23]. 한미약품 또한 평택과 팔탄 제조센터에 친환경 전력 공급을 본격화하여 2040년 RE100 달성을 목표로 에너지 전환에 돌입했습니다 [46, 75, 125]. 반면 네이버와 카카오 등 국내 주요 데이터센터 5개 사의 온실가스 배출량은 1년 새 24.7% 급증했으나 재생에너지 사용 비중은 1.48%에 불과한 것으로 드러났습니다 [107, 143, 148]. 제조업의 자발적인 탈탄소 진전과 AI 확산에 따른 데이터센터의 전력 다소비 문제 간의 뚜렷한 격차가 수면 위로 떠올랐습니다 [110, 133].",
+        "tone": "neutral"
+      }
+    ],
+    "closing": "전 지구적인 기후 격변과 정책적 혼선 속에서도 실효성 있는 에너지 전환과 온실가스 감축의 흐름은 흔들림 없이 이어져야 합니다. 이상으로 오늘의 기후 브리핑을 마치겠습니다."
+  },
+  "articles": [
+    {
+      "id": "1",
+      "title": "[사이테크+] \"열대 두꺼운 구름, 낮에 줄고 밤에 늘어…지구온난화 증폭\" - 연합뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11enVIQjZaV0dTenYySEtQa2tkMWxaM0dLVEU0TXNIOExFQkNPTGxxWl9BblpJN042eHBvZVVwaDdaaVR2bmMxb0kxSHc5UU9ibWNHSWM1UG5XMVnSAWBBVV95cUxNelpqTUNfaDVOcVBfVjVhcnkzVWQydGxDMHROcDZlcFFPd2NrMnhNWkpUV19WNGc4V1FXRWMxTGhuY2VrM1NRR0VLMkFBbTRubFNRbFdQYjBFMnhJb2RvR2I?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T15:00:02",
+      "description": "[사이테크+] \"열대 두꺼운 구름, 낮에 줄고 밤에 늘어…지구온난화 증폭\" 연합뉴스",
+      "summary": {
+        "phenomenon": "열대 지역의 두꺼운 구름이 낮에는 줄어들고 밤에는 늘어나는 현상이 나타났다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "이러한 구름 변화로 인해 지구온난화가 더욱 증폭될 것으로 전망된다."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "지구온난화",
+        "열대",
+        "구름",
+        "온난화 증폭",
+        "기후변화"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "2",
+      "title": "[취재파일] '9:1 극단적 성비'…기후변화로 번식 위기에 놓인 바다거북 - SBS 뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rMmhCcDU5aUx5eG9NRE14RjVqZFh4bldrV1ZlbmRTeXZPTkQ4Mkg4TzNrUXRwaTd4M1I1c2w3UzI4SFNlMEJfTl9ORGZpZXZobUNPWmRlcEJNR0lvS3E5TUxKVmRURDA2Qmc?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T02:26:00",
+      "description": "[취재파일] '9:1 극단적 성비'…기후변화로 번식 위기에 놓인 바다거북 SBS 뉴스",
+      "summary": {
+        "phenomenon": "바다거북의 성비가 9대 1이라는 극단적인 수준에 도달했다.",
+        "cause": "기후변화의 영향으로 인해 발생했다.",
+        "outlook": "극단적 성비 불균형으로 인해 바다거북이 번식 위기에 놓이게 되었다."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "기후변화",
+        "바다거북",
+        "극단적 성비",
+        "번식 위기",
+        "생태계"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "3",
+      "title": "(2025.11.24~11.27) 2025년 제11차 기후변화정책 분과위원회 개최 결과 - 국가기후위기대응위원회",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcXNqT00yeTZwYlBhX3ZDNGxsMzJ4VEZMQkdfMV9XM3I5ektUQi1FbDk0VUdFNW5sNjMwRUc2OEpPX3NtTzY3UUR2Ry1FYkhJRkVGcU9BX1FIX3lhNU9GQzNRay1oZHRHSHpNYXd6ZFh2SjRTajBUSnZyWnltY3AxVlJxODdZZkRSM0R1Q3NQNC1nWWVaVWItYVpYVHN0TzlzVWl5MnQwbkNJNW5YWDEwNkh6TVFIMEUtVGtwLVpFNDc2VEszd3Q1MjFZLVlBcFF6MFdsaV93?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T01:48:42",
+      "description": "(2025.11.24~11.27) 2025년 제11차 기후변화정책 분과위원회 개최 결과 국가기후위기대응위원회",
+      "summary": {
+        "phenomenon": "2025년 11월 24일부터 11월 27일까지 2025년 제11차 기후변화정책 분과위원회가 개최되었다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "기사에서 언급되지 않음."
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "기후변화정책",
+        "분과위원회",
+        "국가기후위기대응위원회",
+        "개최 결과",
+        "기후위기"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "4",
+      "title": "LS전선, CDP 기후변화평가 '리더십A'…1년새 한단계 상승 - 뉴스;트리",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01bWNpREVxQWJacmtyY0xfMEJnVFZ5dnZzODlsREprVkZ6Nkl0cmhFZUlIb3FiVVlaM1RUTHVva01OdVRldVFhXzVZeVFjRVZvVmxxQTFaeTJrd0lGU0RhX053?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T03:18:40",
+      "description": "LS전선, CDP 기후변화평가 '리더십A'…1년새 한단계 상승 뉴스;트리",
+      "summary": {
+        "phenomenon": "LS전선이 CDP 기후변화평가에서 1년 만에 한 단계 상승하여 '리더십A' 등급을 획득했다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "기사에서 언급되지 않음."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "LS전선",
+        "CDP",
+        "기후변화평가",
+        "리더십A",
+        "등급 상승"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "5",
+      "title": "LS전선, CDP 기후변화 평가 ‘A’…글로벌 수주 경쟁력 강화 - 철강금속신문",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tYmQ0QllYam1JR1h0NDlIS3lBOHo4U09MWnN3RzdNTU9VcFJad0NlREoweEY3cFBzbzFTSkRPOFpDYUFfbXJvRW1kX01FX0RlVV9rM2lVZ1VzbXgyRmZnV2NWRUhyWmREaGc?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T05:08:00",
+      "description": "LS전선, CDP 기후변화 평가 ‘A’…글로벌 수주 경쟁력 강화 철강금속신문",
+      "summary": {
+        "phenomenon": "LS전선이 CDP 기후변화 평가에서 'A' 등급을 받았다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "글로벌 수주 경쟁력이 강화될 것으로 전망된다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "LS전선",
+        "CDP",
+        "기후변화",
+        "수주 경쟁력",
+        "글로벌"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "6",
+      "title": "‘기후변화·어촌 소멸 대응’ 미래 전략 모색 - 강원도민일보",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDSnpKenhnUU55eXN1a3RRWERWTjBKNUYyY0NRQWFUQmc3QUstUzdUVUFVSS1ycUFiay1Ia2xOQ3M4NkhiazcyRzYzMVo4NlcyUlBocEd2blljNXBCTjdBMlZYQm44SkU?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T15:02:02",
+      "description": "‘기후변화·어촌 소멸 대응’ 미래 전략 모색 강원도민일보",
+      "summary": {
+        "phenomenon": "기후변화와 어촌 소멸에 대응하기 위한 미래 전략 모색이 진행되었다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "기사에서 언급되지 않음."
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "기후변화",
+        "어촌 소멸",
+        "대응",
+        "미래 전략",
+        "모색"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "7",
+      "title": "수소는 기후변화 대책일 수 없다 - 인천in 시민의 손으로 만드는 인터넷신문",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZM21rcDcxV0c5UW14RzNNcXRNRmZsX0JZQWFaekV4ZnZqZmM5Y0dFMWhYMDgxd1RZd09ybzNOVjFOT3dPRkZjMFp5Z3lDcHp4cVZxVFBpT19GY2Y2VTNYRXlXUnZxRFNudFJzdw?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T15:52:40",
+      "description": "수소는 기후변화 대책일 수 없다 인천in 시민의 손으로 만드는 인터넷신문",
+      "summary": {
+        "phenomenon": "수소가 기후변화 대책이 될 수 없다는 지적 및 주장이 제기되었다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "기사에서 언급되지 않음."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "수소",
+        "기후변화",
+        "대책",
+        "시민",
+        "인천in"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "8",
+      "title": "LS전선, CDP 기후변화 평가 최고등급...수주 경쟁력↑ - 에너지신문",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfNUxnUXEyU2tMQnRIQnFobkpQU1VpN3BNTHNwcmMtMEZFdkZHcGJjN1BkZ1h5bmd3LThUN01IVVU3bWNsdjJiX2RpaXAwZnUtZUN2TVZkcjlGU0xYcjZQMWtxRW9iYjBic3VpN1dqczQ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T05:33:10",
+      "description": "LS전선, CDP 기후변화 평가 최고등급...수주 경쟁력↑ 에너지신문",
+      "summary": {
+        "phenomenon": "LS전선이 CDP 기후변화 평가에서 최고등급을 획득했다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "수주 경쟁력이 향상될 것으로 전망된다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "LS전선",
+        "CDP",
+        "기후변화",
+        "최고등급",
+        "수주 경쟁력"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "9",
+      "title": "LS전선, 기후변화 평가 ‘A등급’…온실가스 간접 배출량 19% ↓ - 부산일보",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ldF95UndRLS1LUlZfQkRtczBUNlVfTFdSaXlYcDFrWjhjR3hCVTZSRE9QWHRuazVsVDZqRmppazFzdDg5SDRYcDYxX2JqWWdyYWJXZE1XbFBVQlZmNUFIb2V0TTc2N1pkWTdlMVFjanZtaXJZ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T08:44:17",
+      "description": "LS전선, 기후변화 평가 ‘A등급’…온실가스 간접 배출량 19% ↓ 부산일보",
+      "summary": {
+        "phenomenon": "LS전선이 기후변화 평가에서 'A등급'을 받았으며 온실가스 간접 배출량을 19% 감축했다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "기사에서 언급되지 않음."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "LS전선",
+        "기후변화",
+        "A등급",
+        "온실가스",
+        "간접 배출량"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "10",
+      "title": "LS전선, CDP 기후변화 평가 최고등급 'A'…2년 연속 상승 - 팍스경제TV",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xdlRmbXdFdGNIQnFaRXNsU05uNE1RRkJzVjh1NDIzZkdOeUszbVdWa1MtTGozR2ptNUJaZjEwNS1LaEFhejhKdFNSb2ZlSERwcnh1QW9maEtPc0gxOC1tM1hQNVNQTTA?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T06:26:11",
+      "description": "LS전선, CDP 기후변화 평가 최고등급 'A'…2년 연속 상승 팍스경제TV",
+      "summary": {
+        "phenomenon": "LS전선이 CDP 기후변화 평가에서 2년 연속 상승하며 최고등급인 'A'를 획득했다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "기사에서 언급되지 않음."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "LS전선",
+        "CDP",
+        "기후변화",
+        "최고등급",
+        "A등급"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "11",
+      "title": "충남도, 기후변화·AI 전환 대응 위한 해양수산 중장기 발전전략 모색 - 뉴스파고",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1oLS1pWTFtdWktZmpvc3hNUXhCMHRkVDRxRkVWMU9CVWJqdU1FZXF2d1JjT20zellLYmVMSzNiTnJmY3VK?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T07:50:00",
+      "description": "충남도, 기후변화·AI 전환 대응 위한 해양수산 중장기 발전전략 모색 뉴스파고",
+      "summary": {
+        "phenomenon": "충청남도가 해양수산 분야의 중장기 발전전략 모색에 나섰다.",
+        "cause": "기후변화와 인공지능(AI) 전환에 대응하기 위한 배경에서 추진되었다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "충남도",
+        "기후변화",
+        "AI 전환",
+        "해양수산",
+        "발전전략"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "12",
+      "title": "구본규 LS전선 대표, 사상 최고 실적 탄력 …CDP 기후변화 평가서 A 획득 - 전국매일신문",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0QXdvWkhYak1TYXhFZHRYaDc0bERpb1g2a1ZZbHNEVXhFeGlhUXgxQXFIMUNoc2JCdnlPOHlseWgyTkRRZ3ZPRUlfY1VSVFkteU9zbWhETjlSMjgyRnVIUmFWbVBqb1pUM3pYX3FB?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T06:10:42",
+      "description": "구본규 LS전선 대표, 사상 최고 실적 탄력 …CDP 기후변화 평가서 A 획득 전국매일신문",
+      "summary": {
+        "phenomenon": "구본규 대표가 이끄는 LS전선이 CDP(탄소정보공개프로젝트) 기후변화 평가에서 A등급을 획득했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "사상 최고 실적 달성에 더욱 탄력을 받을 것으로 전망된다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "LS전선",
+        "구본규",
+        "CDP",
+        "기후변화 평가",
+        "최고 실적"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "13",
+      "title": "LS전선, CDP 기후변화 평가 최고등급 'A' 획득…ESG 경쟁력 강화 - 파이낸셜신문",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DUlNxOVUwSy1GR083NVZGeUxYR0dGMEYxSHo4aDZMYm9nenRxWVJtZjFNN20tNnlVd2hEeWNDMkdRTklHNDlBWkN4TGlBU2U4WFBMakk1TkF0UWQ0Sl8ya0FjbHNWSUZ3TFVF?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T01:37:34",
+      "description": "LS전선, CDP 기후변화 평가 최고등급 'A' 획득…ESG 경쟁력 강화 파이낸셜신문",
+      "summary": {
+        "phenomenon": "LS전선이 CDP 기후변화 평가에서 최고등급인 'A'를 획득했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "회사의 ESG(환경·사회·지배구조) 경쟁력이 강화될 것으로 기대된다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "LS전선",
+        "CDP",
+        "기후변화",
+        "최고등급",
+        "ESG 경쟁력"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "14",
+      "title": "학교 지속가능발전교육 성과공유회 개최…AI·생물다양성·기후변화 교육 확산 논의 - 산업일보",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE0tMGJmd3hQUjJRSHVaUF9WMVhTdmJCWEg0dHJ0UDlMY1MtdnJmbThiWGRLa0kxVWVfcjRwSU8xcHRiV1FV?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T09:34:03",
+      "description": "학교 지속가능발전교육 성과공유회 개최…AI·생물다양성·기후변화 교육 확산 논의 산업일보",
+      "summary": {
+        "phenomenon": "학교 지속가능발전교육 성과공유회가 개최되어 AI, 생물다양성, 기후변화 교육의 확산 방안이 논의되었다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "지속가능발전교육",
+        "성과공유회",
+        "기후변화",
+        "생물다양성",
+        "AI"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "15",
+      "title": "LS전선 글로벌 기후변화 평가 최고등급, 지난해 탄소배출량 19% 줄여 - 비즈니스포스트",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LanJENnBoWDBkZ254S0I4NU9NazMyOXMxanFHVGJiX2t5SzRNaTdLSlRPblNNcnM0UkVqTFJEXzk4RkZKaDliMnBvMklQSHpIOTlqWmt2Uzl2VmdVQlRSNzF6Yi1kUGhhNWxlZXZid3drRkk?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T02:39:34",
+      "description": "LS전선 글로벌 기후변화 평가 최고등급, 지난해 탄소배출량 19% 줄여 비즈니스포스트",
+      "summary": {
+        "phenomenon": "LS전선이 글로벌 기후변화 평가에서 최고등급을 획득했다.",
+        "cause": "지난해 탄소배출량을 19% 감축한 것이 주요 원인으로 작용했다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "LS전선",
+        "기후변화",
+        "탄소배출량",
+        "최고등급",
+        "탄소 감축"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "16",
+      "title": "LS전선, CDP 기후변화 평가 올해 최고등급…\"공급망 ESG 평가 상위 13%\" - 웹이코노미",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE91Rlpsel9TWTRFdEZ4elVfS0REeVFTZzVZR0dZR0lBZ2tEMU9SdlVRdHB3NzFYTjRrOGZjUjBnTldIQ1dPa2hDR2REckZ0NmdRTEgyTHFuNHhhSk1pVDE1Rmg4TWRaNC1oaGJhMS1qN3VPUQ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T14:37:23",
+      "description": "LS전선, CDP 기후변화 평가 올해 최고등급…\"공급망 ESG 평가 상위 13%\" 웹이코노미",
+      "summary": {
+        "phenomenon": "LS전선이 올해 CDP 기후변화 평가에서 최고등급을 획득했다.",
+        "cause": "공급망 ESG 평가에서 상위 13%에 해당하는 우수한 평가를 받은 것이 배경이다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "LS전선",
+        "CDP",
+        "기후변화",
+        "ESG",
+        "최고등급"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "17",
+      "title": "LS전선, 기후변화 평가 최고등급 ‘A’ 획득… 글로벌 사업 경쟁력 강화 - 데일리경제",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RT3VNQ3RoSFFXelU4TnpiWmtnVEtVenY1bUl6RUIyRk52ZmR4LWNhOFhEQUJtSkxpaGwtN25ET3RQclJ4eUJna1BDVFdmRGF2dk53c29nZHpLMGRaVkd1UEstbEU5YmVSQU1Jbg?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T06:56:00",
+      "description": "LS전선, 기후변화 평가 최고등급 ‘A’ 획득… 글로벌 사업 경쟁력 강화 데일리경제",
+      "summary": {
+        "phenomenon": "LS전선이 기후변화 평가에서 최고등급인 'A'를 받았다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "글로벌 사업 경쟁력이 한층 강화될 것으로 전망된다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "LS전선",
+        "기후변화",
+        "최고등급",
+        "글로벌 사업",
+        "경쟁력 강화"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "18",
+      "title": "LS전선, CDP 기후변화 평가 최고등급 ‘A’ 획득…해외 수주 경쟁력 강화 - ER 이코노믹리뷰",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85cGxycFZQdm9xYWtNcmxSWjVCQnVmTzF1S2RUbnV5Wkw4bTJyMG9FWkdCQjBWMFJpU0ItTWJtNFNvS2xEb1JqMTdnYkFMdFVtaWNiRHY2NjlFYWRFeWFtQ0RiMDV5WDI5NHQxRA?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T01:38:27",
+      "description": "LS전선, CDP 기후변화 평가 최고등급 ‘A’ 획득…해외 수주 경쟁력 강화 ER 이코노믹리뷰",
+      "summary": {
+        "phenomenon": "LS전선이 CDP 기후변화 평가에서 최고등급인 'A'를 획득했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "해외 수주 경쟁력이 강화될 것으로 전망된다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "LS전선",
+        "CDP",
+        "기후변화 평가",
+        "최고등급",
+        "수주 경쟁력"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "19",
+      "title": "LS전선, 글로벌 기후변화 평가 최고등급 획득…해외 수주 경쟁력 강화 - 팝콘뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9mc2hvUnUwei16R1RESW5NZnhmTW52S2RnVmk1WWthTjBwVi04M1c4aDRBU1BhT3kxWW83MjFQZ2dJZjh5OXhubGVTaDJKbl9wTXJ2M3FENVBSTnU1SUJEY1Rfdno2MHloY2dzRDdRMNIBckFVX3lxTE43cGpha1pCYkVDZUxCdzRFM3FocWlNSlpIRTZwZXNxZzl4VlRnZjYxS3FPR1h6c29rV2V5dUtBMWhLdkIwTGR0VkFNRTFJYW4xOEM0OE8tV0lCamVoV1YwOFhvMmVsdU9kM1k0ZjNXSzluUQ?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T06:45:38",
+      "description": "LS전선, 글로벌 기후변화 평가 최고등급 획득…해외 수주 경쟁력 강화 팝콘뉴스",
+      "summary": {
+        "phenomenon": "LS전선이 글로벌 기후변화 평가에서 최고등급을 획득했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "해외 수주 경쟁력이 제고될 것으로 기대된다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "LS전선",
+        "기후변화",
+        "최고등급",
+        "해외 수주",
+        "경쟁력 강화"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "20",
+      "title": "LS전선, CDP 기후변화 평가 최고등급 획득… 2년 연속 상승 - 비즈트리뷴",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KR09wVnlKdEZfcXlEUDlONEc4Zkdja2Zha1M4cno5ak45UVBMbmVjMTExbFZaZGJaZlp3cTBMamZ5UFZmRmRLUkw4MF9NWlVyZkdTQ1ZOZ1ZzWDlGVE9RR1hPdDc5R2JyYlRmR25hSFM?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T10:01:53",
+      "description": "LS전선, CDP 기후변화 평가 최고등급 획득… 2년 연속 상승 비즈트리뷴",
+      "summary": {
+        "phenomenon": "LS전선이 CDP 기후변화 평가에서 평가 등급이 2년 연속 상승하며 최고등급을 획득했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "LS전선",
+        "CDP",
+        "기후변화",
+        "최고등급",
+        "평가"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "21",
+      "title": "LS전선, CDP 기후변화 평가 최고등급 ‘A’ 획득…글로벌 수주 경쟁력 강화 - 나눔경제뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0ZVg0YW9VeGRNdzgzQnBBdDBFbHJxd1lGYlpYOUJ0c0lwUUFvX1V0RzRSV0NqNk1LZlREZ2ZfSkllTEJwZHA1UkxickkxTzRkUDB5R1pHMk92U3BENmNtUUtPY0g0MUZqMThqdA?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T04:46:35",
+      "description": "LS전선, CDP 기후변화 평가 최고등급 ‘A’ 획득…글로벌 수주 경쟁력 강화 나눔경제뉴스",
+      "summary": {
+        "phenomenon": "LS전선이 CDP(탄소정보공개프로젝트) 기후변화 평가에서 최고등급인 'A'를 획득했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "글로벌 시장에서의 수주 경쟁력이 한층 강화될 것으로 전망됩니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "LS전선",
+        "CDP",
+        "기후변화 평가",
+        "최고등급",
+        "수주 경쟁력"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "22",
+      "title": "LS전선, CDP 기후변화 평가 최고등급 ‘A’…2년 연속 등급 상승 - 메트로신문",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Qb0NtZ1lSeGdObk5XVTFIYmprVWFfZVhyVjlWSjNyVFF2R01rQU51Y1pWUzB6WWd6SFpWdzVRNUhUaGtIdUZvNlVyM19Qek5GS0JDT1lRUEI3VXFuaGNqbg?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T01:47:01",
+      "description": "LS전선, CDP 기후변화 평가 최고등급 ‘A’…2년 연속 등급 상승 메트로신문",
+      "summary": {
+        "phenomenon": "LS전선이 CDP 기후변화 평가에서 2년 연속 등급이 상승하며 최고등급인 'A'를 받았습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "LS전선",
+        "CDP",
+        "기후변화",
+        "최고등급",
+        "등급 상승"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "23",
+      "title": "LS전선, CDP 기후변화 평가 최고 ‘A등급’…공급망 ESG 평가 상위 13% - 포커스경제",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4alJBcy1nUG1yWldYcXhiWTJ1UUZ0NEJUZHd0cGNWTUdjYVpRUmRCZWU5MGs2aGcyQXFfME9zTWFIMXlQdS1LVGdGQzdpMTZaZVpQRDdRZTBHQWhKdmpLTDhqZlZuZEZvNElUTDhn?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T04:14:16",
+      "description": "LS전선, CDP 기후변화 평가 최고 ‘A등급’…공급망 ESG 평가 상위 13% 포커스경제",
+      "summary": {
+        "phenomenon": "LS전선이 CDP 기후변화 평가에서 최고 'A등급'을 획득하고, 공급망 ESG 평가에서 상위 13%에 올랐습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "LS전선",
+        "CDP",
+        "기후변화",
+        "ESG",
+        "A등급"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "24",
+      "title": "[기후위기] '탈탄소·에너지대전환' 명시한 5차 국가환경종합계획 수정 의결...재생에너지 30%, 전동화, 제주 크라켄 등 ‘환경정의’ 시험대 올라 - 산경e뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mV2l2R1I5WjBYbUVKbkZRUHZFQXdRYlJqaEQ0YUlXbVNQY2RFXzE3eEN3UzZMNjhVUkFzTnA4c2ZtYjE5c0NzWWhpeGgzdy1TOEkxbUMxRHRuNjhxTDlIY3JQVG9pNXc?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T14:25:01",
+      "description": "[기후위기] '탈탄소·에너지대전환' 명시한 5차 국가환경종합계획 수정 의결...재생에너지 30%, 전동화, 제주 크라켄 등 ‘환경정의’ 시험대 올라 산경e뉴스",
+      "summary": {
+        "phenomenon": "'탈탄소·에너지대전환'을 명시하고 재생에너지 30% 및 전동화 등의 내용을 담은 제5차 국가환경종합계획 수정안이 의결되었습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "제주 크라켄 등 환경정의 문제가 향후 본격적인 시험대에 오를 것으로 전망됩니다."
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "탈탄소",
+        "에너지대전환",
+        "국가환경종합계획",
+        "재생에너지",
+        "환경정의"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "25",
+      "title": "LS전선, 글로벌 기후변화 평가 ‘최고등급’…해외 수주 경쟁력 높인다 - 서울경제",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40Qk9CNEJSbnd2TlFGOHhUYlhiS2pPZ3FlakxlTllKM2JSQnFzblc3OFlONTczUVB2VHlubWRfSElISC1NcnpJVVhRc3Rvd216M1HSAVNBVV95cUxNU0IyQi1vRjhwX0VZZVh4VEtHOTRQODR2NWhtcnJhX3Q2SVRRNWQ3SlRPYVgxV25Pa29oYlVRM1REMU9rUUkwQmpXZktNN3hVV1M0OA?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T02:03:33",
+      "description": "LS전선, 글로벌 기후변화 평가 ‘최고등급’…해외 수주 경쟁력 높인다 서울경제",
+      "summary": {
+        "phenomenon": "LS전선이 글로벌 기후변화 평가에서 최고등급을 획득했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "향후 해외 수주 경쟁력이 높아질 것으로 기대됩니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "LS전선",
+        "기후변화 평가",
+        "최고등급",
+        "해외 수주",
+        "경쟁력"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "26",
+      "title": "LS전선, CDP 기후변화 평가 최고등급 A 획득 - 로이슈",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1VTUZKTk5qbjV1dHA1QWQ4TW9raWZlRFF3ZWJ4SkZkN3lNUks3eEF5UFpiZVkwWE5GblRZaUYtMURuU2tIZkw4UHQ1NVVfVFNKQmY1RE02dWhNTjJnaDROb2tXSV9sUWFqMHluQV9zY1lQTTdkVmpXQk9B?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T07:43:19",
+      "description": "LS전선, CDP 기후변화 평가 최고등급 A 획득 로이슈",
+      "summary": {
+        "phenomenon": "LS전선이 CDP 기후변화 평가에서 최고등급인 'A'를 획득했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "LS전선",
+        "CDP",
+        "기후변화",
+        "최고등급",
+        "A등급"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "27",
+      "title": "LS전선, CDP 2026년 기후변화 평가 최고등급 'A'획득 - 뷰어스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hek14ckptZWlCMXpaUUo4bGhhR1RtM1dCTzdvVzFXVUdSdG5mcmxDcUFGUzlneW5DcGJxUVRlWGQ2cURFWURPeFU1bTdtMVgxWkV5M19yVHg?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T01:41:33",
+      "description": "LS전선, CDP 2026년 기후변화 평가 최고등급 'A'획득 뷰어스",
+      "summary": {
+        "phenomenon": "LS전선이 CDP 2026년 기후변화 평가에서 최고등급인 'A'를 획득했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "LS전선",
+        "CDP",
+        "기후변화",
+        "최고등급",
+        "A등급"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "28",
+      "title": "열대 두꺼운 구름, 낮에 줄고 밤에 늘어…지구온난화 ‘증폭’ 확인 - www.sisaworld.kr",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZTkMxYktaX0dQejFHakpySzY3M0lyT3d5SXdTSlpWMTFwN3lsdVl2a2pvYjZ5NjBIN3laS0FYTFk2TUU3RjRXamZKYzZObmdsLVc1eWdLUkFmVmVFbU1HblNIbC1YQVpHbVE?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T15:36:49",
+      "description": "열대 두꺼운 구름, 낮에 줄고 밤에 늘어…지구온난화 ‘증폭’ 확인 www.sisaworld.kr",
+      "summary": {
+        "phenomenon": "열대 지역의 두꺼운 구름이 낮에는 줄어들고 밤에는 늘어나는 현상이 확인되었습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "이러한 구름 분포 변화가 지구온난화를 더욱 증폭시킬 것으로 확인되었습니다."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "지구온난화",
+        "열대 구름",
+        "온난화 증폭",
+        "기후변화",
+        "구름 변화"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "29",
+      "title": "해남군, 탄소중립·녹색성장 대통령표창…기후위기 대응 성과 인정 - 아주경제",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13SHl2cnJfNVJJaXZTaWZPcGFJUDVqcjZuNWFXejdwTloyUVRlY3AwM1ozS1VBZnYwWVpmWmJWdWpWMnI5V0VSeWJxZ1ZaNVZ4SzJvSGpIX0FJZ9IBWEFVX3lxTE9YT3lwdlZFV1R0ckNCTC1vdzc3dXRoYTVVeUZhXzlEN1dFZDNQWGVjeTFUNnhCT0t0RV8yODRnSFBtWnhKTEpFZnZHV05rYlRmai1OTldSeVE?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T06:01:22",
+      "description": "해남군, 탄소중립·녹색성장 대통령표창…기후위기 대응 성과 인정 아주경제",
+      "summary": {
+        "phenomenon": "해남군이 기후위기 대응 성과를 인정받아 탄소중립·녹색성장 대통령표창을 수상했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "해남군",
+        "탄소중립",
+        "녹색성장",
+        "대통령표창",
+        "기후위기 대응"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "30",
+      "title": "인천연구원, 시민 참여 기후영향 데이터 615건 구축…제4차 인천 기후위기 적응대책 수립 지원 - 자치의정브리핑",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBLY25SZDlJT3FoM3BiUzAtOEl0dEh2ejF2SWVOaEptak5DRUdkTTN1NVpsQnFDOVhiN0xwVWRKTERjMlF6LVAxVWxCYlhQc0k1bVNZVG01VkJwODVzTkJV?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T16:20:22",
+      "description": "인천연구원, 시민 참여 기후영향 데이터 615건 구축…제4차 인천 기후위기 적응대책 수립 지원 자치의정브리핑",
+      "summary": {
+        "phenomenon": "인천연구원이 시민 참여를 통해 기후영향 데이터 615건을 구축했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "구축된 데이터는 제4차 인천 기후위기 적응대책 수립을 지원하는 데 활용될 예정입니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "인천연구원",
+        "시민 참여",
+        "기후영향 데이터",
+        "기후위기 적응대책",
+        "인천"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "31",
+      "title": "아산시의회 윤원준, 수상태양광 주민 참여·시 주도 추진 촉구 - 미디어이슈",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBLUWJlb1VtMUhabEd3Z2I1N1lEQ21aT00xUlg2YzBwM1VzeXdHMTNER1ZrYjBlQWNaWG9OUFZpNGRaLU83NmF1Vw?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T11:23:00",
+      "description": "아산시의회 윤원준, 수상태양광 주민 참여·시 주도 추진 촉구 미디어이슈",
+      "summary": {
+        "phenomenon": "아산시의회 윤원준 의원이 수상태양광 사업에 대해 주민 참여와 시 주도의 추진을 촉구했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "아산시의회",
+        "윤원준",
+        "수상태양광",
+        "주민 참여",
+        "시 주도"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "32",
+      "title": "해남군 대한민국 탄소중립·녹색성장 선도도시 인정, 대통령표창 수상 - K채널",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zVGVJUTk4TGF1OFZJZnVkcDRCUGRGTjdPSWozYWUxZmw1QVg1bmlybVFUd1B2blU2VTUwNVhoZk15alQ5bWlFWGVOY1MtSVBrRGxURVBiWDJnTHVlNm12ZWdHNXYxZTVUOGc?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T11:30:22",
+      "description": "해남군 대한민국 탄소중립·녹색성장 선도도시 인정, 대통령표창 수상 K채널",
+      "summary": {
+        "phenomenon": "해남군이 대한민국 탄소중립·녹색성장 선도도시로 인정받아 대통령 표창을 수상했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "해남군",
+        "탄소중립",
+        "녹색성장",
+        "선도도시",
+        "대통령표창"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "33",
+      "title": "쿠팡CFS, 온실가스 감축·탄소자산 관리 나선다 - 뉴스;트리",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EQ1FiaEdxcDZfVU9JbEgyaTNzUnZPY0VjOU9CVHpyTU1hVGZzeFpWMjQ0ZXg0VldDREY2YUdHVjJtVHdiV3dGZXNvYTVBWDBjamt3Z2lKaFB0c0Q5LW1HWXBn?oc=5",
+      "source": "google_climate_ko",
+      "published_at": "2026-12-15T03:08:44",
+      "description": "쿠팡CFS, 온실가스 감축·탄소자산 관리 나선다 뉴스;트리",
+      "summary": {
+        "phenomenon": "쿠팡CFS가 온실가스 감축 및 탄소자산 관리에 본격적으로 나선다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "쿠팡CFS",
+        "온실가스 감축",
+        "탄소자산 관리",
+        "탄소배출",
+        "ESG"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "34",
+      "title": "해남군 대한민국 탄소중립·녹색성장 선도도시 인정, 대통령표창 수상 - 연합뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfSmlXZFg2ODFid21BQ01LX29EbUs1aXBCQ09NMnB6R0Y0QnhjbDR2STBPcEsycTJxajltMXhBVTl2SkMzaTdmbkFsRWc2aDRZbVZtZkxJLU9YTzg?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T05:17:58",
+      "description": "해남군 대한민국 탄소중립·녹색성장 선도도시 인정, 대통령표창 수상 연합뉴스",
+      "summary": {
+        "phenomenon": "해남군이 대한민국 탄소중립·녹색성장 선도도시로 인정받아 대통령 표창을 수상했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "해남군",
+        "탄소중립",
+        "녹색성장",
+        "선도도시",
+        "대통령표창"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "35",
+      "title": "해남군 '탄소중립·녹색성장' 대통령 표창 - 뉴스1",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96WUFaajFaM3ppbVVwMmRzUkkwNVd0U3ZKc0pEbTNqSUlqbGY0bEhiak1CWXlLZ3JwWVI2SnlBRWNsU2R3N1lBcDVWZDJ1M3V4RjdGOEh5UTl3NzlBdkNv?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T05:28:41",
+      "description": "해남군 '탄소중립·녹색성장' 대통령 표창 뉴스1",
+      "summary": {
+        "phenomenon": "해남군이 탄소중립·녹색성장 부문에서 대통령 표창을 수상했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "해남군",
+        "탄소중립",
+        "녹색성장",
+        "대통령 표창",
+        "수상"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "36",
+      "title": "해남군, 탄소중립 공로 ‘대통령표창’… 국책사업 유치 인정 - 천지일보",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ORy05aUQ0QTM0ZnByUkFDbEk3dUJ1RDVXRU5Zajl1eUhDdmIycXNCb3ktcVVud3lyWjlZeFdyc3Z3ZHJpVk5GSXA3bi1feWJHV2EyQ0Q0VFE1U01sTEpmSjhVNkM3YTdRSFE?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T06:03:40",
+      "description": "해남군, 탄소중립 공로 ‘대통령표창’… 국책사업 유치 인정 천지일보",
+      "summary": {
+        "phenomenon": "해남군이 탄소중립 공로를 인정받아 대통령 표창을 수상했다.",
+        "cause": "국책사업 유치 등 탄소중립 관련 공로를 인정받았다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "해남군",
+        "탄소중립",
+        "대통령표창",
+        "국책사업",
+        "공로"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "37",
+      "title": "양산시 탄소중립지원센터, 학생 3,018명 찾아가 탄소중립 교육 - 국제신문",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdC13OGo3ckxMZm9yMm9tNE5QdDhCeUViZ1JxX0IxWVY1cmg1MjA5M2llRVk0bmktVGFQQXk3aFlNN2hmRkVrMjFFbi1kVkhqSTQ2Zm43ZmkwVXp4WHVPUGVDSHZFN0h6T2dvX2YtRW1jNTkwcTl1dTA4V0lIQlE3V2JUeTZDWGNUR0dWUUt3?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T06:00:00",
+      "description": "양산시 탄소중립지원센터, 학생 3,018명 찾아가 탄소중립 교육 국제신문",
+      "summary": {
+        "phenomenon": "양산시 탄소중립지원센터가 학생 3,018명을 대상으로 찾아가는 탄소중립 교육을 진행했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "양산시",
+        "탄소중립지원센터",
+        "탄소중립 교육",
+        "학생",
+        "환경교육"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "38",
+      "title": "인천시, 탄소중립 실천문화 정착을 위한‘인기날’주간 행사 운영 - 경기일보",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yZ0xQd3RMSnV5ZURIbVcwTnBkaDBHRVdNVzdDcUF4dXJkQjhuRjNMV25mUzQ4X3M0b1JYM1kyLXZiT0ptWG9ZT2xYdUJQNVpGSFJFUlBzaWFBU2c?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T07:47:44",
+      "description": "인천시, 탄소중립 실천문화 정착을 위한‘인기날’주간 행사 운영 경기일보",
+      "summary": {
+        "phenomenon": "인천시가 '인기날' 주간 행사를 운영한다.",
+        "cause": "탄소중립 실천문화를 정착시키기 위해 마련되었다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "인천시",
+        "탄소중립",
+        "실천문화",
+        "인기날",
+        "주간행사"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "39",
+      "title": "어린이가 본 ‘탄소중립’ - 기호일보",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43bUZDV3FleGR5TDYxMG5ITUd5cVZUSFl3XzZUMDJoU0hzMDdqcGg5U2V2VUlldjBMTHFzQkZkaDZiNUVaUy1vM0VwbHp4YW9iOHVyTk43N0xOdmNSNzYyeDZsb3paY2hsalFkd09CSQ?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T10:04:58",
+      "description": "어린이가 본 ‘탄소중립’ 기호일보",
+      "summary": {
+        "phenomenon": "어린이의 시각에서 바라본 탄소중립 관련 소식이 보도되었다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "탄소중립",
+        "어린이",
+        "기후변화",
+        "미래세대",
+        "환경"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "40",
+      "title": "한국신지식인협회·나무플래닛, 탄소중립 실천 공동선언 - 경상일보",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rcXl2cEdTbmR3aGRFVFlDOTlCa0pVMENuank3TXhXNGY5QkMxV1JFUXlldTVjNG8wSWlTOFhOZkFMLXZUdUZLUzdGbUpld1ZBMm90bHp0WGJoTzNpMVNJVjRuMnJmWkVLQ3JCaw?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T07:30:13",
+      "description": "한국신지식인협회·나무플래닛, 탄소중립 실천 공동선언 경상일보",
+      "summary": {
+        "phenomenon": "한국신지식인협회와 나무플래닛이 탄소중립 실천을 위한 공동선언을 발표했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "탄소중립",
+        "공동선언",
+        "한국신지식인협회",
+        "나무플래닛",
+        "실천"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "41",
+      "title": "손수건 쓰고 그림으로 알리고…양산 탄소중립 교육에 학생 3,018명 참여 - 브릿지경제",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50d2FpcjRzbmEzRUZSQ1lPQnFQeU5SakdsS0RXaFMzSklPaHZNdDlCWktySGFtQ01zTWh3SE9UTkUzOTY0WE1Dc05LdUw5eG5LNWJ4MmZ4Z0p5UQ?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T06:43:00",
+      "description": "손수건 쓰고 그림으로 알리고…양산 탄소중립 교육에 학생 3,018명 참여 브릿지경제",
+      "summary": {
+        "phenomenon": "양산에서 진행된 탄소중립 교육에 학생 3,018명이 참여하여 손수건 사용 및 그림을 통한 알리기 활동을 진행했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "탄소중립",
+        "환경교육",
+        "양산",
+        "학생 참여",
+        "손수건"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "42",
+      "title": "한미약품, 재생에너지 전환 본격화…탄소중립 실현 속도 - 메디칼타임즈",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VenB5a2pySlRhTU1rZE5mUG1BNk4xa3FHLWJWOEZRNHZ0eUdXa0hvRm41MzRkR0JPcXZFb2hHaUZTV093c3R1Tm92OHZVZnJET0FSNEg4ZjhrVkpQd3JONTVJVmN5QlJXbDE3NXJWaXQ?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T02:13:09",
+      "description": "한미약품, 재생에너지 전환 본격화…탄소중립 실현 속도 메디칼타임즈",
+      "summary": {
+        "phenomenon": "한미약품이 재생에너지 전환을 본격화하며 탄소중립 실현에 속도를 내고 있습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "탄소중립",
+        "에너지 전환",
+        "실현"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "43",
+      "title": "해수부, 항만을 탄소중립 신산업 거점으로 육성 - 콜드체인뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TTVBpcVpINnZhWkFPRjBlX1pRTjVFT1o5eFg3MUZsNl9nUFVnVEUyREppcDFrQ3F1MzRXN19xRjNHSnE2YkVUZVMyOWdGNHBPbVpna2dMTzI2OUF1QmdlS2VkMDRRQQ?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T09:34:37",
+      "description": "해수부, 항만을 탄소중립 신산업 거점으로 육성 콜드체인뉴스",
+      "summary": {
+        "phenomenon": "해양수산부가 항만을 탄소중립 신산업 거점으로 육성하기로 했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "해수부",
+        "항만",
+        "탄소중립",
+        "신산업",
+        "육성"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "44",
+      "title": "한미약품, 탄소중립 로드맵 실행 본격화…재생에너지 공급 개시 - 오피니언뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PRzE5dm44cTJLS0s5RExBZ3JWQWJwcEp3VF9ZT2V0V0tHN3pYTzBYOVRSMHNWbjdQb2dCRDNGbnh0eEk2MzZCNTgxdGhNYTA5VUlQTDJpZEZRdGxXRndvM3AzYWY4Wko3eTROVTlHdE9wdw?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T04:52:38",
+      "description": "한미약품, 탄소중립 로드맵 실행 본격화…재생에너지 공급 개시 오피니언뉴스",
+      "summary": {
+        "phenomenon": "한미약품이 탄소중립 로드맵 실행을 본격화하며 재생에너지 공급을 개시했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "탄소중립",
+        "로드맵",
+        "재생에너지",
+        "공급개시"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "45",
+      "title": "검단구, 분구 이후 탄소중립·기후위기 대응 목표 재정비…2027년 사업계획 반영 - 자치의정브리핑",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KazZNNmgyNlR4U200YW1DYVdJUmZ5eHB3LVFzSWtjU2RjMml0b2RtdHlSNEtjYzBTTnRVa0RsZExENnVFR1FKVUQ1aWc1dXA1Y0VUcXJaV09yNXBwXzRN?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T16:19:16",
+      "description": "검단구, 분구 이후 탄소중립·기후위기 대응 목표 재정비…2027년 사업계획 반영 자치의정브리핑",
+      "summary": {
+        "phenomenon": "검단구가 분구 이후 탄소중립 및 기후위기 대응 목표를 재정비하고 있습니다.",
+        "cause": "분구에 따른 대응 목표 재정비 필요성이 배경으로 제시되었습니다.",
+        "outlook": "재정비된 대응 목표는 2027년 사업계획에 반영될 예정입니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "검단구",
+        "탄소중립",
+        "기후위기 대응",
+        "사업계획",
+        "분구"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "46",
+      "title": "한미약품, 탄소중립 로드맵 실행…\"2040년까지 RE100 달성\" - 연합뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pWHREanlrZUpxQWJYNDBCd1dRNDBqYXhXTWhtT2ZKRWp3MnVEenVITVNFSTctSlNiUHprQVBVYXRrT3MxUFZyQU1TemY1Y2p6cEgzdERwc0pPTkXSAWBBVV95cUxNdldmZTNwY2xjd0Ztc1E3YVlaNmx5RXFjelVIcUcxaXo0dmdqX08tRXloUTdDSGZaY0tHVnRoZ1ZzVGg5a29zVHNzdmdicGFPRXQtaGFrUEtjc0JHSnJsS3E?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T01:47:35",
+      "description": "한미약품, 탄소중립 로드맵 실행…\"2040년까지 RE100 달성\" 연합뉴스",
+      "summary": {
+        "phenomenon": "한미약품이 탄소중립 로드맵 실행에 본격 착수했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "한미약품은 2040년까지 RE100을 달성할 계획입니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "탄소중립",
+        "로드맵",
+        "RE100",
+        "2040년"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "47",
+      "title": "인천 검단구, 기후위기·탄소중립 대응 TF 회의 - 일간투데이",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81RHZnOHlwb2YyZVRLbnZnYUtUaTlCaUFTS2ZvVldxallNT2diMllUa0tlSGlLOHpwYU93XzdySGhMc2t5dXYzS2FCUDJkLWNTYUlSLXRuZ1ZOVFhDNjloR0FxOFR4ODhJaDFr?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T14:42:05",
+      "description": "인천 검단구, 기후위기·탄소중립 대응 TF 회의 일간투데이",
+      "summary": {
+        "phenomenon": "인천 검단구에서 기후위기 및 탄소중립 대응을 위한 TF 회의가 개최되었습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "인천",
+        "검단구",
+        "기후위기",
+        "탄소중립",
+        "TF 회의"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "48",
+      "title": "해남군, 탄소중립·녹색성장 유공 대통령표창 수상 - LG헬로비전",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xZEtrWjhsRGNDMkhxcmFNV0wwd1ZMSEY5WVRxSEJKckx6MGxxZzg2a1Y2TnpnM1RkUVphOXBPNU5yN3FpdlFjTm1ERDVMenE4aGdUdTN1QkxwNjNNbkRSRlNGNXpRTXl1d3lNdnAwSUhHTlXSAXZBVV95cUxQWU81MFh5VjI4SHRnUkZ6amRCbTRzMUxmamdPVlFNaC1FbVVmRm9mRVVSMWNESWYxYXMzczN5eVpUOXE4UlRYUkVOV0lPODkzTm9UN2w1YlR2bC1iVmRyaUJRbmFvVnR6M01TWGFhcERZdUtqVklB?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T06:58:24",
+      "description": "해남군, 탄소중립·녹색성장 유공 대통령표창 수상 LG헬로비전",
+      "summary": {
+        "phenomenon": "해남군이 탄소중립·녹색성장 유공으로 대통령표창을 수상했습니다.",
+        "cause": "탄소중립 및 녹색성장에 기여한 유공이 인정되었습니다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "해남군",
+        "탄소중립",
+        "녹색성장",
+        "대통령표창",
+        "수상"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "49",
+      "title": "해남군, 탄소중립·녹색성장 선도 공로 대통령표창 수상 - 일등방송",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9DVXhkcThXNmR5LV8ycmRjMy02Nm5aTXVUSUpsRE83MjZ4Vl9Nb1p3VXdzNUxJVk1seFY4ZFdDWW1SYTNq?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T09:11:00",
+      "description": "해남군, 탄소중립·녹색성장 선도 공로 대통령표창 수상 일등방송",
+      "summary": {
+        "phenomenon": "해남군이 탄소중립·녹색성장을 선도한 공로로 대통령표창을 수상했습니다.",
+        "cause": "탄소중립과 녹색성장을 선도한 공로가 인정되었습니다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "해남군",
+        "탄소중립",
+        "녹색성장",
+        "대통령표창",
+        "수상"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "50",
+      "title": "방송인 줄리안과 함께하는 탄소중립 토크콘서트 - 고양신문",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4TnFKUHU0b1Nid2tRMFdia05LTmFTQ1NYQ3NGdFV2dUcycE8xTDhZRjBPVlJaSVhNZ0VNVk8xSW1JWFFnRWZ3RDE4YU1sZXVOZklnM3ljR2h0X3g2WFZXN243ZkdJbFdfZXc?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T01:58:25",
+      "description": "방송인 줄리안과 함께하는 탄소중립 토크콘서트 고양신문",
+      "summary": {
+        "phenomenon": "방송인 줄리안과 함께하는 탄소중립 토크콘서트가 마련되었습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "줄리안",
+        "탄소중립",
+        "토크콘서트",
+        "방송인",
+        "고양신문"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "51",
+      "title": "고양시, ‘줄리안과 탄소중립 함께 할 고양!’ 토크콘서트 개최 - BBS 불교방송",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81WUtweTgzWS02TGtTNmlTV0FrRFpSTmFEN2JyUTJCWG03UUl2NFJ6WlFGWElBeVJpNjZnU2Yyc3E5R2ZDWXptUWxOSDZVcGZaNTkyelp3eFB4RUZVaEVLZGlxUE9zcDJ4TXBN?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T02:03:57",
+      "description": "고양시, ‘줄리안과 탄소중립 함께 할 고양!’ 토크콘서트 개최 BBS 불교방송",
+      "summary": {
+        "phenomenon": "고양시에서 ‘줄리안과 탄소중립 함께 할 고양!’ 토크콘서트가 개최되었습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "고양시",
+        "탄소중립",
+        "줄리안",
+        "토크콘서트",
+        "환경"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "52",
+      "title": "양산시탄소중립지원센터, 찾아가는 탄소중립교육 - 경남도민일보",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Eak1GMThUVVQtOUlmbHZHcXNENUdsYVh3UEZrZVlpTTBaUnZNY093X05hRS1SeGp0UVk1UWJrOHpEVDBnTU1ESUI0dm1mOWw0WnNaRnhqcDV1NDBfV2N4WWVCZTFNTFlWVlE?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T02:25:02",
+      "description": "양산시탄소중립지원센터, 찾아가는 탄소중립교육 경남도민일보",
+      "summary": {
+        "phenomenon": "양산시탄소중립지원센터에서 찾아가는 탄소중립교육을 실시합니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "양산시",
+        "탄소중립",
+        "탄소중립지원센터",
+        "탄소중립교육",
+        "경남도민일보"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "53",
+      "title": "\"탄소중립·산업 전환 정책수립, 시민 참여 확대해야\" - 울산신문",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GeTJpd2piaml4d2FPMGlTY216QjN1TUtZbTBQTjZ1enNKLXp3Nk9tVDdQMUplbzZOOEx4bUI3XzRRVmZScU1wVldDNmF6RXdzb2dkcFpHTktvQkNmRWtwckR1Z3kzWjJLT0RQQ0hB0gFyQVVfeXFMUGhHa25yS0Q3MVE0NVBwYUxsbWttZFAwdlZDZnNiOExVZnBjc190a0t2RW1obzZjV05VOVVyeHRENExTd2R4Nnk0QXZtb1pOUjJDZkZnZDJDWlhtbXJVVnlNN3RQY3J4dGdYdnc4RmQ5YWZB?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T11:10:00",
+      "description": "\"탄소중립·산업 전환 정책수립, 시민 참여 확대해야\" 울산신문",
+      "summary": {
+        "phenomenon": "탄소중립 및 산업 전환 정책 수립 과정에서 시민 참여를 확대해야 한다는 의견이 제시되었습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "탄소중립",
+        "산업 전환",
+        "정책수립",
+        "시민 참여",
+        "참여 확대"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "54",
+      "title": "“생활 속 탄소중립 실천 빛났다” 경남도, 거제시·의령군 시군평가 1위 선정 - 누리일보",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DWHpMS1lfeXI1OE13MURqcl85c1lCcUNOSGo3OHI5bWszaE0yaXMtU1JtMUJpMHNRTFVBNjFSSTg5bFYxMkh3azhvemQza3lxblg0TFBoTXBOZW12?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T07:50:51",
+      "description": "“생활 속 탄소중립 실천 빛났다” 경남도, 거제시·의령군 시군평가 1위 선정 누리일보",
+      "summary": {
+        "phenomenon": "경상남도가 생활 속 탄소중립 실천 시군평가에서 거제시와 의령군을 1위로 선정했습니다.",
+        "cause": "생활 속 탄소중립 실천 성과를 바탕으로 평가되었으나, 구체적인 세부 원인은 기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "탄소중립",
+        "경남도",
+        "거제시",
+        "의령군",
+        "시군평가"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "55",
+      "title": "인천시, 올해 마지막 기후실천 주간 운영…시민 제안 2027년 탄소중립 사업에 반영 - 자치의정브리핑",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6d2I5TjVYV3RrN0xGcUx1dGpVMmFqMWlVenpKM2NMVnRiV3h4blpnRGxkbEJfY2hXNEM1TnIwQmhzU3BLSm41YkJnVkpwMGlSc1lsbWVQSERNbTMza3dR?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T15:23:39",
+      "description": "인천시, 올해 마지막 기후실천 주간 운영…시민 제안 2027년 탄소중립 사업에 반영 자치의정브리핑",
+      "summary": {
+        "phenomenon": "인천시가 올해 마지막 기후실천 주간을 운영합니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "수렴된 시민 제안은 2027년 탄소중립 사업에 반영될 예정입니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "인천시",
+        "기후실천 주간",
+        "탄소중립",
+        "시민 제안",
+        "정책 반영"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "56",
+      "title": "학생이 주도하는 탄소중립…실천 중심 환경교육 확산 - 에너지신문",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45QnRXa2ttYlgxNzBpUkNieEFDVmVGU2ZuakRfT0FualJmMC1rRG5UbzZTQ3RqYUg0cTB5MzZBMEE3Q0dDakw2RVFaUnNPQ3NoQmE3cndFakV5RUhZTTU0a1JtWjllTkNuZTBIczF2bTU?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T03:53:04",
+      "description": "학생이 주도하는 탄소중립…실천 중심 환경교육 확산 에너지신문",
+      "summary": {
+        "phenomenon": "학생이 주도하는 실천 중심의 탄소중립 환경교육이 확산되고 있습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "학생 주도",
+        "탄소중립",
+        "환경교육",
+        "실천 중심",
+        "확산"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "57",
+      "title": "전북교육청, 학교 현장 탄소중립 실천 성과 공유 - 전북금강일보",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE52czZiTWlTYS1vT0VCVkdYSTY2N1hnSW1jYWFoNHg0bHNkdnVQYk53QkpabUVnVmozejRLalh3d2U?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T07:14:00",
+      "description": "전북교육청, 학교 현장 탄소중립 실천 성과 공유 전북금강일보",
+      "summary": {
+        "phenomenon": "전북교육청이 학교 현장에서 이루어진 탄소중립 실천 성과를 공유했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "전북교육청",
+        "탄소중립",
+        "학교 현장",
+        "실천 성과",
+        "성과 공유"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "58",
+      "title": "인천시, 탄소중립 실천문화 정착을 위한‘인기날’주간 운영 - K채널",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hNVVjTlhKSU9OZXRNSk5mNGJoaDNwNWJoRlRseHdQOFJWVXV0RUdTaWJpNTlPQXNDVDk5VVcyVEdBMXMxemktM1ZCWi1YSUlNb2FVX1FhcFdUUzAwcVpkMERQZ3Y0aG9HSUE?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T08:16:11",
+      "description": "인천시, 탄소중립 실천문화 정착을 위한‘인기날’주간 운영 K채널",
+      "summary": {
+        "phenomenon": "인천시가 '인기날' 주간을 운영합니다.",
+        "cause": "탄소중립 실천문화 정착을 위해 추진되었으나, 구체적인 배경은 기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "인천시",
+        "탄소중립",
+        "실천문화",
+        "인기날",
+        "주간 운영"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "59",
+      "title": "해남군, 탄소중립·녹색성장 유공' 정부포상 대통령표창 - 아시아경제",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QODlRdHYwc2g2d00tNW4yeGNOV2N1OWhGdUgtdVppZTZ2NjBTM2plTDlvOTIzMmdkSkEwWTI5RVhEeHdVbTJpZGVqR1gwbVluc3hvMVQzYkVBWmx1QXJpRw?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T04:49:29",
+      "description": "해남군, 탄소중립·녹색성장 유공' 정부포상 대통령표창 아시아경제",
+      "summary": {
+        "phenomenon": "해남군이 탄소중립·녹색성장 유공 정부포상에서 대통령표창을 수상했습니다.",
+        "cause": "탄소중립 및 녹색성장에 기여한 공로로 포상되었으나, 구체적인 공적 내용은 기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "해남군",
+        "탄소중립",
+        "녹색성장",
+        "대통령표창",
+        "정부포상"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "60",
+      "title": "연수구 기후위기대응위원회 출범…탄소중립 실현 기반 강화 - 인천교육일보",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKNUxyUE0xN1pRWHFuWVZkaFMwTmgzZ0tyWjF4X01NakkzNklfREpzWlZPR25JZVlsMldiMmVuVGk3dUhGbUJwUl8xeXVuZEMzZ1MtT1gxM1JIMWF1VDNfTzIyLXNqWnMx?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T08:40:47",
+      "description": "연수구 기후위기대응위원회 출범…탄소중립 실현 기반 강화 인천교육일보",
+      "summary": {
+        "phenomenon": "연수구 기후위기대응위원회가 공식 출범했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "탄소중립 실현을 위한 기반이 강화될 것으로 기대됩니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "연수구",
+        "기후위기대응위원회",
+        "탄소중립",
+        "출범",
+        "기반 강화"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "61",
+      "title": "해남군, '2026년 탄소중립·녹색성장 유공' 정부포상 대통령표창 수상 - 데일리저널",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YYTN6aUpkYjlqTERsd3RJRXJpRHJaR3lTUjZ4aGRnLVhwTW9KZ0t0dVVMWHdhWUxZVWpwNjlJVXhXS0dnLXNWR2lZNEdWNmpQbWNubUstQzhyN0VlckVOaUZwdm5kQ3Z0QUE?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T07:36:00",
+      "description": "해남군, '2026년 탄소중립·녹색성장 유공' 정부포상 대통령표창 수상 데일리저널",
+      "summary": {
+        "phenomenon": "해남군이 '2026년 탄소중립·녹색성장 유공' 정부포상에서 대통령표창을 수상했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "해남군",
+        "탄소중립",
+        "녹색성장",
+        "대통령표창",
+        "정부포상"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "62",
+      "title": "전북자치도교육청, 탄소중립 중점학교 1년 결산…데이터 기반 에너지 절감 가속 - 전북도민일보",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12dE1iQU9abk45U2xGREdNVUU4UWVMNzItMGNRUlBBTjlGakJjN3RrNVJJX01xdFU2NmtCeFpXc3ozNkpoTElVVWZNSFg0bUd1VWdXRHZSMmI2TzJ1QzBPT1pkcFRpQVRxTEhN?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T06:17:00",
+      "description": "전북자치도교육청, 탄소중립 중점학교 1년 결산…데이터 기반 에너지 절감 가속 전북도민일보",
+      "summary": {
+        "phenomenon": "전북특별자치도교육청이 탄소중립 중점학교 운영 1년을 결산했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "데이터 기반의 에너지 절감이 가속화될 전망이다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "탄소중립",
+        "전북자치도교육청",
+        "중점학교",
+        "에너지 절감",
+        "데이터 기반"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "63",
+      "title": "고양시, 방송인 줄리안과 함께하는 탄소중립 토크콘서트 개최 - 더글로벌기빙뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zaGRIVW5WN2ExemYwRnBxTWc0TjhHWV83dG96d09ZZlJlSkFQZnRlcUtpTkh2QnR0bWhCcDUtQW0xVVJUQ1o3QWZVdjgxRmRXYlZoSg?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T07:38:00",
+      "description": "고양시, 방송인 줄리안과 함께하는 탄소중립 토크콘서트 개최 더글로벌기빙뉴스",
+      "summary": {
+        "phenomenon": "고양시에서 방송인 줄리안과 함께하는 탄소중립 토크콘서트가 개최된다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고양시",
+        "탄소중립",
+        "토크콘서트",
+        "줄리안",
+        "개최"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "64",
+      "title": "한미약품, 탄소중립 로드맵 실행 본격화…재생에너지 공급 개시 - 비즈트리뷴",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iUUZvVHpoOTFfTy0wajU1WmVaZzUwR1dUbm8tdTdnV2t6a1ZLWjlGc3dmaFl5cXppUmRGVDZnUExId1loOTlaYnpUaFhTeWtTMkw3ZzhJQ21wZDlnTUNJaWNOaTZERU52aGxmRVI5T3Q?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T13:49:12",
+      "description": "한미약품, 탄소중립 로드맵 실행 본격화…재생에너지 공급 개시 비즈트리뷴",
+      "summary": {
+        "phenomenon": "한미약품이 재생에너지 공급을 개시하며 탄소중립 로드맵 실행을 본격화했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "탄소중립",
+        "로드맵",
+        "재생에너지",
+        "공급 개시"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "65",
+      "title": "경남도 탄소중립 실천 평가서 거제·의령 1위···창원·거창·남해군도 우수 지자체 영예 - 더경남뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA3NE1wclZNRTZqeXMxanZ4TF9KMHFvYlJFY3YxUVZ1NEZnc18wZDNFeGhlUklVSERwTTdta1lhbE1mTGpOcUIzdFhVLXZkdnZVcXgzcQ?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T12:51:00",
+      "description": "경남도 탄소중립 실천 평가서 거제·의령 1위···창원·거창·남해군도 우수 지자체 영예 더경남뉴스",
+      "summary": {
+        "phenomenon": "경상남도의 탄소중립 실천 평가에서 거제시와 의령군이 1위를 차지했으며 창원시, 거창군, 남해군도 우수 지자체로 선정되었다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "탄소중립",
+        "경남도",
+        "실천 평가",
+        "우수 지자체",
+        "거제·의령"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "66",
+      "title": "인천 검단구, 분구 반영해 탄소중립 사업 목표 재검토 - 오늘경제",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB5ZS1QczZoeEgyV1B0YXYyMTJsdDNYNWhfNGt3ZHZDdC1LWFRNREhlVkhMUE9uSnlLTkh4cjZ6X0FuNjlqc05OYk03Ri1uSmxMZ0NtRFFOeDdzTkY0MFZsbVFSM3pBTk5PN3hqTDg3RjdIMUU?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T04:17:42",
+      "description": "인천 검단구, 분구 반영해 탄소중립 사업 목표 재검토 오늘경제",
+      "summary": {
+        "phenomenon": "인천 검단구가 분구 상황을 반영해 탄소중립 사업 목표를 재검토하기로 했다.",
+        "cause": "행정구역 분구가 반영되었기 때문이다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "인천",
+        "검단구",
+        "분구",
+        "탄소중립",
+        "목표 재검토"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "67",
+      "title": "해남군, 탄소중립·녹색성장 유공 대통령표창 수상 - 신아일보",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5VmI1YVVrVVQ5V2swOE53Y1NtRXFFcjBvVXJrU25yUk5kSDFGMDhZN3o3VkQzREZ4T2w2ckprNjhHSXA1QnZxbnBDdDN5Tzk5UjgtMHRIZGFvVEZTclRxWFRTcGVUeE5RRkxKZXlWUkk?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T04:19:46",
+      "description": "해남군, 탄소중립·녹색성장 유공 대통령표창 수상 신아일보",
+      "summary": {
+        "phenomenon": "해남군이 탄소중립·녹색성장 유공 대통령표창을 수상했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "해남군",
+        "탄소중립",
+        "녹색성장",
+        "대통령표창",
+        "수상"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "68",
+      "title": "해남군, '2026년 탄소중립·녹색성장 유공 대통령표창' 수상 - 뉴스워커",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qLUwyVWp2RWJJNk5RdTYyeGFvbkd2VzV3OEtORFpOOFM4WHpIZmk3c3RfQjc4YzVXR0R2c0tCVnRZWlJ6TWJsLTZ2Ml8xNTh1eEJrNi0xVkpwdk1TQ3V6ZF9BdVRIS094bUpQODN5NHXSAXRBVV95cUxQRlFHR1hqYzVjblB2eVdGckF3UTd6VkNIRHlab0M2ZlVFMmR5c3NZMGxHdGxQaDZZSHV3ZTEzMGlfeUU5aWJjUHdDajVkT3BteFEzUVZ0TWduc1JOWE5yYXBRbERtVUhOcUIxTzhwV1RWc2xMNg?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T07:56:13",
+      "description": "해남군, '2026년 탄소중립·녹색성장 유공 대통령표창' 수상 뉴스워커",
+      "summary": {
+        "phenomenon": "해남군이 '2026년 탄소중립·녹색성장 유공 대통령표창'을 수상했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "해남군",
+        "탄소중립",
+        "녹색성장",
+        "대통령표창",
+        "수상"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "69",
+      "title": "고양시, 23일 탄소중립 토크콘서트…방송인 줄리안 뜬다 - 뉴시스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83SVJRTHZXdzR5SGFfNVZzWVFIWVcwOUhjUnd5T0lwbllMTjhEYnAtdmRXOHo4SkZvTG1IQUZ1UnZ4NEhoc3R6ZFNiTEVMTmNSV1VQZkdHNnZxeDUtLTVwQtIBeEFVX3lxTFBTeDlzbkp5a3hicXkyNmZOb05UNW02S0lPTExzWVU4TVlFc09hWGdmSTUxOUJPbVhVQ3MybGlKQUFnU2hqMFJWRHlQblhXWTk3NUhxZ21hX1NxT2c5UkFQQTZSc0tPN2xfSHZrZjVPamE2b0FhQ2RCVQ?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T05:29:48",
+      "description": "고양시, 23일 탄소중립 토크콘서트…방송인 줄리안 뜬다 뉴시스",
+      "summary": {
+        "phenomenon": "고양시에서 오는 23일 방송인 줄리안이 참여하는 탄소중립 토크콘서트가 개최된다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "고양시",
+        "탄소중립",
+        "토크콘서트",
+        "방송인",
+        "줄리안"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "70",
+      "title": "고양시 탄소중립 토크콘서트… 생활 속 실천방안 공유 - 뉴스클레임",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MWnJjREFxU25ndjM5Zll0ZkF6VDhiX0k2Yi1ZY3Roc00xMi1rSlJoS01kUzE3Z2JZYlBTdWFtNUdSY0lVbHdSeVMybExVUVF1bFRZNlBEUVF5Z0JZVmpFZXlVXzNacUdwOUtqOUpMdFXSAXRBVV95cUxOVmdMX0szNFZQVW1ab3Q0R19xME1ZX3NpVHM1NjFrOUV3Y0RMMUc3SUtQSkJ2UWFRTGhYWXVQT0JSZG5aUTc3S0txMGpmUUQ4QS1vWl9JVnZ4dkh0ZzQySGp0LUpLbW1kMWJxeU9wTkROWWlLQg?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T08:06:46",
+      "description": "고양시 탄소중립 토크콘서트… 생활 속 실천방안 공유 뉴스클레임",
+      "summary": {
+        "phenomenon": "고양시에서 생활 속 실천방안을 공유하는 탄소중립 토크콘서트가 개최된다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고양시",
+        "탄소중립",
+        "토크콘서트",
+        "실천방안",
+        "생활 속 실천"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "71",
+      "title": "생활 속 탄소중립 실천 ‘비산업 온실가스 컨설팅’ 효과 - 삼다일보",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4RTY2Y0dMb3R0YTN0Zl9IZnRWcjdFeGJzc25RT1owNklVYUN1TXJCNENIUkN2NzI1ZU1wSU1BajdIUlo5c0dQcFZTem9Fdm1TWm4xa2ZFaXhteVRaMk9fVS1md3FvSTJyQUtRaw?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T06:16:29",
+      "description": "생활 속 탄소중립 실천 ‘비산업 온실가스 컨설팅’ 효과 삼다일보",
+      "summary": {
+        "phenomenon": "생활 속 탄소중립 실천을 위한 '비산업 온실가스 컨설팅'이 효과를 거두었다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "탄소중립",
+        "비산업",
+        "온실가스",
+        "컨설팅",
+        "실천"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "72",
+      "title": "식물성 식재료로 배우는 탄소중립… 인천환경공단, 장애인과 함께하는 비건 요리체험 - 복지투데이",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CZThNdzQzOGdUUUs2ZHJTY3BQYmtXUEI3U0piRXV2NnUwRC0zYkptQ2xRYUhvcHBxLU44akVpZU0waEJDX2tkc2x3Y1liSm4wNm45OC1PakRsNVo4OUVlMEltdEVFYXNJME9zSw?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T05:48:25",
+      "description": "식물성 식재료로 배우는 탄소중립… 인천환경공단, 장애인과 함께하는 비건 요리체험 복지투데이",
+      "summary": {
+        "phenomenon": "인천환경공단이 장애인과 함께 식물성 식재료로 탄소중립을 배우는 비건 요리체험 행사를 진행했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "탄소중립",
+        "식물성 식재료",
+        "비건 요리체험",
+        "인천환경공단",
+        "장애인"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "73",
+      "title": "한미약품, 탄소중립 로드맵 실행 본격화…재생에너지 공급 개시 - 오늘경제",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGOGQ1SjM3b2EwUDkyLVNydmRMSDJNUlZKXzBRbnRpajBqYnpMc3JTY1pkc05ncWpFcDNWTm9vRnpoNW10d2t5X3hubUlLWVczWGxwaG5nS0wwOUtPUERaS25TbFlGVVd2TzNFTm5VaE5YQnc?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T06:52:01",
+      "description": "한미약품, 탄소중립 로드맵 실행 본격화…재생에너지 공급 개시 오늘경제",
+      "summary": {
+        "phenomenon": "한미약품이 탄소중립 로드맵 실행을 본격화하며 재생에너지 공급을 개시했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "탄소중립",
+        "로드맵",
+        "재생에너지",
+        "에너지공급"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "74",
+      "title": "\"탄소중립 로드맵 본격 실행\"… 한미약품, 주력 생산기지 친환경 전력 전환 - 보건신문",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzZy1EVHFWTkw2dXpaT2dMT21BSVFDN3JIYnpRWEwtYVlUSkdmV2IzcTBZRFdUc1dYby1MVGRvR19zS1BURlNDdWgwdWVOcTI0Rm9WeWFXMFBEbjNLSnNNckxyRm8?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T07:29:17",
+      "description": "\"탄소중립 로드맵 본격 실행\"… 한미약품, 주력 생산기지 친환경 전력 전환 보건신문",
+      "summary": {
+        "phenomenon": "한미약품이 탄소중립 로드맵을 본격 실행하며 주력 생산기지의 전력을 친환경 전력으로 전환했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "탄소중립",
+        "한미약품",
+        "친환경 전력",
+        "로드맵",
+        "생산기지"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "75",
+      "title": "한미약품, 팔탄·평택제조센터 재생에너지 공급…2040 탄소중립 가속화 - 스마트경제",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oWkRCQ251NGx0bkZLNS1wajgwRkpVekJOSTZ5ZWVyU0ZkZE01bUZXUjAyZVNITlFTRlZ4bWVudmVCaVRVUm5YVVFKajFDcFM2ZFhCT0Q5dkYzYjZLLWRudVlDQS1HOEp5dllnMG1nal8?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T06:59:08",
+      "description": "한미약품, 팔탄·평택제조센터 재생에너지 공급…2040 탄소중립 가속화 스마트경제",
+      "summary": {
+        "phenomenon": "한미약품이 팔탄 및 평택제조센터에 재생에너지 공급을 시작했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "한미약품의 2040 탄소중립 달성이 가속화될 전망이다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "탄소중립",
+        "팔탄제조센터",
+        "평택제조센터"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "76",
+      "title": "한미약품, 팔탄·평택제조센터 재생에너지 공급 개시…탄소중립 로드맵 본격 가동 - 파이낸셜투데이",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBucGVzUHBQcXJ6aEJkOXdOUlpMOEt0SWhfQWdrVmhIaVhfbTRac3pZakMzNTE3V0xxSWx4VXNfT1Y3Wm5SX2Rhc184Zko1YlZiN05vOXJ0ZGVGYVluU21BYnBxc1VKT09mYVHSAW5BVV95cUxOSTVvdVFuQ2RHcFQweklWOWNfLTZ2OGlFLVlhVzdXVHkwaFQyQWJkSFRqa2U5dkNfeFpOazRsc3RzTEhjVlJFVjFUUDVicWRZNk1JdVh3N2RWU1JoMkp0YjVSeU1yTHdrUENKWVBjZw?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T07:00:01",
+      "description": "한미약품, 팔탄·평택제조센터 재생에너지 공급 개시…탄소중립 로드맵 본격 가동 파이낸셜투데이",
+      "summary": {
+        "phenomenon": "한미약품이 팔탄 및 평택제조센터에 재생에너지 공급을 개시하고 탄소중립 로드맵을 가동했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "탄소중립",
+        "제조센터",
+        "로드맵"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "77",
+      "title": "전북교육청, 학교 현장 탄소중립 실천 성과 공유 - 투데이안",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5WYy1aRFR3ME5vMlVHOEh6NzVRSFBEdWNXMTFnR3o5NHo2NU5qUzdNQ05mYklXczVaX0VGMzBmNThOVnB6SXpJSmd3ZTNCTGVmU0VvMjd0d2xSZGdTTm9TZzB0WHBOVzZP?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T01:40:16",
+      "description": "전북교육청, 학교 현장 탄소중립 실천 성과 공유 투데이안",
+      "summary": {
+        "phenomenon": "전북교육청이 학교 현장에서 이루어진 탄소중립 실천 성과를 공유했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "전북교육청",
+        "탄소중립",
+        "학교 현장",
+        "실천",
+        "성과 공유"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "78",
+      "title": "인천 검단구, 지역 여건 반영...내년 탄소중립 사업 목표 재정비 - 경인매일",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xdUliTFBWMGJRMU9qcEZKaVJzVkZqLWdtNWY1MlRBbEdEdnFNUDJDYmVIVmRFTG9mTG15aU5KMU8waDBFMVlTaUh6Rk5Bd1RQNEpiM0xBVlVxd0ZRLU5qenptTTZBWjcz?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T03:10:11",
+      "description": "인천 검단구, 지역 여건 반영...내년 탄소중립 사업 목표 재정비 경인매일",
+      "summary": {
+        "phenomenon": "인천 검단구가 지역 여건을 반영하여 내년도 탄소중립 사업 목표를 재정비했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "인천 검단구",
+        "탄소중립",
+        "사업 목표",
+        "지역 여건",
+        "재정비"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "79",
+      "title": "거제시, ‘탄소중립 생활 실천운동 우수기관’ 선정 - 뉴스프리존",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HZG42emxSUXRGNVBBWEVMX093MkRpNG44VWUxSGMxQzRseGh2eGF5QTZNSDRPMThyNGl3UTRveGVnNmdBdUpQT1d0dEIzRmFFZ29sNVRmamZKanhlX3hwMUtmZWFXdTBVNlY5cWNQTWtSYTjSAXdBVV95cUxPNzdNbDhWYjdmZm5YSF9VWmtCbldMMlJPNE56UEhMNzBEdnFfT0drWG9Vckl0V2JDalBpaDY4M0xnNjJUT2gwNzh4VkpzRDNiVzMtc0kzTXh5T29PLVVuUk1MRGYzdmZWalNaQTZIRGtRMzhqN3VaNA?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T08:03:35",
+      "description": "거제시, ‘탄소중립 생활 실천운동 우수기관’ 선정 뉴스프리존",
+      "summary": {
+        "phenomenon": "거제시가 '탄소중립 생활 실천운동 우수기관'으로 선정되었다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "거제시",
+        "탄소중립",
+        "생활실천",
+        "우수기관",
+        "환경정책"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "80",
+      "title": "해남군, 탄소중립·녹색성장 선도도시로 대통령표창 수상 - 웹이코노미",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1teV9ONFIxRGNsMHY4bVctTHJ3Q2lhUUxpSFBGTE1GaWJMS3M3SmRrMk1ZS0NLeGdpTnBHTkZsaS1HbDdvai1oMk16ejFBR1M4a1U1d3ZiUHN5MGpVdXExRExWVG5RVXp4dDRkNS1HTlB4dw?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T09:59:52",
+      "description": "해남군, 탄소중립·녹색성장 선도도시로 대통령표창 수상 웹이코노미",
+      "summary": {
+        "phenomenon": "해남군이 탄소중립 및 녹색성장 선도도시로 인정받아 대통령표창을 수상했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "해남군",
+        "탄소중립",
+        "녹색성장",
+        "대통령표창",
+        "선도도시"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "81",
+      "title": "인천 연수구, 탄소중립 기본계획 이행실적 점검…기후대응위 첫 회의 - NSP통신",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKX0R4MDN3dm1ibjVkVXNkeHRvQVhpUTJXNWs5Zmx1R0ZIOERlak8xLVk0TVQ1bk5vMmxIMVdPQWIxcG40MXhNMVpkUUNPenhYSU9ZZ19SR0NsNWNmdHpwaw?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T07:51:11",
+      "description": "인천 연수구, 탄소중립 기본계획 이행실적 점검…기후대응위 첫 회의 NSP통신",
+      "summary": {
+        "phenomenon": "인천 연수구에서 기후대응위원회의 첫 회의가 열려 탄소중립 기본계획의 이행실적을 점검했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "인천 연수구",
+        "탄소중립",
+        "기본계획",
+        "이행실적",
+        "기후대응위원회"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "82",
+      "title": "고양시, ‘탄소중립 토크콘서트’ 23일 개최…방송인 줄리안 퀸타르트 초청 - 쿠키뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ZZWs1eFhJRzFuaUpLOHhTNlI1VldtZk9odnJiODItOThSZ21SRFcyWWExXzNpVk5JdXVZMDc0WUx3T09JUVlLc0dvU3VZcG5md1g4S0Y3M3FqTDRqdUtEUVhvRQ?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T05:58:30",
+      "description": "고양시, ‘탄소중립 토크콘서트’ 23일 개최…방송인 줄리안 퀸타르트 초청 쿠키뉴스",
+      "summary": {
+        "phenomenon": "고양시가 23일 방송인 줄리안 퀸타르트를 초청하여 '탄소중립 토크콘서트'를 개최한다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "고양시",
+        "탄소중립",
+        "토크콘서트",
+        "줄리안 퀸타르트",
+        "개최"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "83",
+      "title": "고양시, 줄리안과 탄소중립 해법 찾는다… 시민 참여형 토크콘서트 개최 - 뉴스프리존",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1XQzZCRVV1YXhBa2JENWtmVjNyclZaOG1LUkVSSWM1M29DdElFT01oZk5ZRXlNOVUzTTIxQ1RzU3NDVjdNVW50UmVWdXEtUTdSRGtUSC1OeW5oTUdtaFdldXBDYUh1VWRXSnNvcnk0eEdZQ1XSAXdBVV95cUxPR19zeFRYTUtHUnZKZWlWQjNPZks0bWdlYjU5ZGozaUFKNDFIRVpzSGlzTUVXRjQ3LTdzOFY0TXhEUUNqOFk4LVZQX3pxT19vNkNHaHJwanBobUtteUJ4T1BWNUsxZDlKNjRFdVBUSlRQbE9uVUZTRQ?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T02:00:47",
+      "description": "고양시, 줄리안과 탄소중립 해법 찾는다… 시민 참여형 토크콘서트 개최 뉴스프리존",
+      "summary": {
+        "phenomenon": "고양시가 방송인 줄리안과 함께 시민 참여형 탄소중립 토크콘서트를 개최한다.",
+        "cause": "시민과 함께 탄소중립 해법을 모색하기 위해 마련되었다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고양시",
+        "줄리안",
+        "탄소중립",
+        "시민 참여",
+        "토크콘서트"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "84",
+      "title": "인천시, 12월 ‘인기날’ 기후행동 실천 행사…2045 탄소중립 시민 참여 확대 - 여성종합뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XbnBEQ0s5YkthcXI1bXJqTl80OEJuRzZpZ29sbFhpSUxjbFFqZGZJOTVKY2tIRF9HdFpiOFYwbzZxNXdiSDlYOWZKQTJjTDJ4U2FFa21fUmJ5STd3dnByZ19VT0o4Wl8xSTdj?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T07:27:30",
+      "description": "인천시, 12월 ‘인기날’ 기후행동 실천 행사…2045 탄소중립 시민 참여 확대 여성종합뉴스",
+      "summary": {
+        "phenomenon": "인천시가 12월에 '인기날' 기후행동 실천 행사를 진행한다.",
+        "cause": "2045 탄소중립을 위한 시민 참여를 확대하기 위해 추진되었다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "인천시",
+        "기후행동",
+        "탄소중립",
+        "시민 참여",
+        "인기날"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "85",
+      "title": "생활 속 탄소중립 실천, 거제시·의령군 시군평가 1위 - 웹이코노미",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLX3BWa1o4RWtDbFlya2FzcEwyTkI2bFRPZEdpTVlWTHUyLXZxSVpsTlRJRXpFUGZxcXFTVVQ5UXBkclcwWjktZ1ZSZzJ0RUJMM3U2NkZvNmhxQzF4OEE3aEVhTVhTMXdPUnplQm9rRGtuZw?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T12:36:26",
+      "description": "생활 속 탄소중립 실천, 거제시·의령군 시군평가 1위 웹이코노미",
+      "summary": {
+        "phenomenon": "생활 속 탄소중립 실천 부문 시군평가에서 거제시와 의령군이 1위를 차지했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "탄소중립",
+        "생활 속 실천",
+        "거제시",
+        "의령군",
+        "시군평가"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "86",
+      "title": "한미약품, 평택·팔탄제조센터 재생에너지 도입…탄소중립 로드맵 실행 - 한국면세뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yVnJybVMyWkkzLUVWNlJLdUpEbVl0V0JDT1BUT3gta0pWYkttWGFGNlNJV0liU1g4cVA0YXlLRHV4eGlzaVpXY3NYYjd6bUtSVDhqdk9nUHdJcFlXZWRUSlBzbEZtN0xTX3c?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T08:21:46",
+      "description": "한미약품, 평택·팔탄제조센터 재생에너지 도입…탄소중립 로드맵 실행 한국면세뉴스",
+      "summary": {
+        "phenomenon": "한미약품이 평택 및 팔탄제조센터에 재생에너지를 도입했다.",
+        "cause": "탄소중립 로드맵을 실행하기 위한 조치이다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "탄소중립",
+        "제조센터",
+        "로드맵"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "87",
+      "title": "인천 검단구, 기후위기·탄소중립 대응 TF 회의…2027년 사업 목표 조정 논의 - 여성종합뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RRWJOSzNTNGo3T0NOOXVXRXFFYTU5LWhPVXdKMWUzUFB1Nl80VHNmQTZLRGRrSE1JdHBwdVQ5czFIWVpjZ0ZYc001TVlFRHJDX2QzUXRUdlh4SVdLNE1hdXBJWHZiTzJ2ZTVn?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T04:13:46",
+      "description": "인천 검단구, 기후위기·탄소중립 대응 TF 회의…2027년 사업 목표 조정 논의 여성종합뉴스",
+      "summary": {
+        "phenomenon": "인천 검단구에서 기후위기 및 탄소중립 대응 TF 회의가 열려 2027년 사업 목표 조정을 논의했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "검단구",
+        "기후위기",
+        "탄소중립",
+        "TF 회의",
+        "목표 조정"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "88",
+      "title": "해남군, 탄소중립 정책 성과 인정받아 대통령표창 수상 - 한국뉴스코리아",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qdlUwZ3JNUjNXVDIzY3VnUHFBNUxzX2JUbWdtWkZhZ1F2cDRqaEMzUWlWLU9OWUJDZWxVcE1nWm0zcUhpSEdVUFUxVFgzcjI4S2p1NVhyQm5ablBMVkl1V3NoU0ZHUQ?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T07:54:41",
+      "description": "해남군, 탄소중립 정책 성과 인정받아 대통령표창 수상 한국뉴스코리아",
+      "summary": {
+        "phenomenon": "해남군이 탄소중립 정책 성과를 인정받아 대통령표창을 수상했다.",
+        "cause": "해남군이 추진한 탄소중립 정책의 성과가 인정되었기 때문이다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "해남군",
+        "탄소중립",
+        "정책 성과",
+        "대통령표창",
+        "수상"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "89",
+      "title": "[15일 인천 검단구] 기후위기·탄소중립 대응 TF 회의 개최 등 - 아시아타임즈",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9TbDY4MTh4aGdyZVBqbDRPblVXcEFxYl9NMVlidERqbGFmOUFIN3Q4NUwwZjd5cnhhNXlmMnF2RXJkR3dXRnlJeE80d0RKeW5GcnBVOVFCbzdHcnYyZkE?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T04:17:00",
+      "description": "[15일 인천 검단구] 기후위기·탄소중립 대응 TF 회의 개최 등 아시아타임즈",
+      "summary": {
+        "phenomenon": "15일 인천 검단구에서 기후위기 및 탄소중립 대응 TF 회의가 개최되었다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "인천 검단구",
+        "기후위기",
+        "탄소중립",
+        "TF 회의",
+        "대응"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "90",
+      "title": "고양특례시, 시민과 함께 기후위기 해법 찾는다···23일 탄소중립 토크콘서트 개최 - 경인매일",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4eE9ZU21OdnMxZUg2NWpxUUVtSlRMRXhCVm9sX3d6ZXVpMUxJQURDUks3VWo3RDdpZ1U3TEF1MnFJTFVHNUlSYkwtb2dRZW50REdSRHJXYkswYXU1Mm1oYTRiWGJNTmpr?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T05:23:48",
+      "description": "고양특례시, 시민과 함께 기후위기 해법 찾는다···23일 탄소중립 토크콘서트 개최 경인매일",
+      "summary": {
+        "phenomenon": "고양특례시가 오는 23일 탄소중립 토크콘서트를 개최한다.",
+        "cause": "시민과 함께 기후위기 해법을 찾기 위해 개최된다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "고양특례시",
+        "탄소중립",
+        "기후위기",
+        "토크콘서트",
+        "시민"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "91",
+      "title": "연수구 기후위기대응위원회 출범…탄소중립 실현 기반 강화 - 웹이코노미",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9La2ZLTGZZLWwweE1VVXFDeEMxX2hqZlJVenJhazhadHBaSDBtTnVvQ3l6NXJDRDZEYzNJR1Z4bk9vazNveFNwSG5qbllCN0ltVG9GeUxsdEg1R05jWlAxeU53cG5iMUl0M1VCRjM0N3hqQQ?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T06:13:32",
+      "description": "연수구 기후위기대응위원회 출범…탄소중립 실현 기반 강화 웹이코노미",
+      "summary": {
+        "phenomenon": "연수구에서 기후위기대응위원회가 공식 출범했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "탄소중립 실현을 위한 기반이 강화될 것으로 기대됩니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "연수구",
+        "기후위기대응위원회",
+        "탄소중립",
+        "출범",
+        "기반 강화"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "92",
+      "title": "검단구, 기후위기·탄소중립 대응 TF 회의 개최 - 웹이코노미",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zQk8yaHd4UC1yYkQzMjhXWjZ3a1lHZnRERUpCRU5Gc0J0YkdQcXdzcGxjUnNJemFIc1I0Smc4X3FjQzJqNXQtNGRXalFYbnJvdTdMVk02SXY3UUhZbEhIV2FtN2g4ZUVIUFBnV3lKWHNEdw?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T06:18:39",
+      "description": "검단구, 기후위기·탄소중립 대응 TF 회의 개최 웹이코노미",
+      "summary": {
+        "phenomenon": "검단구에서 기후위기 및 탄소중립 대응을 위한 TF 회의가 개최되었습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "검단구",
+        "기후위기",
+        "탄소중립",
+        "TF 회의",
+        "대응"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "93",
+      "title": "연수구 기후위기대응위원회 출범…탄소중립 실현 기반 강화 - 세정포커스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zTWFRSDYya01XR240Z2h5SEpSb1JfS0t3c2hfVFp6TnhEX09XZndZYUJidENJWFljUmMtMnhBZ19ucXAta3hZX3VkOEduV3dDdG16Qi0wQXNiRnc5dlhlamZHX3o1SWdYaDRYREFn?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T04:19:10",
+      "description": "연수구 기후위기대응위원회 출범…탄소중립 실현 기반 강화 세정포커스",
+      "summary": {
+        "phenomenon": "연수구에서 기후위기대응위원회가 출범했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "탄소중립 실현을 위한 기반이 한층 강화될 전망입니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "연수구",
+        "기후위기대응위원회",
+        "탄소중립",
+        "출범",
+        "기반 강화"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "94",
+      "title": "고양시, 시민과 함께하는 탄소중립 토크콘서트 개최 - 세정포커스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Ld1hZMjNHZXFhYndpQkNJSDRQUGMtNWh2N3VRV3hWNWs2LTBOQUR4Y2M0eFlDRUFvYVdQaUdYVkFnVE82S255TnN5SXBWbXJiNUtLOXFiYnI4bGNrLWk2cXNkUS1ycnJNSTFmdDFR?oc=5",
+      "source": "google_carbon_ko",
+      "published_at": "2026-12-15T04:13:19",
+      "description": "고양시, 시민과 함께하는 탄소중립 토크콘서트 개최 세정포커스",
+      "summary": {
+        "phenomenon": "고양시에서 시민과 함께하는 탄소중립 토크콘서트가 개최되었습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "고양시",
+        "탄소중립",
+        "토크콘서트",
+        "시민",
+        "개최"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "95",
+      "title": "한미약품, 평택·팔탄공장 재생에너지 공급 시작…2040 RE100 속도 - 뉴스1",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB2di0zYlFIejlHd05PZThYS05wZFlwcS1kdDJyQk5XMEZtaDRCLU5CZE4yVTV5cWpnRnVhN1F6S1p2dXlPMERobjRONTJMa3FvZnY4TzJpeVFPdmJsZ3pheA?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T01:48:30",
+      "description": "한미약품, 평택·팔탄공장 재생에너지 공급 시작…2040 RE100 속도 뉴스1",
+      "summary": {
+        "phenomenon": "한미약품이 평택 및 팔탄공장에 재생에너지 공급을 시작했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "한미약품의 '2040 RE100' 목표 달성에 속도가 붙을 전망입니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "RE100",
+        "평택공장",
+        "팔탄공장"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "96",
+      "title": "LS전선, 재생에너지 늘리고 전력 간접배출량 19% 감축 - 이투뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XZ0JPb3RKMFQ2ak9Qci1nVUdkVnhuaktuSXo1dVdzWEJ2d2ZqY1dZUTNzTGh2NmpRQ0llcFpEb3FGWmhaYXBkRnAtZTFDZm9hWGpLam1VVm9JT1pSV2w4QkRUQ29vUVnSAWtBVV95cUxQMktXMkxGTGs3X282emJjTXRvcWk2dVA2djFLcHE5MWozTFZXTUVvUDlZUlM4bFE2R3FEU1h1aVVCZFJsV05qLVhnQTBqbkN4bzQwbUFYSTRtTWxjeGMwekFtZDB5MXVDamZNUQ?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T09:13:57",
+      "description": "LS전선, 재생에너지 늘리고 전력 간접배출량 19% 감축 이투뉴스",
+      "summary": {
+        "phenomenon": "LS전선이 전력 간접배출량을 19% 감축했습니다.",
+        "cause": "재생에너지 사용 확대를 통해 배출량을 감축했습니다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "LS전선",
+        "재생에너지",
+        "간접배출량",
+        "전력",
+        "배출량감축"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "97",
+      "title": "한미약품, 평택·팔탄제조센터 재생에너지 공급 개시 - 일간투데이",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiblFMNjV4dDNKcEpGb3VLcXBsX21zdnAweU1DTm15cE1oRGh2Ni1LTjJ6TjFLM0FyTU1PcnV0TTVIa2Nqak1wOUl0YzBSQUd0T2t3WmpENVEweUF0dHE0VEd4dndHZ2w3RjFF?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T05:17:54",
+      "description": "한미약품, 평택·팔탄제조센터 재생에너지 공급 개시 일간투데이",
+      "summary": {
+        "phenomenon": "한미약품이 평택 및 팔탄제조센터에 재생에너지 공급을 개시했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "평택제조센터",
+        "팔탄제조센터",
+        "공급 개시"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "98",
+      "title": "[제약브리핑] 한미약품, 평택·팔탄제조센터 재생에너지 공급 외 - 서울파이낸스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OQVN4NG1FVENGTnNPWEtCWnZsR1pUZHdNWHUxbGxRMXd6MkQxblB4QnBrdnNOOG9GRWhMLU82dGRVOW8zdVZ1dGFoRFZNSVM4WmVXbWRzeGJBeXdCWDhmWFFxNS1TQTF2dmc?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T02:05:32",
+      "description": "[제약브리핑] 한미약품, 평택·팔탄제조센터 재생에너지 공급 외 서울파이낸스",
+      "summary": {
+        "phenomenon": "한미약품이 평택과 팔탄제조센터에 재생에너지 공급을 개시했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "평택제조센터",
+        "팔탄제조센터",
+        "친환경"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "99",
+      "title": "한미약품, 탄소중립 로드맵 실행 본격화…재생에너지 공급 개시 - 오피니언뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10ekJVdTBuSHBIbTB2TkNJdmd3cDNRLUhtS2lFVWppOElGVjVsLXV5R25xZlV6blBkeHgyNHVKczZwVmF4aElmcEtEZnVtTnlEcXl1SUJhZC02d2tiUHdzSVp6aUdlajV0b1dDajVIQlY?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T04:52:38",
+      "description": "한미약품, 탄소중립 로드맵 실행 본격화…재생에너지 공급 개시 오피니언뉴스",
+      "summary": {
+        "phenomenon": "한미약품이 재생에너지 공급을 개시했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "한미약품의 탄소중립 로드맵 실행이 본격화될 전망입니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "탄소중립",
+        "로드맵",
+        "재생에너지",
+        "에너지공급"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "100",
+      "title": "한미약품, 평택·팔탄 제조센터에 재생에너지 공급 시작 - 데일리팝",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kLU9FektxaDNzU2pWNTZZWWhSRlRDYTU3VWoydHhuZ2ZKd2NVbWdLdkJjYlJZOXl2Y28tSkZYVjA0c2lHeHZOSTlCNF9mcG4xRDBfYTF5UkxCNUYySFlCZDNXbm05RGRK?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T08:23:00",
+      "description": "한미약품, 평택·팔탄 제조센터에 재생에너지 공급 시작 데일리팝",
+      "summary": {
+        "phenomenon": "한미약품이 평택 및 팔탄 제조센터에 재생에너지 공급을 시작했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "제조센터",
+        "평택",
+        "팔탄"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "101",
+      "title": "한미약품, 평택·팔탄제조센터 재생에너지 공급 시작 - 뉴스투데이",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDNEJacld5blpwdTJRNVZxdVNObTVJakpheDN1QllEWDlPSU5hRnNBUThMeFdudmJuMDFGTWYwOHhnanpST2M0MzRTSGlFQzBwR2ItbzUyaEc0WWI1OGc?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T08:01:00",
+      "description": "한미약품, 평택·팔탄제조센터 재생에너지 공급 시작 뉴스투데이",
+      "summary": {
+        "phenomenon": "한미약품이 평택 및 팔탄제조센터에 재생에너지 공급을 시작했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "평택제조센터",
+        "팔탄제조센터",
+        "에너지 공급"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "102",
+      "title": "한미약품, 평택·팔탄 제조센터 재생에너지 공급 시작 - 메디포뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tNE1hdGhPb1R0OXJzaUdjcjFUMWF3aXRXWERDMGpZaXQtNnhSTU5yeU0tS2VZWURxQ090YW1rdjVuOS1TbGh2Q2FxT0xHR2JidXpVS2pMbXpSaU1DUjUwRTZmWlU?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T14:46:46",
+      "description": "한미약품, 평택·팔탄 제조센터 재생에너지 공급 시작 메디포뉴스",
+      "summary": {
+        "phenomenon": "한미약품이 평택 및 팔탄 제조센터에 재생에너지 공급을 시작했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "제조센터",
+        "평택",
+        "팔탄"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "103",
+      "title": "한미약품, 평택·팔탄제조센터에 재생에너지 도입 개시 - 더나은미래",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBucnB4NG9wVDVaTmgzanJCX3ZJLXlhOTExcVpGb2tJRjZrTGFTWGRjZTdUMXExd0M5azkzTUlpdkNzd0I0elJmTzVUWWdHc3NXTUE?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T06:15:00",
+      "description": "한미약품, 평택·팔탄제조센터에 재생에너지 도입 개시 더나은미래",
+      "summary": {
+        "phenomenon": "한미약품이 평택 및 팔탄제조센터에 재생에너지 도입을 개시했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "평택",
+        "팔탄",
+        "제조센터"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "104",
+      "title": "한미약품, 팔탄ㆍ평택제조센터에 재생에너지 공급 시작 外 - 의약뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50ZHNmb2hsbWJtNUZ1enQ3U04xQWdXNW8zYmlfdmxWR2JpeHVMNldYOV9DNmFRSWJsemRrQjhwSUJyMEJ5Q1diQUZJTVptVy1IR2VpLUxUeXA1eDVxS1h1MExzSEd2NTQ?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T12:02:14",
+      "description": "한미약품, 팔탄ㆍ평택제조센터에 재생에너지 공급 시작 外 의약뉴스",
+      "summary": {
+        "phenomenon": "한미약품이 팔탄 및 평택제조센터에 재생에너지 공급을 시작했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "팔탄제조센터",
+        "평택제조센터",
+        "에너지공급"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "105",
+      "title": "한미약품, 제조센터에 재생에너지 공급 시작…\"2040년까지 탄소중립\" - 연합인포맥스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95a2VUVnNjOG5xT1E4Vk5NZUlmeG1wWU5TcTQzTk8ybEVLS2szSGQtT1FBNTN3TzNwWFg2NXZZczBhbkJvWXB3RkVnZ1VpQ0xqSmNnRFE4TzBOT1ZOeG1KZEFtenRJcmZuZ0F6TENBeWs?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T02:27:55",
+      "description": "한미약품, 제조센터에 재생에너지 공급 시작…\"2040년까지 탄소중립\" 연합인포맥스",
+      "summary": {
+        "phenomenon": "한미약품이 제조센터에 재생에너지 공급을 시작했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "2040년까지 탄소중립을 달성할 계획입니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "탄소중립",
+        "제조센터",
+        "에너지공급"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "106",
+      "title": "한미약품, 팔탄·평택공장 재생에너지 도입…2040년 RE100 목표 - 서울경제TV",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4dVRkb3FvSTRiNDllUVhZd09renZIcm1LSUludDJtMEQxNDhoNmxWNDJQa2lHMlhzeC1XWV96alBzWVpYbEMwQlFOZDVrWHlvVUI3dlFYNUVDcWJpclpyRjR3bjg?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T06:50:59",
+      "description": "한미약품, 팔탄·평택공장 재생에너지 도입…2040년 RE100 목표 서울경제TV",
+      "summary": {
+        "phenomenon": "한미약품이 팔탄 및 평택공장에 재생에너지를 도입했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "2040년 RE100 달성을 목표로 하고 있습니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "RE100",
+        "팔탄공장",
+        "평택공장"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "107",
+      "title": "국내 데이터센터 5개사 온실가스 배출량 24.7% 증가…재생에너지 사용은 ‘1%대’ - 경향신문",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SYnVXbGxxTUFUS3pDb3I3b0FZX0xQSzBUd1VKNERWcHNtWE15Nm9udDM1UUFmbTZwblQ4NGxaMl9CY0FBaDRkUnJURFpxYU1GTG4tVG9PNHRNZ9IBX0FVX3lxTFBFYzAwUTZVdzJfajNicDVodFV3cUN3VjlHci1kZl9sWVJvTjZmdk80ZUpJeUxwMTFrSy1JVXZKaDI5MDBFWmw4ay1JZHBrUVNwb3hJd2JxRlhLQm1xb2lF?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T07:12:00",
+      "description": "국내 데이터센터 5개사 온실가스 배출량 24.7% 증가…재생에너지 사용은 ‘1%대’ 경향신문",
+      "summary": {
+        "phenomenon": "국내 데이터센터 5개사의 온실가스 배출량이 24.7% 증가한 반면, 재생에너지 사용 비중은 1%대에 불과한 것으로 나타났습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "데이터센터",
+        "온실가스",
+        "배출량",
+        "재생에너지",
+        "탄소배출"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "108",
+      "title": "정부, 태양광·풍력 주력 전원 확대… 2035년 재생에너지 비중 30% 이상 - 인더스트리뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YUXVlVndVaXZndDdsam1VOFJzN0FZbm55U2ttV3Z6blpfNjlxb0hYNFYzQkE0VGp4Y0hNUzZEekdfd2hpQk12VjlmdDFsZC1pNmhXbnVOWDh4bDdwbjNOYU96ajN2M2tLVTQzU2ZqMWphdw?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T07:50:50",
+      "description": "정부, 태양광·풍력 주력 전원 확대… 2035년 재생에너지 비중 30% 이상 인더스트리뉴스",
+      "summary": {
+        "phenomenon": "정부가 태양광과 풍력을 주력 전원으로 확대하기로 결정했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "2035년까지 재생에너지 비중을 30% 이상으로 확대할 전망입니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "태양광",
+        "풍력",
+        "재생에너지",
+        "주력 전원",
+        "2035년"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "109",
+      "title": "한미약품, 평택·팔탄제조센터 재생에너지 공급 개시 - 이코노미스트",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5nM0t1VEg3cnVGNzl6d0M5MGc2VlpkLTJyQ18xaC02dDdyLWlkTkpqeU9zWjd2RTl5Z3lUczA5TUlyQ2ZOWVNsM0xtZ3dnMnI3LXI2Z0laOGg1WVJYWjZrVkJB?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T08:51:00",
+      "description": "한미약품, 평택·팔탄제조센터 재생에너지 공급 개시 이코노미스트",
+      "summary": {
+        "phenomenon": "한미약품이 평택 및 팔탄제조센터에 재생에너지 공급을 개시했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "공급 개시",
+        "평택제조센터",
+        "팔탄제조센터"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "110",
+      "title": "DC 5개사 배출량 25% 증가했는데…재생에너지는 ‘제자리’ - 뉴스;트리",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5UdHlYci13eDdHd0FXbUpLcmZnV2xmc1IzMVVub0E0WDZmUm41dE95WUVUXzFMOWpfV3c2MlYyQXNEcjVsNFZ4OGhJdU8yQlV2WjFsNy1ZU2RIRzZUSnBITWNR?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T02:08:23",
+      "description": "DC 5개사 배출량 25% 증가했는데…재생에너지는 ‘제자리’ 뉴스;트리",
+      "summary": {
+        "phenomenon": "데이터센터(DC) 5개사의 배출량이 25% 증가했으나 재생에너지 사용은 제자리에 머물렀습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "데이터센터",
+        "온실가스 배출량",
+        "재생에너지",
+        "탄소배출",
+        "기후위기"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "111",
+      "title": "한미약품, 평택·팔탄공장 재생에너지 전환…2040 RE100 추진 본격화 - 매일일보",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oQklHdDhLVnF5dVJkQXFqeHdlSEV5aWFlS21zOW5tckxwclAwTHFYSDFVYkJXbkZjek9nQVFNdERqNFAya3Rfcm11bXh1bWVXR2toNE5Jc2lQcVBrdmRKM3k0N0M?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T01:52:46",
+      "description": "한미약품, 평택·팔탄공장 재생에너지 전환…2040 RE100 추진 본격화 매일일보",
+      "summary": {
+        "phenomenon": "한미약품이 평택 및 팔탄 공장의 재생에너지 전환을 진행하며 2040 RE100 추진을 본격화했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "한미약품은 2040년까지 RE100 달성을 추진할 계획입니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "RE100",
+        "평택공장",
+        "팔탄공장"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "112",
+      "title": "한미약품, 재생에너지 공급 개시…2040 RE100 추진 본격화 - 한국식품의약신문",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45MnVjU3lERE1IYzlpbDVaY3lKbkNfZHV3bXFsTHpESXl2QVR0UkstbUtHcXdfZXEycVd2eGNzcnRSUEhGNEtuTnpzRVFfc0xjWFBZU0lKRGRwaWY0WDZiNi1WQ1psQkE?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T08:10:05",
+      "description": "한미약품, 재생에너지 공급 개시…2040 RE100 추진 본격화 한국식품의약신문",
+      "summary": {
+        "phenomenon": "한미약품이 사업장에 재생에너지 공급을 개시했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "2040년 RE100 추진이 본격화될 전망입니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "RE100",
+        "2040",
+        "공급 개시"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "113",
+      "title": "한미약품, 평택·팔탄 제조센터 재생에너지 공급…2040년 RE100 추진 - 파이낸셜신문",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9RNl90SC0tQkdzSzJYZ2RCNjc2Ql9kVGQxbUZkTTBidTF5blo3SXRiM3E0MkQ5cWw3aWtGZTJuMHpvQUcwZm12X3Q2eDBod1N0OTBsMnotQk1ldllGNzZFWTNSRGFYWGZoTHlv?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T07:49:17",
+      "description": "한미약품, 평택·팔탄 제조센터 재생에너지 공급…2040년 RE100 추진 파이낸셜신문",
+      "summary": {
+        "phenomenon": "한미약품이 평택 및 팔탄 제조센터에 재생에너지 공급을 시작했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "한미약품은 2040년까지 RE100 달성을 추진할 예정입니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "RE100",
+        "제조센터",
+        "팔탄"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "114",
+      "title": "제약공장 전력도 재생에너지로 … 한미약품, 2028년 평택공장 70% 전환 추진 - 뉴데일리 경제",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41ZFRiOHg0WnVQVFBFQ3l4ZWV3RWRvbml0bl9VTzlCR1IwNFMzd3VLQ3RLdm16d3hYSWdRTFN4bjFGbzhrMURCMGcwZ2NBRTM3QUR4WUtlemp1RURSeUNHeFFXajB0WWpDUWhmbmdPVTUyaXhfdV80bjlLQdIBgAFBVV95cUxQcGF3WV9oOExFelhGRkNnSlFEUlpXYmtILVo0VElzZ0NkNTFwbmQwd3Vsa1ZOUGdBYVFMbTFiUnNhVGxCNEtHTmcyMmM3am5nUmtnOWtpaDlvUnNNM3BRUFA3SXdvQXF4ZktJZTFuRDhPLTNINTVHSmhaYjhwcnIzUA?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T07:05:45",
+      "description": "제약공장 전력도 재생에너지로 … 한미약품, 2028년 평택공장 70% 전환 추진 뉴데일리 경제",
+      "summary": {
+        "phenomenon": "한미약품이 제약공장 전력을 재생에너지로 전환하는 조치를 진행하고 있습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "한미약품은 2028년까지 평택공장 전력의 70%를 재생에너지로 전환하는 것을 추진할 계획입니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "평택공장",
+        "전력 전환",
+        "제약공장"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "115",
+      "title": "알리안츠, 재생에너지 보험손실 분석…태양광 피해액 79% 자연재해·해상풍력 대형 사고 건당 86억원 - 임팩트온",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9seC14cVRFZWMwUENLMkozOVBsVWNway1LWTMxMUduNkQwTTVzYjNaQW54NTlMaXlaU0N4MUV1ckstR2Vfc1VmX2ZfWVhXaXpEXzZKY3pRWEJGR2xvdVN1OWZVUFFtSGxTX2c?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T05:11:04",
+      "description": "알리안츠, 재생에너지 보험손실 분석…태양광 피해액 79% 자연재해·해상풍력 대형 사고 건당 86억원 임팩트온",
+      "summary": {
+        "phenomenon": "알리안츠의 분석에 따르면 태양광 보험 피해액의 79%가 자연재해로 인해 발생했으며, 해상풍력 대형 사고 피해액은 건당 86억 원으로 나타났습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "알리안츠",
+        "재생에너지",
+        "보험손실",
+        "태양광",
+        "해상풍력"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "116",
+      "title": "한미약품, 탄소중립 로드맵 실행 본격 시동 \"재생에너지 공급 개시\" - 마일드경제",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0yWk0xRGFiMUU4bFdSYUN0T0dsMXdVdUI0Z3UyV09DVjhVaUNuWU5NQ2FjVDNoaFVJZWh6OEZ6ZEtLSm5GOXo0V2hYTF9OWVJjeTVkUG9IbVhqaE1tWUtRd2MtRnQ0MERIOE8w?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T10:42:59",
+      "description": "한미약품, 탄소중립 로드맵 실행 본격 시동 \"재생에너지 공급 개시\" 마일드경제",
+      "summary": {
+        "phenomenon": "한미약품이 탄소중립 로드맵 실행의 일환으로 재생에너지 공급을 개시했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "탄소중립",
+        "로드맵",
+        "재생에너지",
+        "공급"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "117",
+      "title": "독일, 올해 태양광 발전량 15% 증가 전망…재생에너지 비중 59% - AI타임스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TVlF0d3p3c010TU9SLUlEbE93YWM3SmdCbTlPVVhROTFFY1JCUHlvYjBGWlpPRHZmY2g3ak1CTVotSmRsZHFrd2tOMnVRNjFScWo5ME9yWWdUSHFFR09JdVR1SFVSMEZLUkE?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T02:20:00",
+      "description": "독일, 올해 태양광 발전량 15% 증가 전망…재생에너지 비중 59% AI타임스",
+      "summary": {
+        "phenomenon": "독일의 재생에너지 발전 비중이 59%에 달한 것으로 나타났습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "독일의 올해 태양광 발전량이 15% 증가할 것으로 전망됩니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "독일",
+        "태양광",
+        "발전량",
+        "재생에너지",
+        "전망"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "118",
+      "title": "한미약품, 팔탄·평택 재생에너지 공급…2040년 RE100 추진 - 라이센스뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zajF0d1VuMEZOWWpzYTdvbGVGQmJxcUcyU250TW5sYUNQQ3JvODU1V0NsUm9DeW8zTnd3QktndF9QUlludl9IZFJyRW1HaG9XS3ZfSmpaVHdnTkhDSlJGSHJHR3lQQ0wtekJV?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T04:00:24",
+      "description": "한미약품, 팔탄·평택 재생에너지 공급…2040년 RE100 추진 라이센스뉴스",
+      "summary": {
+        "phenomenon": "한미약품이 팔탄 및 평택 사업장에 재생에너지를 공급하기 시작했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "2040년까지 RE100 달성을 추진할 계획입니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "RE100",
+        "팔탄",
+        "평택"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "119",
+      "title": "한미약품 평택·팔탄제조센터에 재생에너지 도입, 2040년 RE100 달성 목표 - 비즈니스포스트",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1pak5KVDVOWWwyUDNWVjRQV0QxQ1dxUEdSZHh2ZnN6Q2tDYTRDaGk4VjFSM0dnYzZZa1gxU1oxdTFQY3dkU0pQVWliZHd3eDVfbjdTdGZRczcxN2lmYXdkVGdnNHUzdm1sX2UxTEx1SE5pZkE?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T07:42:51",
+      "description": "한미약품 평택·팔탄제조센터에 재생에너지 도입, 2040년 RE100 달성 목표 비즈니스포스트",
+      "summary": {
+        "phenomenon": "한미약품이 평택과 팔탄 제조센터에 재생에너지를 도입했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "한미약품은 2040년까지 RE100 달성을 목표로 하고 있습니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "RE100",
+        "평택제조센터",
+        "팔탄제조센터"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "120",
+      "title": "﻿한미약품, 평택·팔탄공장 재생에너지 공급 본격화… 2040 RE100 달성 박차 - 비즈니스리포트",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wU0pCNkROZjByUmhQSGxobmlDb1pWaWFGem1rX05rM1BvaGRjclpDMHQ3OGNuNFdUSWlsTVM1blBSWUxpVXlubE9XZ2x6MmpmNmNBMWhnS2JQb2lsVEFmY0gyY0VQX2FjR05ZNm9tQQ?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T04:50:48",
+      "description": "﻿한미약품, 평택·팔탄공장 재생에너지 공급 본격화… 2040 RE100 달성 박차 비즈니스리포트",
+      "summary": {
+        "phenomenon": "한미약품이 평택과 팔탄 공장에 재생에너지 공급을 본격화했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "2040년 RE100 달성에 박차를 가할 계획입니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "RE100",
+        "팔탄공장",
+        "평택공장"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "121",
+      "title": "한미약품, 평택·팔탄공장 재생에너지 공급 시작…2040년 RE100 추진 - 로이슈",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1mNEt4X2QydDVoOWJKT0FiQ0FhRmo4M3FvOS1xOEo0RW1OaE1UbVNSaGdJVVFkTy1nZzAwZGtRTVBqaFhMMGUwa0RmSEdIcXJfaE5KSjBkMVlaQXpoWnVPSmNVRXl2eFdaY2xidGVXWThUbFVqbHh6OWlR?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T09:35:30",
+      "description": "한미약품, 평택·팔탄공장 재생에너지 공급 시작…2040년 RE100 추진 로이슈",
+      "summary": {
+        "phenomenon": "한미약품이 평택 및 팔탄 공장에 재생에너지 공급을 시작했다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "2040년까지 RE100 달성을 추진할 계획이다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "RE100",
+        "평택공장",
+        "팔탄공장"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "122",
+      "title": "주력 생산거점 전력, 재생에너지로 바꾼다...한미약품, 2040 RE100 이행 돌입 - 팝콘뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sNk01SjZIQzZ4cDVVeUJBd1pxcndYTFd4SjNuZW5XVFd3endxcWxrUzhnTFdWeWpzS3lESWgzdnRZYVBlem8xeHl5elZ5a1JBNUlMeHFRTnhNWFpBOGZlNndCQ1ZmazNiVHo5RHNpb9IBckFVX3lxTFBtS21qRkRSWHY1dWZ3R21RT2oyeEFsUk50QWxEb3JYZkFoLXAxVE1tOFozTGp5SHlTbk53R2Etc2xya0pxMGM1NVFrMThGRFlJU0c0VkJlb2ZzVGxvTTVFYjFzZjl6UnhGVDBFS0hPMDZXQQ?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T06:43:17",
+      "description": "주력 생산거점 전력, 재생에너지로 바꾼다...한미약품, 2040 RE100 이행 돌입 팝콘뉴스",
+      "summary": {
+        "phenomenon": "한미약품이 주력 생산거점의 전력을 재생에너지로 전환하기 시작했다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "2040 RE100 이행 절차에 본격적으로 돌입할 전망이다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "RE100",
+        "생산거점",
+        "전력"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "123",
+      "title": "한미약품, 평택·팔탄 재생에너지 공급 개시…연말 일평균 35MWh 목표 - 뉴스락",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91YnFiOUIzMVZyOXpod0JDSXpWOEVsVzZQLTNfVlpMem9SRnliTFBIN2NXZmVxbE8xSzh2ZWJmNHZzQnZlY0JhblNKVnhmMlN2elp4cGQ0aVNKcjl2Z3dFOGxVZFpoYk91NWswZw?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T05:34:16",
+      "description": "한미약품, 평택·팔탄 재생에너지 공급 개시…연말 일평균 35MWh 목표 뉴스락",
+      "summary": {
+        "phenomenon": "한미약품이 평택 및 팔탄 공장에 재생에너지 공급을 개시했다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "연말까지 일평균 35MWh의 재생에너지 공급을 달성하는 것을 목표로 하고 있다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "평택",
+        "팔탄",
+        "공급 개시"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "124",
+      "title": "한미약품, 평택·팔탄제조센터 재생에너지 공급…2040 RE100 친환경 에너지 전환 본격화 - 알파경제",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yc0F4RGozcmd1WE5hSk5HYWFKckRmei04VEdkUkJHU1VOSElFVUdVWkRjVG82c01MSzRWbXkzeHZ5aFFmZ25FTVFqUzdZTVNaNHZpRHFRb2ZvZUZhdm9SOHk4SGJPRm5hRkxZSHdB?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T02:18:06",
+      "description": "한미약품, 평택·팔탄제조센터 재생에너지 공급…2040 RE100 친환경 에너지 전환 본격화 알파경제",
+      "summary": {
+        "phenomenon": "한미약품이 평택 및 팔탄 제조센터에 재생에너지 공급을 시작했다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "2040 RE100 달성을 위한 친환경 에너지 전환이 본격화될 전망이다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "RE100",
+        "친환경",
+        "에너지 전환"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "125",
+      "title": "한미약품, 평택·팔탄공장 재생에너지 전환…2028년 최대 70% 목표 - 이지경제",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE93M2wyWVdRcDM4OHMxRjFCc3lKbXJPYnYzUGd4T3ZoS1kwU0ljZ2I0b3ZycElPbVdpRm1UOXkxM1BSNWlxN0FjZlZzSExFTTR2bXg5RThkRnVYTUthbzdIemctY3p0RVAtMEVocUZn?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T06:57:56",
+      "description": "한미약품, 평택·팔탄공장 재생에너지 전환…2028년 최대 70% 목표 이지경제",
+      "summary": {
+        "phenomenon": "한미약품이 평택 및 팔탄 공장의 전력을 재생에너지로 전환하기 시작했다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "2028년까지 재생에너지 전환율을 최대 70%까지 끌어올리는 것을 목표로 한다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "에너지전환",
+        "평택공장",
+        "팔탄공장"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "126",
+      "title": "2035년 재생에너지 비중 30% 이상 목표…2024년 3배 수준 - 한겨레",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYallNbG96R19aNkpuTGlYOWlJVUZINzU4TnU4ZUxXOTVUMG16dDVmenRBT1BMajNTQlFaVTlQYWlsdy1odWszTmp5U1VMazBCU3JQY0lsVFg2N01NZE9haXhCaHR0UkY0SWVmTA?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T02:43:00",
+      "description": "2035년 재생에너지 비중 30% 이상 목표…2024년 3배 수준 한겨레",
+      "summary": {
+        "phenomenon": "2024년 수준의 3배 규모인 2035년 재생에너지 비중 30% 이상 목표가 제시되었다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "2035년까지 재생에너지 발전 비중이 30% 이상으로 확대될 전망이다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "재생에너지",
+        "2035년",
+        "목표",
+        "에너지 비중",
+        "30%"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "127",
+      "title": "에너지리포트③ 에너지 전환을 이끄는 재생에너지 - 한화그룹",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90VGJQak9IN21WUWdUUVN3RVFYdnpRVUxmX28zZzNRTzZxUm80MjZmS09aMU5pOHFDRnVfTmtpb3dwcWhqakxUUWtod2c5TVlQOTdIZm5qdjlHNmFRbTR0cGExNHU2ZjJmR3pUWlN1Z1U3elFlV1cxTDlBYkQ?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T06:40:48",
+      "description": "에너지리포트③ 에너지 전환을 이끄는 재생에너지 한화그룹",
+      "summary": {
+        "phenomenon": "기사에서 언급되지 않음.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "기사에서 언급되지 않음."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "에너지 전환",
+        "재생에너지",
+        "한화그룹",
+        "에너지리포트",
+        "친환경에너지"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "128",
+      "title": "[뉴스워커_한미약품] 2028년 평택 재생에너지 전환율 70% 목표…2040 RE100 실행 본격화 - 뉴스워커",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Dd1o0VldtcUs5cHF3Z3kxeVhzdzMtUEZPSUozaVF0MWRSempjZ3QxSG54WEItcV83VG02UmxJYnR6Nms4YUtycDNlbDRqNExTbWRYLWhDT2pYcnFZUFBOMkdwY0FVS3N6WVE4aHB1enDSAXRBVV95cUxNUXR5Q2hCYVJLSVNLaHFMRFpmZWxJUnIwSzB5TVowc3ZHWVJKRzloTDBiWVBQM2xxNmpQcW51X041cWN4VUxxdlRNdUYxTm1ta2NaRHFNMWZqNXdQTkxGbTljSWRuQ29ZNjVzTlNhaFpyQ3RZQQ?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T07:47:05",
+      "description": "[뉴스워커_한미약품] 2028년 평택 재생에너지 전환율 70% 목표…2040 RE100 실행 본격화 뉴스워커",
+      "summary": {
+        "phenomenon": "한미약품이 2040 RE100 실행을 본격화했다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "2028년까지 평택 사업장의 재생에너지 전환율 70% 달성을 목표로 추진한다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "RE100",
+        "평택",
+        "에너지전환"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "129",
+      "title": "한미약품, 평택·팔탄제조센터 재생에너지 공급 개시…2028년 이후 전환율 50~70% 이상 확대 - 퍼블릭뉴스통신",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DaTVXNGs2WUJSVGpzTEpqU2Jhc1FBOVBoRXFRY28yR3RSUXhHRlB0aHk3ajV2SEdmWlZoUk1ZRTN3NGk2NTM0LTFTTzFyeng0TEpDUTU2RmRmNkFVRDhvbU5NWFVhRm5EZUZJ?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T07:37:24",
+      "description": "한미약품, 평택·팔탄제조센터 재생에너지 공급 개시…2028년 이후 전환율 50~70% 이상 확대 퍼블릭뉴스통신",
+      "summary": {
+        "phenomenon": "한미약품이 평택 및 팔탄 제조센터에 재생에너지 공급을 개시했다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "2028년 이후 재생에너지 전환율을 50~70% 이상으로 확대할 계획이다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "팔탄제조센터",
+        "평택제조센터",
+        "에너지 전환"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "130",
+      "title": "한미약품, 평택·팔탄제조센터 재생에너지 도입…2040년 RE100 목표 - 메디컬투데이",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96LUNPa2dlTUFqZGVRRHFFN1NadDRTTGxpSkdmWnBmRmV3cW5YMDN1RzR0R1JDdkliQUtMR05keXZvek10NkVWZkw3VVI4aXZlaGs1UTEyRmtMTW5wN2dkSUJvWUplbEQ5YlhfQg?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T05:00:53",
+      "description": "한미약품, 평택·팔탄제조센터 재생에너지 도입…2040년 RE100 목표 메디컬투데이",
+      "summary": {
+        "phenomenon": "한미약품이 평택 및 팔탄 제조센터에 재생에너지를 도입했다.",
+        "cause": "기사에서 언급되지 않음.",
+        "outlook": "2040년까지 RE100을 달성하는 것을 목표로 설정했다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "RE100",
+        "평택제조센터",
+        "팔탄제조센터"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "131",
+      "title": "2040년까지 온실가스 최대 80% 감축…탈탄소·에너지 대전환 추진 - 한국방송뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43SlhRSFM0YzFUNzVHXzRHUTl6a3o4cjJUOTAyZllSci1UZnFNeE9nS2hnMXpGMDZ2M1NmYXdzZzYyTTBTenZCQ3poMjZEci13dTR1SjdPSW1ZTVlYYmc?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T09:27:49",
+      "description": "2040년까지 온실가스 최대 80% 감축…탈탄소·에너지 대전환 추진 한국방송뉴스",
+      "summary": {
+        "phenomenon": "2040년까지 온실가스를 최대 80% 감축하기 위한 탈탄소 및 에너지 대전환이 추진된다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "온실가스 감축",
+        "탈탄소",
+        "에너지 대전환",
+        "2040년",
+        "감축 목표"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "132",
+      "title": "한미약품, 평택·팔탄 공장 재생에너지 도입…2040년 RE100 목표 - 서울경제",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xbmFSeldvMUZFamVXSUxOV1VFVXA2cEZVcWFZUTdKZzFpQVdxV2RZMThMaS00TW0tX21zN0lOWWxkaXk1dFJPTHN4dEhFR1Jsc3fSAVNBVV95cUxOdjVVdHlDQXJ1ckRZa3BuLXE2ZzRhbkZiUFFHT0UyNzFyMFlUb0s5cWdIdU91cVFrc3NzRWVKX2IzRkRUNUp6WlQwZUFvS1FwWk5CUQ?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T05:30:15",
+      "description": "한미약품, 평택·팔탄 공장 재생에너지 도입…2040년 RE100 목표 서울경제",
+      "summary": {
+        "phenomenon": "한미약품이 평택 및 팔탄 공장에 재생에너지를 도입한다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "2040년까지 RE100 달성을 목표로 한다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "RE100",
+        "평택공장",
+        "팔탄공장"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "133",
+      "title": "[르포] 재생에너지·AIDC 시대 장주기 배터리...에기연 연구동에 가보니 - 아주경제",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YcXlzZWZZbWJ4Yng5LXpSdUIteVNTR0hDR040Tkg4cUZGenhYU0NtOXdocmdtRlAydkR2S21sT1pmeTdVZjBEbHdJVGtra251VVJBaW9JOE9zZ9IBWEFVX3lxTE5ZdGp3b2FtSmV5dFVVdlZpMERsSHozT0tOVGVOTy1qY045aWF4aHhhRFFlSVZsZVI1VkVTRXo1dDc2bnpzSlluUEpXbXVxT1JERVluT1ZZZDc?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T09:31:53",
+      "description": "[르포] 재생에너지·AIDC 시대 장주기 배터리...에기연 연구동에 가보니 아주경제",
+      "summary": {
+        "phenomenon": "재생에너지 및 인공지능 데이터센터(AIDC) 시대를 맞아 한국에너지기술연구원에서 장주기 배터리 관련 연구가 진행되고 있다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "재생에너지",
+        "장주기 배터리",
+        "AIDC",
+        "에기연",
+        "에너지기술"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "134",
+      "title": "제이피에너지, ESG 경영 닻 올리다 - 인천일보",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11cjJLSjhVVi1hckhrMFNfcDNEd3pURFVqQnI1dVJGQnpiYmtfYVN3VUt3VFZUekY1WDlwdktqMWZqUmRNMGMwMUpEeDItQ193WDFaQ2xDNFVCR2RBTzZtLUhKbjFBS2t5bWRHekdjR1I?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T08:54:00",
+      "description": "제이피에너지, ESG 경영 닻 올리다 인천일보",
+      "summary": {
+        "phenomenon": "제이피에너지가 ESG 경영을 본격적으로 시작했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "제이피에너지",
+        "ESG경영",
+        "친환경",
+        "에너지",
+        "지속가능경영"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "135",
+      "title": "공공주도 육상풍력…동서발전, 평창 이어 고성에서도 추진 - 에너지타임즈",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qRzQyckZyTFdxU3BqT08xdE5lTjRWZzFFejI3SEM3RFFXVWkwMFNDMGpubnVsUndMTWcxUzRTSHZPeEZXUUNScDZCVzdiWDVtUzRTeFFmclA0bTFkM0dMOE5Pb2d6MXlyNXBHcQ?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T14:03:00",
+      "description": "공공주도 육상풍력…동서발전, 평창 이어 고성에서도 추진 에너지타임즈",
+      "summary": {
+        "phenomenon": "한국동서발전이 평창에 이어 강원도 고성에서도 공공주도 육상풍력 발전을 추진한다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "공공주도",
+        "육상풍력",
+        "동서발전",
+        "고성",
+        "평창"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "136",
+      "title": "[인터뷰] 연순화 책임연구원 폭발 위험 없는 장주기 배터리로 재생에너지·AIDC까지 - 아주경제",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45d1BSZ1AxZExLdmwtTzlQSkFMUmtBUy1jenVCY2xfRkxkY1JjdTNvcmdwQko0dFpUTXNwZGU5UHJwQXBjdnl5R21LaVJQS3JKbFZ5RVhRbGJGZ9IBWEFVX3lxTE05ZUhMcFp2a1hfOXk4ZzQ2ZEJyR2k0bVItdVYzOFdDb0ZmWW9zZmRkdVdNN2xQWU44WmhzRTJSMU8xeUJUaXcyUFN5Z0JKN09FU3VHcTFZa3o?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T09:31:41",
+      "description": "[인터뷰] 연순화 책임연구원 폭발 위험 없는 장주기 배터리로 재생에너지·AIDC까지 아주경제",
+      "summary": {
+        "phenomenon": "연순화 책임연구원이 재생에너지 및 AIDC에 적용 가능한 폭발 위험이 없는 장주기 배터리를 제시했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "장주기 배터리",
+        "재생에너지",
+        "AIDC",
+        "폭발 위험",
+        "연순화"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "137",
+      "title": "한미약품, 탄소중립 로드맵 실행 본격화... 재생에너지 공급 확대 - 헬스이슈앤뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zWHgyZFo1VEo2eG1kaEVQNnMwa0lQdVRnaXhBcG1RMFFLODZCbjNsLW11aGJhYTFEOFhfTjNpRndxdHc2SGRHTzhlWEM2VWIzVU9OY0Y3N3IwVmhhVVVSWGlpZy0zM29X?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T02:27:49",
+      "description": "한미약품, 탄소중립 로드맵 실행 본격화... 재생에너지 공급 확대 헬스이슈앤뉴스",
+      "summary": {
+        "phenomenon": "한미약품이 재생에너지 공급을 확대하며 탄소중립 로드맵 실행을 본격화했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "탄소중립",
+        "로드맵",
+        "재생에너지",
+        "공급확대"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "138",
+      "title": "한미약품, 팔탄·평택제조센터 재생에너지 도입…2040 RE100 추진 - 서울타임즈뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mRUpxX3FmeHJhOXBKcGhnTHFFY1h1VklaX2x6MjNPZHZsVjNLVTlUd0JlVFJKd0NjeVFCLVJkcF9IbFZlNWFCWDB2ZGpsYzBsdFd3ekt4MU9uRVhKR3VjNkZXSFVTcV94V0Zr?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T02:16:25",
+      "description": "한미약품, 팔탄·평택제조센터 재생에너지 도입…2040 RE100 추진 서울타임즈뉴스",
+      "summary": {
+        "phenomenon": "한미약품이 팔탄 및 평택제조센터에 재생에너지를 도입했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "2040년까지 RE100 달성을 추진한다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "RE100",
+        "팔탄제조센터",
+        "평택제조센터"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "139",
+      "title": "840MW 여수 문도해상풍력…서부발전, 글로벌 기업과 손잡아 - 에너지타임즈",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95OUZMVzBBeml2WkZHYl8yXzBuc2xZczgtSDBZSWpSN0psMm9RVEkxVExuYlpaSDd4clJqWVlmakExRWJZU3RqTlpqQUhCb2dTWHRORXM3UXpfTkNrQ2l4aGlqWi1nNWxseVB4dg?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T15:52:00",
+      "description": "840MW 여수 문도해상풍력…서부발전, 글로벌 기업과 손잡아 에너지타임즈",
+      "summary": {
+        "phenomenon": "한국서부발전이 글로벌 기업과 협력하여 840MW 규모의 여수 문도해상풍력 사업을 추진한다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "문도해상풍력",
+        "서부발전",
+        "해상풍력",
+        "글로벌 기업",
+        "여수"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "140",
+      "title": "정부, 2040년 온실가스 최대 80% 감축…폐기물 순환이용률 82.1% - MTN 머니투데이방송",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FWVRoR0JDQnR0MFNYZTY3NnFWRXBJNHhEbS1HVGhpMXh1RmZfbEJTVWZGYkNZckNWdzd3Slp4QnE1NHdoZ3c2MC1Ia2t1aG9pWHliSlJUVjRGMjh3QmJj?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T04:27:45",
+      "description": "정부, 2040년 온실가스 최대 80% 감축…폐기물 순환이용률 82.1% MTN 머니투데이방송",
+      "summary": {
+        "phenomenon": "정부가 2040년까지 온실가스를 최대 80% 감축하고 폐기물 순환이용률 82.1%를 달성하겠다는 계획을 제시했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "온실가스 감축",
+        "폐기물",
+        "순환이용률",
+        "2040년",
+        "정부 정책"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "141",
+      "title": "한미약품, 평택·팔탄 공장 전력 재생에너지로… 2028년 최대 70% 전환 - 아주경제",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6Qm5ITndVem1Vbm0xUVZ2TWx1N3J0TTVIZ255VGdqcXMwSGVaTmZqcF9zQnViMGRLaG9QTEstYXBnSjlORmxSMU15cFBGT2ZOVUI4ZHVZZXlSZ9IBWEFVX3lxTE5nYXlWdVI5bWpJX0wyMWk3MFBIVzlSRTdLQ3czT3Z3a3p6VE1PRnNTMngxMkc5WGoxT1dfYmEzSFp2TWJLaTVRNlFWY09VYXNtYU9GZkpwV3Y?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T01:42:56",
+      "description": "한미약품, 평택·팔탄 공장 전력 재생에너지로… 2028년 최대 70% 전환 아주경제",
+      "summary": {
+        "phenomenon": "한미약품이 평택과 팔탄 공장의 사용 전력을 재생에너지로 전환하기로 결정했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "2028년까지 해당 공장들의 전력이 최대 70%까지 재생에너지로 전환될 예정입니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "전력전환",
+        "평택공장",
+        "팔탄공장"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "142",
+      "title": "2040년 온실가스 69%~80% 감축…정부 ‘녹색국가’ 청사진 제시 - 뉴스;트리",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SeEFaVEdvajRQMUpwODlYWlpTZHZzODdMeWhjaXlVVkRtX3RJM3cxak9xNGVMbHBPMkU0UDVRT2hqWk9RSUczSnJVOGpMdUJZWmExdWlCbVc5Qkl1NmpCVnlR?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T07:13:29",
+      "description": "2040년 온실가스 69%~80% 감축…정부 ‘녹색국가’ 청사진 제시 뉴스;트리",
+      "summary": {
+        "phenomenon": "정부가 2040년까지 온실가스를 69%에서 80% 감축하겠다는 '녹색국가' 청사진을 제시했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "2040년",
+        "온실가스 감축",
+        "녹색국가",
+        "청사진",
+        "정부"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "143",
+      "title": "네이버·카카오 등 5개사, 간접배출 증가율 2년 새 3.5배↑ - ESG경제",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56RVdhNC1wMVBieDJDaHBIdGhZUGpuOVR2UUlCeTZnUkFIa2k0Y09iZEw5UjBkYllMcHRGZnIwQ2NwMENMZnI4RXVna3lnOWFCQzg1OWxLN3VZUTlJSklNLVBYd1NWSWxMWmljZw?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T07:34:31",
+      "description": "네이버·카카오 등 5개사, 간접배출 증가율 2년 새 3.5배↑ ESG경제",
+      "summary": {
+        "phenomenon": "네이버와 카카오 등 5개 기업의 간접 온실가스 배출 증가율이 2년 사이에 3.5배 늘어났습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "간접배출",
+        "네이버",
+        "카카오",
+        "배출량증가",
+        "ESG"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "144",
+      "title": "한미약품, 평택·팔탄제조센터 재생에너지 도입…RE100 실행 - 컨슈머타임스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uYWVNdWV4Vm9nLUtEV1kzOUlEQ2M1eUE3TFB4VmY2V0xvTUlzczdVVGRoZEtsNG5hdklJWDhESTNWeEloSjNOTUM3WTRGbXlKaDBZdnZjeDBVZzJKYzlWOXhkSmViX0Y3cnc?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T05:57:34",
+      "description": "한미약품, 평택·팔탄제조센터 재생에너지 도입…RE100 실행 컨슈머타임스",
+      "summary": {
+        "phenomenon": "한미약품이 평택 및 팔탄제조센터에 재생에너지를 도입했습니다.",
+        "cause": "RE100 이행을 위해 추진되었습니다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "RE100",
+        "평택제조센터",
+        "팔탄제조센터"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "145",
+      "title": "한미약품, 2040 RE100 달성 위한 친환경 에너지 도입 - 시사캐스트",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE13YUp2c05BbmFtN0JiWExmZHJpM1N6N1E5dlpDVmN0R2ZPclo2UXlOeUV5eDFPZmFaMG1ZN2Rtb2lTazdmX3ctWWlDdDVBSnlLWUJjaW1KaXhaWGNmdjF6SEt0MWVmaDh0?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T07:17:53",
+      "description": "한미약품, 2040 RE100 달성 위한 친환경 에너지 도입 시사캐스트",
+      "summary": {
+        "phenomenon": "한미약품이 친환경 에너지 도입을 진행했습니다.",
+        "cause": "2040년 RE100 목표를 달성하기 위한 목적입니다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "RE100",
+        "친환경 에너지",
+        "에너지 전환",
+        "탄소중립"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "146",
+      "title": "DA인베트스먼트, 지붕형 태양광 발전 전용보험 개발…\"관련 사업 발전 기대\" - 위키리크스한국",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tZjB0TXp4WVlYV2xCVUxTOV8wUDNjVkRWekpnYXh3Vnh0SWp4S09GVHlKWWJMeGdaSkFwR0RSZFQzbEcycWQwNmRsa25JNmM1bzhseVpWYkZaM0lVTFljYVBaSFBDX1Q1YVlpZXNuaEc?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T08:42:00",
+      "description": "DA인베트스먼트, 지붕형 태양광 발전 전용보험 개발…\"관련 사업 발전 기대\" 위키리크스한국",
+      "summary": {
+        "phenomenon": "DA인베스트먼트가 지붕형 태양광 발전 전용보험을 개발했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "이번 전용보험 출시로 관련 지붕형 태양광 발전 사업의 발전이 기대됩니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "DA인베스트먼트",
+        "지붕형 태양광",
+        "태양광 발전",
+        "전용보험",
+        "사업 발전"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "147",
+      "title": "한미약품, 평택 이어 팔탄제조센터까지 재생에너지 도입 완료 - 컨슈머치",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GTGVuZFpSdzNESkI1QXp1M3BKdWxEZmNQdXJhRFlxeGFFX0I3Vy1JNWV2WlkzaGpUZGlQcGxMSDItQmgwMnNGSHpqVW13U3l1UXBVUXFNM3ducUhUeTNfS3VaVXVIcGxvRUw4?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T06:42:02",
+      "description": "한미약품, 평택 이어 팔탄제조센터까지 재생에너지 도입 완료 컨슈머치",
+      "summary": {
+        "phenomenon": "한미약품이 평택제조센터에 이어 팔탄제조센터까지 재생에너지 도입을 완료했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "한미약품",
+        "재생에너지",
+        "팔탄제조센터",
+        "평택",
+        "도입 완료"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "148",
+      "title": "데이터센터 5개사 배출량 1년 새 24.7%…재생에너지는 1.48% - 뉴스N연합",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5tNUdUQVVuVWhaNmE5UjdBQ1ZsdEE1UXJ3Yk8zZjU3NG1lOHVYeFBZRHVwQm9ORGQ3U0pQaVBSZ0p2YjFmcVl1TFNn?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T08:37:53",
+      "description": "데이터센터 5개사 배출량 1년 새 24.7%…재생에너지는 1.48% 뉴스N연합",
+      "summary": {
+        "phenomenon": "데이터센터 5개사의 온실가스 배출량이 1년 새 24.7% 증가한 반면, 재생에너지 비중은 1.48%에 불과한 것으로 나타났습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "데이터센터",
+        "배출량",
+        "재생에너지",
+        "온실가스",
+        "에너지소비"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "149",
+      "title": "진도군, 재생에너지 투자·통합돌봄 전담조직 신설 - 국제뉴스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBuZU5rVXR0eHNaZkhXWkxYWk5Cc0o4a1lzaEs3eHMtUlZMcklPNmhPT0xHM2dNaFVrZEY4SlZJaGF0UDRid2M5UVhBVER2Zm5GREtlZ2ZTS2FBdnNKdGg3MUhnV0pyb014NVdWcHR3?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T07:34:11",
+      "description": "진도군, 재생에너지 투자·통합돌봄 전담조직 신설 국제뉴스",
+      "summary": {
+        "phenomenon": "진도군이 재생에너지 투자 및 통합돌봄 업무를 담당하는 전담조직을 신설했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "진도군",
+        "재생에너지",
+        "투자",
+        "통합돌봄",
+        "전담조직"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "150",
+      "title": "아일랜드, 대규모 태양광 2GW 돌파…신규 입찰서 1.37GW 선정 - AI타임스",
+      "original_title": null,
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TLXNad2IxTHdZRE52bEVOakJLRzZ0TFc0VHB6RGJHUDdpZ2hjdmt3NEE4UWdHX1AwalFvMXVnTTdRcHZUOXFXY3JEWFpaaEwwQTFJTV9hMTJGd0tPNGc2RzMtTC1mM2xKUEE?oc=5",
+      "source": "google_energy_ko",
+      "published_at": "2026-12-15T02:10:00",
+      "description": "아일랜드, 대규모 태양광 2GW 돌파…신규 입찰서 1.37GW 선정 AI타임스",
+      "summary": {
+        "phenomenon": "아일랜드의 대규모 태양광 누적 용량이 2GW를 돌파했으며, 신규 입찰에서 1.37GW가 추가 선정되었습니다.",
+        "cause": "신규 태양광 발전 입찰 진행 및 선정이 이루어졌기 때문입니다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "아일랜드",
+        "태양광",
+        "2GW 돌파",
+        "신규 입찰",
+        "재생에너지"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "151",
+      "title": "창설 회원국 남아공 빠져…참가국도 의제도 ‘트럼프 입맛대로’",
+      "original_title": null,
+      "url": "https://www.khan.co.kr/article/202612152038005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+      "source": "khan_society",
+      "published_at": "2026-12-15T11:38:00",
+      "description": "G20 아프리카 유일 남아공 ‘외교 불화’ 이유 배제…브라질 등 잇단 반발유엔 등 국제기구도 초청 못 받아…불평등 완화·기후위기 등 논의 없어주요 20개국(G20) 창설 회원국인 남아프리카공화국이 14일(현지시간) 미국에서 열린 G20 정상회의에 불참했다. 이번 G20 의장국인 미국이 남아공을 초청하지 않은 탓이다.트럼프 행정부는 이번 G20 정상회의에 시···",
+      "summary": {
+        "phenomenon": "14일(현지시간) 미국에서 열린 G20 정상회의에 창설 회원국인 남아프리카공화국이 불참했으며, 불평등 완화 및 기후위기 등의 의제가 논의에서 배제되었습니다.",
+        "cause": "의장국인 미국의 트럼프 행정부가 외교 불화를 이유로 아프리카 유일 회원국인 남아공과 유엔 등 국제기구를 초청하지 않았기 때문입니다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "G20",
+        "남아프리카공화국",
+        "트럼프",
+        "기후위기",
+        "외교 불화"
+      ],
+      "language": "ko",
+      "category": "domestic"
+    },
+    {
+      "id": "152",
+      "title": "1.5도 지구 온난화 제한선은 왜 중요할까? - 브리태니커",
+      "original_title": "Why Does the 1.5-Degree Global Warming Limit Matter? - Britannica",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUjBwV1lOX2UwUWJJZjR2WTgtQUVXWmd0dHUxOVFSdEN5TUpkZU9FZjUzTEhXbER5Mzd0UWFZaGJlYVZocUFOOWlJSDdyS19YY3VPNFhKelJiMk1BbjRyWjM5VGR3SWJhWXd0YnpsZ2lsOTNlWEhKdTc0WjRLdnhEalZvOGlPam1zSktfdF9paw?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T15:37:14",
+      "description": "Why Does the 1.5-Degree Global Warming Limit Matter? Britannica",
+      "summary": {
+        "phenomenon": "1.5도 지구 온난화 제한선의 중요성에 대한 논의가 다루어졌습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "지구온난화",
+        "1.5도 제한",
+        "기후변화",
+        "파리협약",
+        "기후위기"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "153",
+      "title": "번햄 시장, 기후 위기 심각성에 대해 코로나식 브리핑 진행 촉구받아",
+      "original_title": "Burnham urged to hold Covid-style briefing on scale of climate crisis - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdmVnT3lodFIycFNVRHh1LUkybTAxTWxkaVVXQkJmUWNCeVBmUFRFWlpUcmxYTVcxZEtXSlNIUHgzb1E1bjBJMWZLLWhIMHFiWjhOZU5yb3A0bllKNjVJai12eXl0Yk9UYWVWbXAtV3dqdTMyZWt3Vkp3eG5YTC11ZDlCd2xFa2hDeGRUTl9Kc3prVkZ4RnRlNi1YRnV4WExGYmd0cG1SU3k?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T09:27:00",
+      "description": "Burnham urged to hold Covid-style briefing on scale of climate crisis The Guardian",
+      "summary": {
+        "phenomenon": "번햄 시장이 기후 위기의 심각성에 대해 코로나19 당시와 유사한 방식의 브리핑을 진행하도록 촉구받았습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "기후위기",
+        "앤디 번햄",
+        "코로나식 브리핑",
+        "기후 비상사태",
+        "대응 촉구"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "154",
+      "title": "브리에서 스틸턴까지: 기후변화가 치즈 맛을 변화시킬 수 있는 이유",
+      "original_title": "From brie to stilton: Why climate change could change the way your cheese tastes - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOd0RwcFNvRGFtY29nd3NjRW9YcEM2VUZEZEppbUJrQ0lpbkRDejhCdUNCNDN6cVd3dTlXejNZM0xBYXByQ29Pam15REt0bHpmNEt3dGR6RXVmQjNnSHFtVVhGWXZrQlVXenlYREJ0dGh6bHlCV2I0aHJwMUpRa3gwZXNGTEd4bHZ3T3d6QjA2VVI2Um9fMW1ZRzhsc1BmYnVaaWtDM0xZcWwtRVlxaUQtUmdsMHpXWmRxcmlFdWZ1Q2R3UlAwa1NlRUZ4MWVNc3N4?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T06:00:00",
+      "description": "From brie to stilton: Why climate change could change the way your cheese tastes The Independent",
+      "summary": {
+        "phenomenon": "기후변화로 인해 브리 치즈부터 스틸턴 치즈에 이르기까지 치즈의 맛이 변할 수 있다는 문제가 제기되었습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "기후변화",
+        "치즈",
+        "브리치즈",
+        "스틸턴치즈",
+        "맛 변화"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "155",
+      "title": "기후변화와 정부 정책, 서사하라와 모로코의 유목 생활을 위협하다 - 보스턴 헤럴드",
+      "original_title": "Climate change and government policies threaten nomadic life in Western Sahara and Morocco - Boston Herald",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaFMwcENQdW9Ob21zaFI5eU5NclJXb3ZZTXJ1SjNCWDI4bkV3NzVvdVJud004SUwzTVQ5a0o3V1JEeHU2WjVILVVxYmRYbFR4ZEZSdU8xTDRmMjdyUG1KbjhvWVBZSWF4MW8zM2s1azV6Ql9VZjZ3azNSOG5uQ1pfZU1UQWJJeGVNU2dqOVhRUEJsamRicHc?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T16:26:48",
+      "description": "Climate change and government policies threaten nomadic life in Western Sahara and Morocco Boston Herald",
+      "summary": {
+        "phenomenon": "서사하라와 모로코 지역의 전통적인 유목 생활이 위협을 받고 있습니다.",
+        "cause": "기후변화와 정부의 정책이 원인으로 작용했습니다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "기후변화",
+        "유목 생활",
+        "서사하라",
+        "모로코",
+        "정부 정책"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "156",
+      "title": "피부과 전문의, 기후변화가 피부 건강에 미치는 영향 경고 - 예일 클라이밋 커넥션",
+      "original_title": "Dermatologist warns of climate change’s effects on skin health - Yale Climate Connections",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZXJRbWktdE5qUVBfeDkxYzZ4dmh5cHh2TDhhRE8zbzJaa3A3bVZnMU9YbDlaejl3ZkEzcmdHNXZOVDYycm43RV9HZC1uQkhQR2JvblczOTFiMUo0emYxMzFkUGQ5UDhRbUR5M3VCTGhjRVU1OFZaT1p3aHZ1Tl9LNUFvVkFBNXVUbTBYenYxQ0k2dmR1S1lOQ19PYU85WlJydEJfVDM2d3U?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T11:59:00",
+      "description": "Dermatologist warns of climate change’s effects on skin health Yale Climate Connections",
+      "summary": {
+        "phenomenon": "피부과 전문의가 기후변화가 인간의 피부 건강에 미치는 악영향에 대해 경고했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "기후변화",
+        "피부 건강",
+        "피부과 전문의",
+        "건강 영향",
+        "경고"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "157",
+      "title": "'문자 그대로 무너질 수도 있다': 기후변화가 주택 보험료에 미치는 영향",
+      "original_title": "'It might literally break': How climate change is impacting your home insurance rates - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPelJuY2ZzTWZveUpreEVmWVFaTVUzZ3ZIcTd2NkRqNlFvUnktTjZ0S3FFZURKamhRWXRuOFdoTFJaQk5UMHY2UjRUak1BZ2FDSkVhZmE3alNsNF9jbDhJc2xqTnhlSmZqWlhneUE0U1drb2tZZEplUTlXQXRLLXlpWTR6ZFVLT1d3UFhwMEJ3VjZhWnJPZk1NWTNPYjBaRUdhQUNwWDdXTW85SHV2TFlZSHNLRGRsZ042bENvWlVEb1dwZkhSUGNXcEpiUDNQcldYVVpFY3FJT0V5V0FRSDNTcnRVV2R6TmtrVU5mSWNhTWJhenJsc0hLQ1R3NEVHMU5jZVI5REN3SXlwSUR6N01sbGpNWndyZw?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T09:48:00",
+      "description": "'It might literally break': How climate change is impacting your home insurance rates The Washington Post",
+      "summary": {
+        "phenomenon": "기후변화가 주택 보험료에 직접적인 영향을 미치고 있습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "주택 보험 체계가 문자 그대로 무너질 수도 있다는 경고가 제기되었습니다."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "기후변화",
+        "주택보험",
+        "보험료",
+        "보험 시장",
+        "기상이변"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "158",
+      "title": "'디거', COP31에서 새로운 세계 무질서를 마주하다 - 컬럼비아 대학교",
+      "original_title": "‘Digger’ Meets the New World Disorder at COP31 - Columbia University",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbnczZlZsV0tjWlZ6czhNamhNVFQ4QmV2ekc4UDAwcVJWbktDVDZOc081blRzakhGVjVQZmF4MDZHSDFwaERPVlhqQWZJQ2hrV0xNTldfRUk0MDU2UzFwcW9nSnRNbnEyZWRGRUk1SWVhMzNTdXJMdkdhc2hJalBMdWY1RVZsQ3l1MUFaUFVmWmJybnNF?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T08:57:33",
+      "description": "‘Digger’ Meets the New World Disorder at COP31 Columbia University",
+      "summary": {
+        "phenomenon": "COP31에서 '디거'가 새로운 세계 무질서 상황에 직면했다는 내용이 다루어졌습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "COP31",
+        "디거",
+        "신세계 무질서",
+        "기후변화",
+        "컬럼비아 대학교"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "159",
+      "title": "기후 변화와 정부 정책, 서사하라와 모로코의 유목 생활 위협 - WTOP 뉴스",
+      "original_title": "Climate change and government policies threaten nomadic life in Western Sahara and Morocco - WTOP News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQy1tLU9OekdwTDEyUS1QRjBZbVVLaWVHWWIzSzUxWXhBazVpRkczSGJ1T1ZJZ2JrQ25RVE90TlRxWXRoRXZ0Rk9uZGNGX01HLWVkVElVNjZLWGxUVTV3aEMzblJjMk8xTHRlcHZfMFZDUE15ZnlPRUZmaEh4VzJOZjRxN1pYTW83MHBaS3BMVnM3OU9fUjB1akE2UUthdWtJMVFNaHJleEV3TmdMVUxKT0lscmxsWUFqWjZYSENzS0I2dkk?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T06:00:36",
+      "description": "Climate change and government policies threaten nomadic life in Western Sahara and Morocco WTOP News",
+      "summary": {
+        "phenomenon": "서사하라와 모로코 지역의 유목 생활이 위협받고 있습니다.",
+        "cause": "기후변화와 정부 정책이 복합적인 원인으로 지목되었습니다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "기후변화",
+        "유목생활",
+        "서사하라",
+        "모로코",
+        "정부정책"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "160",
+      "title": "기후변화로 기록적인 엘니뇨 발생 확률 6.5배 높아져, 연구 결과 발표",
+      "original_title": "Climate Change Made Record El Niño 6.5x More Likely, Study Finds - The Energy Mix",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOURtX2F4dy0zNWRuN1oxRlhKVkVTLTRneWNwbDdBX25EdU9nTjNJRFhYVk1UZWNhZVFNSWtPZ2ZVZzhxY3dJUnp2VVVaV0hva1FPdzRXbUlqaFg2WW9RVF9KQVVnTjkxWURCdEtNTW9nRHUwMXpvZ1VycjNoUHhHcTNIdzVuRFN3Vk9kZVBRREc5ZVI2Q0VVag?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T02:30:50",
+      "description": "Climate Change Made Record El Niño 6.5x More Likely, Study Finds The Energy Mix",
+      "summary": {
+        "phenomenon": "기후변화의 영향으로 기록적인 엘니뇨가 발생할 확률이 6.5배 높아졌다는 연구 결과가 발표되었습니다.",
+        "cause": "기후변화가 원인으로 지목되었으나, 세부적인 과학적 기전은 기사에서 언급되지 않았습니다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "기후변화",
+        "엘니뇨",
+        "이상기후",
+        "발생확률",
+        "지구온난화"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "161",
+      "title": "기후변화에 대한 민주당의 최근 침묵은 부끄러운 일이다 - 먼슬리 리뷰",
+      "original_title": "The Democrats’s recent silence on climate change is shameful - Monthly Review",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORWZWaVhIUXdEVVNrWlVVZi1wbERpNVh0ZXMwZnlPSTFGNUFYX25OVGhJaXB3S2x4b2J3cDJkNHlMaU9YQWhzWmR5VDF5RjY0emhYY1JZaGlhNEFXcTNhdGFnd2ZPLXRscERZSy1ZMFZNOFdzQmtkRXlrNEx0c1NWWTVXVV95S2YtOFBiSzVvNWdNNjNaVjBv?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T13:00:52",
+      "description": "The Democrats’s recent silence on climate change is shameful Monthly Review",
+      "summary": {
+        "phenomenon": "미국 민주당이 최근 기후변화 문제에 대해 침묵하고 있는 태도가 비판을 받았습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "민주당",
+        "기후변화",
+        "침묵",
+        "비판",
+        "먼슬리리뷰"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "162",
+      "title": "밤에는 더 많은 구름, 낮에는 더 적은 구름: 열대 지역의 변화가 지구 온난화를 가속하는 방식",
+      "original_title": "More clouds after dark, fewer by day: How a tropical shift adds to global warming - Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mWHJ1UDItMS1xdTFBcnhHNmN5SHd3aDJ3eE4tdTVMaFZUX2p0Y3czVlBrejh4amxrZlFRZTJhMG11cWU5NlUyMW1LM3hVamhQUjBoVnNyX2lGV01aMWRCclNxekY3STJrT1V5OEtZZHd4Mnc?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T10:00:08",
+      "description": "More clouds after dark, fewer by day: How a tropical shift adds to global warming Phys.org",
+      "summary": {
+        "phenomenon": "열대 지역에서 낮에는 구름이 적어지고 밤에는 구름이 더 많아지는 변화가 나타났습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "이러한 열대 지역 구름 패턴의 변화는 온실효과를 증폭시켜 지구 온난화를 더욱 가속할 것으로 전망됩니다."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "지구온난화",
+        "구름변화",
+        "열대기후",
+        "기후변화",
+        "온난화심화"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "163",
+      "title": "데이브 워먼드: 로봇이 주목한 데이터센터와 기후변화 - 노스이스트 미시시피 데일리 저널",
+      "original_title": "DAVE WHAMOND: Robots Note Data Centers and Climate Change - Northeast Mississippi Daily Journal",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcFZQR2FCX1NoLUQyYnFReXlGTVJRdWdaWE8wX3R0Qzk5ZmNQb0Q3WXloSkFVTy10SmE3RFpMTHdINmVxTzA4MnJwalRlZS1ueFAxdWNiY1ZTZm1XTGtnZHBCck1BaHBCS2NjU0F5Qno4eEJmUDRHSUdpN2t2V0stYkJXUC1sTkJZZzFOM1NWVUl3NHBVSDV0eldOSXM3WWdOVklKNjJibHdkU2xqZ0p3aHlBQ2JnQ1NhQXFQSEltd3hOSHRsa0JXT1J0a1dhSmFjUFJF?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T09:30:00",
+      "description": "DAVE WHAMOND: Robots Note Data Centers and Climate Change Northeast Mississippi Daily Journal",
+      "summary": {
+        "phenomenon": "인공지능 로봇의 관점에서 데이터센터의 에너지 소비와 기후변화 문제의 연관성이 조명되었습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "로봇",
+        "데이터센터",
+        "기후변화",
+        "인공지능",
+        "에너지소비"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "164",
+      "title": "재무부, 기후변화 대응을 위해 조성된 수십억 달러 추적 불가",
+      "original_title": "Treasury unable to trace billions raised for climate change response - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE11MUp4Njl5UE1oNHpkdnBFWERrUHpmeTZBVEk1NHFyS2loZ09nQjZ4MnpzWHIwLXdaRlFj?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T07:30:11",
+      "description": "Treasury unable to trace billions raised for climate change response Howl.Link",
+      "summary": {
+        "phenomenon": "재무부가 기후변화 대응 목적으로 조성된 수십억 달러 규모 자금의 사용처를 추적하지 못하고 있습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "재무부",
+        "기후변화 대응",
+        "자금 추적",
+        "기후 기금",
+        "재정 투명성"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "165",
+      "title": "기후변화로 암컷 거북이 늘어나고 있지만 멸종 위기에 처할 수 있다 - BBC 와일드라이프 매거진",
+      "original_title": "Climate change is favouring female turtles – and it could leave them at risk of extinction - BBC Wildlife Magazine",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR1BHandsQzJzOHpRY3Z6UFdlbXJTNFgzd0FpdEtXbUdRMXp3XzhrLUotTkZLV0VrbUhjdGhKQUJYbkcxY1o0bjlZY0RuMU5YUGJLN3A5ZVl4cG5qYzktZzdna3RsVThlRXExTGM0Xzd5cUFXaGttTmNvbGM4d2lWZlNTT2RyZkdPUnRMc1JB?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T09:18:00",
+      "description": "Climate change is favouring female turtles – and it could leave them at risk of extinction BBC Wildlife Magazine",
+      "summary": {
+        "phenomenon": "기후변화의 영향으로 암컷 거북의 부화 및 개체 수가 증가하는 현상이 나타났습니다.",
+        "cause": "기후변화의 영향으로 발생했으나, 세부 과학적 메커니즘은 기사에서 언급되지 않음",
+        "outlook": "극단적인 성비 불균형 등으로 인해 거북 개체군이 멸종 위기에 처할 위험이 있습니다."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "기후변화",
+        "바다거북",
+        "멸종위기",
+        "암컷",
+        "성비불균형"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "166",
+      "title": "기후변화로 전 세계 식량 수확량이 급감하고 있다. 바이엘-페어와이즈의 유전자 교정 작물 파트너십이 이를 반전시킬 수 있다 - 제네틱 리터러시 프로젝트",
+      "original_title": "Climate change is sharply reducing global food yields. The Bayer-Pairwise gene-edited crops partnership could reverse that - Genetic Literacy Project",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNM1A5X2NGV1BERTZhS3FJbE1QbS02QkFScFR6aFk3Zk52S2hYYzRrN3RCMEJGT19wTTBjMnUwU3M3NEdYRkJIemlObzBvVjg1Rk40WnZ6OEJCRno2M0tHM3QxNlRBOWY4Ql9KSFFmVUZFcWcwR2gxZ0JOYkRfVzZEb25SX1I5VG1VNGdGemlkaFgzWHBES3lYTlRGQmxONHoyNWRRUXFVMXQwb1ZsdFlzX0htSEVibTFadzRBTjRlWklrWUF3Y29BY0pQNFB1NHNNWlJuMUFTN2pUNmxwVDVoOW5tb0o2ZXR6eGR4MHZwTUZ4WUtIZFB4dERKbUc?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T05:26:05",
+      "description": "Climate change is sharply reducing global food yields. The Bayer-Pairwise gene-edited crops partnership could reverse that Genetic Literacy Project",
+      "summary": {
+        "phenomenon": "기후변화로 인해 전 세계 식량 수확량이 급격히 감소하고 있습니다.",
+        "cause": "기후변화가 원인이나, 구체적 기작은 기사에서 언급되지 않음",
+        "outlook": "바이엘(Bayer)과 페어와이즈(Pairwise)의 유전자 교정 작물 파트너십을 통해 수확량 감소 추세를 반전시킬 수 있을 것으로 전망됩니다."
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "기후변화",
+        "식량 수확량",
+        "유전자 교정 작물",
+        "바이엘",
+        "페어와이즈"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "167",
+      "title": "스티브의 과학: 기후 변화와 알레르기 - KTVE – myarklamiss.com",
+      "original_title": "Science with Steve: Climate change & allergies - KTVE – myarklamiss.com – Your ArkLaMiss News Source",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdlMxT0h1VTJMaEx1TDl2b1Q0NjRLM01UOGZDRUE3RWRxTVR0X2FrQks4MXp2UThZd3drM1FZMllPa1o3SjJSYWZDeVgxb3JQNEN2QmoyM29KVjlDMmNrNktPaG9SbGNPNktFYlJ2OWZ3QWRCeGFwOWl4eW9rRzRJb085bEhNSkZQQ2NHNkRRVQ?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T06:59:15",
+      "description": "Science with Steve: Climate change & allergies KTVE – myarklamiss.com – Your ArkLaMiss News Source",
+      "summary": {
+        "phenomenon": "기후변화와 알레르기 유발 현상 간의 과학적 연관성이 다루어졌습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "기후변화",
+        "알레르기",
+        "과학",
+        "건강",
+        "환경"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "168",
+      "title": "부채, 기후변화, AI, 전쟁: 세계 경제 변화의 새로운 동인 - 아탈라야르",
+      "original_title": "Debt, climate change, AI and war: new drivers of change in the global economy - Atalayar",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMzQxeUVacVlTSXBsN0ZvR29BdFF2S3NxU0FZVFlUbFBkUEIweHVYQ29GcHUtYWwtZ3UtQkM0X2RweHJpOFpZanNmQlRLUXlnMXNmVFZwN000M2R4UDNhN1JyVDFJQlpVbTFSa0djWDJTdlBJcFd3a3dLOFVRU3YwdVZZanFyTkVYdk9KMEZoS21iMjFfbDVuSnRXZ1JUOEFmOFpHSzBQRXNQcVRkbDR2dGc5eUpkWVQxSGk5Z2ZlTTRxLXBjRFUwSndhOE85aUhndURz?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T07:21:32",
+      "description": "Debt, climate change, AI and war: new drivers of change in the global economy Atalayar",
+      "summary": {
+        "phenomenon": "부채, 기후변화, 인공지능(AI), 전쟁이 세계 경제의 새로운 변화 동력으로 지목되었습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "이들 요인이 복합적으로 작용하여 세계 경제 구조를 변화시킬 것으로 전망됩니다."
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "기후변화",
+        "부채",
+        "인공지능",
+        "전쟁",
+        "세계경제"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "169",
+      "title": "세상은 우리 없이도 기후변화를 해결하고 있다 | 펜라이브 독자 투고",
+      "original_title": "The world is solving climate change without us | PennLive letters - PennLive.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWm1wcncxdGtYUF9ReFd6S1VhWVMtZDZEdHNnWXFUTEt5UXlrMGdzcDBja3ZFbUw4bnlfbDM2VVB1SHpONVByY3lVcFBOMk1waDFOa2tjeUxSLVdVREVfVGRMTlFrN004SDhnZzRpbURnU0VEazdicjh1S1hBR0JXU1lCX19Yd2F5aTBIQlVnOHVQSHlGbkh4Yk5MRnlwUTlud3c2NzlZNVBIc2RSaFE?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T13:00:00",
+      "description": "The world is solving climate change without us | PennLive letters PennLive.com",
+      "summary": {
+        "phenomenon": "특정 국가나 주체(우리)의 동참 없이도 세계가 독자적으로 기후변화 대응을 진행하고 있다는 견해가 제기되었습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "기후변화",
+        "기후대응",
+        "국제사회",
+        "탄소감축",
+        "독자투고"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "170",
+      "title": "기후 변화와 정부 정책, 서사하라 및 모로코의 유목 생활 위협 - 오스칼루사 헤럴드",
+      "original_title": "Climate change and government policies threaten nomadic life in Western Sahara and Morocco - Oskaloosa Herald",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQLUxielVnb0NrbWUxZlBQQmJWa1p0LUVKdjhBS2U5aERBX0ozUmJBdWMxMERIZHlrZFQ3bzVENDcyX1NadVluQ3Z4Z3J1UlBkejRwSzFuWVhSdjdwT2xvbEJSVkswcUN5TDdWTlhpTTdjRVEyZFU0aDVOVVpaRlM0X0hCcnU2RDMyUEJrUy12N2lFb1lja0tUMldkNlhfbXpEQjdGMkQ2Yk9jMTlraDVYdm0zVkFRbC1GUldEOUZraXRwSlhCT2N2WWRrNDZvWTBfRlE2UlMwMC1lWVNfTFFVSy1XRmdBWDBHY0JKb0R6REV6dWdkMFl6SGhNTm4zWGo2SHFjYVFvb2FHa3g5NEhVbzBhVQ?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T06:00:36",
+      "description": "Climate change and government policies threaten nomadic life in Western Sahara and Morocco Oskaloosa Herald",
+      "summary": {
+        "phenomenon": "서사하라와 모로코 지역의 전통 유목 생활 양식이 심각한 위협을 받고 있습니다.",
+        "cause": "기후변화와 정부의 규제 정책이 복합적 원인으로 작용했습니다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "기후변화",
+        "정부정책",
+        "유목생활",
+        "서사하라",
+        "모로코"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "171",
+      "title": "선거 결과 완료, 기후 행동은 계속된다 - 앨러미다 포스트",
+      "original_title": "Election Results Complete, Climate Action Continues - Alameda Post",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTHV6dWdYWERnSW1YYk1kN3VEa2pXT0xxOFhuVWNQSjRBaDh2ZTdqY0cwVVJ1V1lnVlJRbmJDTGl6T0ZweWxtcmZGNElkWGRDQVZZZ09yYUVqVDNOREtENlRPWU5yeG43eXNTTVp1OHpBVmIwTzRGVERSaXhsNFk2cWlJZFllQmgtcjFZV3dSS2IxRWRzRUE?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T15:51:18",
+      "description": "Election Results Complete, Climate Action Continues Alameda Post",
+      "summary": {
+        "phenomenon": "앨러미다에서 선거 결과가 완료되었으며 기후 행동이 지속되고 있다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기후 행동이 계속 이어질 것으로 나타났으나 구체적인 전망은 기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "선거 결과",
+        "기후 행동",
+        "기후 정책",
+        "앨러미다",
+        "환경 정책"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "172",
+      "title": "기후 변화와 자연 손실로 2040년대까지 영국 연간 식료품비 60억 달러 이상 증가할 수 있어: 보고서",
+      "original_title": "Climate change, nature loss could add over $6B to annual UK food bills by 2040s: Report - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN2RvVHg3QXdtODlNdXJTYU5wWkhybXhqNGtKX3hVdDJkZnRyUk9zRkItYWZjWGRGMmZ1SFBNMDU5Q1FOclRhakJkV0tYR1p5MkZqNVlLd2o4X2RYOWMzbDhLXzZxaVlMSDhqQWN0Wmg4Y1hYZGstdkZIaGs2UDlvcHpEMzFDTjh2bVY3MmJ5RGtNenFOOThqR2NfeEw1TVhDclFSWGRlTXVIbWVBYlNCTWZ1cXFEN1d4a0ZDNXpoZTVjdw?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T12:53:54",
+      "description": "Climate change, nature loss could add over $6B to annual UK food bills by 2040s: Report Anadolu Ajansı",
+      "summary": {
+        "phenomenon": "한 보고서에 따르면 영국의 연간 식료품비가 2040년대까지 60억 달러 이상 증가할 수 있다.",
+        "cause": "기후 변화와 자연 손실이 원인으로 지목되었다.",
+        "outlook": "2040년대까지 영국 소비자들이 부담해야 할 연간 식료품비가 60억 달러 이상 늘어날 수 있다."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "기후변화",
+        "자연손실",
+        "식료품비",
+        "영국",
+        "물가상승"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "173",
+      "title": "지구 온난화에서 구름의 역할 - SWI swissinfo.ch",
+      "original_title": "The role of clouds in global warming - SWI swissinfo.ch",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTTR2QmdsbWdFVmxrRG1CRGlNbEllMVNWTzZhaDVLOElzU3VpM3UyNDJFWmVJWTgzUVhrcnc4QXFpby1mT1JTeEd1QXNacTU4OEJOTkI2dGRFWEFQN0Z5TVY0UlFJWi1KSW9YSkQ2STFicW45X3hZV3BxMEdDdGxVYnR1S0tZLWZ6dUlzc2tHMl9lM243TEtPa1R3?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T09:00:00",
+      "description": "The role of clouds in global warming SWI swissinfo.ch",
+      "summary": {
+        "phenomenon": "지구 온난화 과정에서 구름이 수행하는 역할이 조명되었다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "구름",
+        "지구 온난화",
+        "기후 변화",
+        "온실 효과",
+        "대기 과학"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "174",
+      "title": "영국, 비현실적이라며 무공해차(ZEV) 의무화 축소 추진… 기후변화 비상사태는 어쩌나?",
+      "original_title": "UK To Slash ZEV Mandate As Unrealistic - But What About The Climate Change Emergency? - AutoSpies",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5zcnNjaktnclhVQkpVcXl6UjFXR1RRRGJvSnlfUGxHVnN4RU5XNmMwbWpaaHpSOUt0YW0zcm5QOXlZWXRwX2JqcXdacGxsN09pUkthZ3FuRXNRTGQxM3MzVkRDZjVIRWNtN19yVTl3?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T12:51:26",
+      "description": "UK To Slash ZEV Mandate As Unrealistic - But What About The Climate Change Emergency? AutoSpies",
+      "summary": {
+        "phenomenon": "영국 정부가 무공해차(ZEV) 의무화 정책 축소를 추진하고 있다.",
+        "cause": "기존의 의무화 정책이 비현실적이라는 이유 때문이다.",
+        "outlook": "기후변화 비상사태 대응에 차질이 생길 수 있다는 우려가 제기되나, 구체적인 결과는 기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "영국",
+        "무공해차 의무제",
+        "기후변화",
+        "전기차",
+        "규제 완화"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "175",
+      "title": "기후 변화와 정부 정책, 서사하라와 모로코의 유목 생활을 위협하다 - 오텀와 커리어",
+      "original_title": "Climate change and government policies threaten nomadic life in Western Sahara and Morocco - Ottumwa Courier",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNQ1EwNl9LaVU3YVFiM2xGYXNRMmRWS2stdEpkSTVFWWhXNW8tMkRiU3hzVS13bnFmaGszdmxmUllDWTZqYnRpMjFuQUMtLVIxTnQ1ckJ4YTVsQWZQcUJVdFBRUHJOclMzX0FQY1ByU19UVDV5VWJaTlh3ZGZNUVFPbHh1OTZsVnQyY1RFV053Nmx1WWt3VlQ0Nmpoay1OLUliUkdLWVRYQ1JHR05tQ1FSNkNJS1JMTmxxcFU2TlZwSjlUaE5mTjJCdzdENVdNRHZuYWhBRXFMUkRyTWtyTnh4NjNtZFNzSUdMeTY1dXBDVVo2ZGdiV2R4ekZVcU9idW5JV3F3XzVnLTNHZWE2S1lVRnlrVDlvNmhNSHc?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T06:00:36",
+      "description": "Climate change and government policies threaten nomadic life in Western Sahara and Morocco Ottumwa Courier",
+      "summary": {
+        "phenomenon": "서사하라와 모로코 지역의 전통적인 유목 생활이 위협받고 있다.",
+        "cause": "기후 변화와 정부 정책이 주요 원인이다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "기후변화",
+        "유목생활",
+        "정부정책",
+        "서사하라",
+        "모로코"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "176",
+      "title": "기후변화와 오염, 아프가니스탄 수백만 명 어린이의 건강과 미래 위협 - 8AM 미디어",
+      "original_title": "Climate Change and Pollution Threaten Health and Future of Millions of Children in Afghanistan - 8AM Media",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRzl2TmNTaEFZbHRtRTRwTlBoQ2FZRl9UWDdVZEdwOEl2cUQ1YmZfU09meUZrejJMd0lpN0ZwRWFjWUtPRlIwUXE1Q3dhRkZaNE9mZmtBLWQ4bnVxSzV4aG9QZGNfanJnTlpFRHVTSkZvLXFYNXBMTHNOcEs2aGJhYjZ3QQ?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T05:31:55",
+      "description": "Climate Change and Pollution Threaten Health and Future of Millions of Children in Afghanistan 8AM Media",
+      "summary": {
+        "phenomenon": "아프가니스탄에서 수백만 명의 어린이 건강과 미래가 위험에 직면해 있다.",
+        "cause": "기후변화와 환경 오염으로 인해 발생하고 있다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "기후변화",
+        "환경오염",
+        "아프가니스탄",
+        "어린이 건강",
+        "보건위기"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "177",
+      "title": "카니, 트럼프의 G20 정상회의 의제에서 기후변화 제외된 데 캐나다 '유감' 표명",
+      "original_title": "Carney says Canada 'regrets' that climate change not on agenda at Trump's G20 summit - OrilliaMatters.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU0tQMDRqb2l3bWJUVnBrbE9fQnZqODJyUlo4ejFoaU4wWkF3VmI4T2NrTjFFLU5rVGwzc01uMnNGSThUSUQzV280eDZsOEV2cmI5OGl1QnltZzBCSjc2Vl9uS2JpeUd3aEV2UUVrcHhXOFZ0STNWZHc1a3NuTm1IdFYyRDJ2azBIdEl5bWw4TWY5R041VkNHY19YVHZvdmdUalFlU0NsZS1ldWdVTUVTdDVmbmtoODRpcVpsbWp3YmVIaDVvLUNoWnpNaGM?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T15:13:37",
+      "description": "Carney says Canada 'regrets' that climate change not on agenda at Trump's G20 summit OrilliaMatters.com",
+      "summary": {
+        "phenomenon": "트럼프의 G20 정상회의 의제에서 기후변화가 제외된 데 대해 캐나다 측의 카니가 유감을 표명했다.",
+        "cause": "트럼프의 G20 정상회의 주요 의제에 기후변화 문제가 포함되지 않았기 때문이다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "기후변화",
+        "캐나다",
+        "G20 정상회의",
+        "트럼프",
+        "카니"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "178",
+      "title": "웨일스 수석장관, 넷제로 계획이 웨일스의 '도전 과제의 규모'를 보여준다고 밝혀 - BBC",
+      "original_title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PRzZJaFRyVG5yRmdzNEo2VTdtdEhKNC1yRXdJWWo4Zy1rZzNwRzVNWU15cE1pYkNmSlpoa0xkZVVWbGNBRlZLX0llTjNQWjhKWDdERE1mN1ZxeG8?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T14:10:23",
+      "description": "Net zero plan shows 'scale of the challenge' for Wales, says first minister BBC",
+      "summary": {
+        "phenomenon": "웨일스 수석장관은 넷제로 계획이 웨일스가 마주한 거대한 도전 과제의 규모를 보여준다고 밝혔다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "넷제로",
+        "탄소중립",
+        "웨일스",
+        "기후변화",
+        "도전과제"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "179",
+      "title": "두바이 전시, 식민지 유산과 기후변화에 맞서기 위해 신화를 탐구하다 - 더 내셔널",
+      "original_title": "Dubai exhibition explores mythology to confront colonial legacy and climate change - The National",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUFlPZmlQQldLZ0JfNm43ZGZaYmRadGlvY3ZUSXQ3VzZnUXVqWkx5NEEyaGFvS0tCUW5KWDRaeVJzNnNLN19jSFl3OHk5WmZSUWJJNmx6ZHRMRVp6WkZ2VDltdnFmNlRpb2lYR1ZkRFd5bTF5enhaN1NiTkpzcWNrQWFLR2liUUJIZzFpR0l6Ul9QbHRTNE1PcnVNMG42OU9Lc3JhQVpyeUZ5ZTlBNnNsLWxFbE5saTRLQlRLQy00UkRJUnYtdHgzMnM2cngtcGtKUTlJZlE4Y21aa3YtSE9JbXFGMUU?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T03:08:46",
+      "description": "Dubai exhibition explores mythology to confront colonial legacy and climate change The National",
+      "summary": {
+        "phenomenon": "두바이에서 신화를 탐구하여 기후변화와 식민지 유산에 대응하는 전시회가 개최되었다.",
+        "cause": "식민지 유산과 기후변화 문제에 맞서기 위한 예술적 배경에서 기획되었다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "두바이",
+        "전시회",
+        "신화",
+        "식민지 유산",
+        "기후변화"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "180",
+      "title": "노스웨스트 준주 정부(GNWT)의 에너지 및 기후변화 전략, 실천 방안 턱없이 부족: 얼터너티브스 노스 - 옐로나이퍼",
+      "original_title": "GNWT’s energy and climate change strategy offers too little action: Alternatives North - Yellowknifer",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNGR4QnU4czhZZWhMM2p1TFdrM214eURWcnZGRHE4S1dnRThuMllpbk82dWxHMzZyRXpkR1pPSnpRQ1E0TldyZExNbzJLYXc5OTRwWk9nZ3NLbldWM2V4OTRzbkV5V1ZCTEFCZzRpaUpqQzEtcktIdkVTNlg1NUM3aTB2ZUNicVpZcVlSV05LVVNhRnplNE9aR0owS0U1QlUyR0doRjJYd05SaDlOam8xZXJrUVJ2VE5QeUZoa2d3?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T13:54:21",
+      "description": "GNWT’s energy and climate change strategy offers too little action: Alternatives North Yellowknifer",
+      "summary": {
+        "phenomenon": "시민단체 '얼터너티브스 노스'는 캐나다 노스웨스트 준주 정부(GNWT)의 에너지 및 기후변화 전략의 실천 방안이 턱없이 부족하다고 비판했다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "노스웨스트준주정부",
+        "기후변화전략",
+        "에너지전략",
+        "기후행동",
+        "얼터너티브스 노스"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "181",
+      "title": "기후변화와 정부 정책, 서사하라와 모로코의 유목 생활 위협해",
+      "original_title": "Climate change and government policies threaten nomadic life in Western Sahara and Morocco - Temple Daily Telegram",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR2llZlJlNGxMMlBfekdQY0pxYnk1VGwteFBzQW5jbzc5VWgtVklOYm9LV3NRZTZQWkEyYU1NNFA0cDdJdlpsTk5pZUozV1EySmIyRW9oSFRteWpQNF9ac2VJc0MzaW5VWGFqZG5uQXNZQzNfaVRoQ20xVXpKSGVJQmdIRVhMS19JeVpTaW1FUTU?oc=5",
+      "source": "google_climate_en",
+      "published_at": "2026-12-15T06:18:17",
+      "description": "Climate change and government policies threaten nomadic life in Western Sahara and Morocco Temple Daily Telegram",
+      "summary": {
+        "phenomenon": "서사하라와 모로코 지역에서 전통적인 유목 생활이 위협받고 있습니다.",
+        "cause": "기후변화와 정부 정책이 복합적인 원인으로 작용하고 있습니다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "기후변화",
+        "유목생활",
+        "서사하라",
+        "모로코",
+        "정부정책"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "182",
+      "title": "콜롬비아대, 탄소 배출량 두 자릿수 감소 보고했으나 실제로는 16% 증가 - 컬럼비아 데일리 스펙테이터",
+      "original_title": "Columbia reported a double-digit decline in its carbon emissions. Emissions actually increased by 16 percent. - Columbia Daily Spectator",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNM1FGUWlZOVdrcnYyT09uTmFUWnNHNXBtS0luTmYzRzRTek1QRE9pako3ZkVvOGlWSEdIS3V6VUxPT0Z4ck5jVlY2S0s3Z1lROVZxZFllS0FJcXFLWllFMDBKNE9fcmQxUWJLM0ZLTFpYTHJPZzlmZUdyNndHc2R2RmIwOGFCVzZXc0RZVkJVM0FNZFRuVFc5RHR6ZWt1cVJlbmpUWE5WSkdxVGlxdGNqdTQtZmt5TWNmRjBsSDdKWWRTd015bUM0QnE0d1h6cTNxV0RjcUF6enVWU3FtLUhEX0NjQjZwLVpkSWxSSnRYZw?oc=5",
+      "source": "google_carbon_en",
+      "published_at": "2026-12-15T04:48:45",
+      "description": "Columbia reported a double-digit decline in its carbon emissions. Emissions actually increased by 16 percent. Columbia Daily Spectator",
+      "summary": {
+        "phenomenon": "컬럼비아 대학교가 탄소 배출량을 두 자릿수 줄였다고 보고했으나, 실제로는 배출량이 16% 증가한 것으로 드러났습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "콜롬비아 대학교",
+        "탄소 배출량",
+        "배출량 증가",
+        "온실가스",
+        "기후변화"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "183",
+      "title": "마리코, 재생에너지 비중 77.3%로 확대… 잘가온 및 페룬두라이 공장 탄소중립 달성 - 바이오에너지 타임스",
+      "original_title": "Marico raises renewable energy share to 77.3%, Jalgaon and Perundurai plants turn carbon neutral - BioEnergy Times",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPazBENXp5MDNwb194LXRTNm12Y0xrVHFSQWlBZkxzZE9COVZJNC0wTzNRZWVDdVRJOVUtQTBSTzg4d211aE5NYkQxWGFTRmVMdGxVTTdLQnhDdE9zc3BkaVdIUEVoWXhnaHp6Y0hOOFNacVFMOVRrU1M3RHU2TkRpNkdaSktObWM5YVFwWkNyN0lIeDZ5RW5PLWNGMnNYMkRBd1g5NnQ2MklvOHhGamgyQVkxTld4dkZlVE44Ty1TRQ?oc=5",
+      "source": "google_carbon_en",
+      "published_at": "2026-12-15T07:29:31",
+      "description": "Marico raises renewable energy share to 77.3%, Jalgaon and Perundurai plants turn carbon neutral BioEnergy Times",
+      "summary": {
+        "phenomenon": "기업 마리코(Marico)가 재생에너지 사용 비중을 77.3%로 확대했으며, 잘가온 및 페룬두라이 공장이 탄소중립을 달성했습니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "마리코",
+        "재생에너지",
+        "탄소중립",
+        "에너지 전환",
+        "친환경 공장"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "184",
+      "title": "웨일스 제1장관, 넷제로 계획은 웨일스가 직면한 '도전의 규모' 보여줘",
+      "original_title": "Net zero plan shows 'scale of the challenge' for Wales, says first minister",
+      "url": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
+      "source": "bbc_science",
+      "published_at": "2026-12-15T14:10:23",
+      "description": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
+      "summary": {
+        "phenomenon": "웨일스 제1장관은 자금 지원과 긴급하고 조율된 조치 없이는 웨일스가 넷제로(탄소 순배출 제로)를 달성할 수 없다고 밝혔습니다.",
+        "cause": "넷제로 목표에 도달하기 위해 필요한 긴급한 실행 계획과 필수 자금이 충분히 마련되지 않았기 때문입니다.",
+        "outlook": "긴급하고 조율된 조치와 자금 확보가 이루어지지 않을 경우 웨일스의 넷제로 목표 달성이 불가능할 것으로 전망됩니다."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "넷제로",
+        "웨일스",
+        "탄소 배출",
+        "자금 지원",
+        "기후 과제"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "185",
+      "title": "가디언 텔레톤, 자선 모금액 25만 파운드 돌파에 기여",
+      "original_title": "Guardian telethon helps push charity appeal donations beyond £250,000",
+      "url": "https://www.theguardian.com/society/2026/dec/15/guardian-telethon-charity-appeal-donations",
+      "source": "guardian_climate",
+      "published_at": "2026-12-15T15:01:38",
+      "description": "Readers call team of journalists with donations to help poorer communities devastated by floods, drought and firesDonate to the charity appeal hereMore than £250,000 has been raised so far by generous readers for this year’s annual Guardian charity appeal, which is in support of poorer communities devastated by severe floods, drought and fires.The figure includes £21,000 raised over the phones at last Saturday’s annual telethon, during which readers called in with donations to a 40-strong team o",
+      "summary": {
+        "phenomenon": "가디언의 연례 자선 모금에서 지난 토요일 텔레톤으로 모금된 21,000파운드를 포함해 현재까지 250,000파운드 이상의 기부금이 모였습니다.",
+        "cause": "심각한 홍수, 가뭄, 산불 등으로 피해를 입은 빈곤층 지역사회를 지원하기 위해 독자들의 기부가 이어졌기 때문입니다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "positive",
+      "keywords": [
+        "가디언",
+        "자선 모금",
+        "텔레톤",
+        "기부",
+        "기후 피해"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "186",
+      "title": "스코틀랜드, 영국의 전기차 목표 축소 계획에 반대 방침",
+      "original_title": "Scotland to oppose Burnham’s plans to cut UK electric vehicle targets",
+      "url": "https://www.theguardian.com/environment/2026/dec/15/scotland-oppose-burnham-plans-cut-uk-electric-vehicle-targets",
+      "source": "guardian_climate",
+      "published_at": "2026-12-15T13:59:24",
+      "description": "Exclusive: Prime minister’s proposals hang in balance as they need approval of Scottish and Welsh governmentsUK politics live – latest updatesAndy Burnham’s plans to cut the UK’s electric vehicle targets have been left in the balance after the Scottish government decided to oppose them, putting Downing Street on a collision course with Holyrood.Sources say the SNP government will reject proposals formulated in Westminster to reduce the proportion of EVs that car companies have to sell from 80% t",
+      "summary": {
+        "phenomenon": "스코틀랜드 정부가 영국의 전기차 판매 의무 비율(기존 80%) 축소 제안에 반대 입장을 표명하면서 정책 추진이 불투명해졌습니다.",
+        "cause": "영국 정부(웨스트민스터)가 전기차 보급 목표를 완화하려 했으나, 정책 승인 권한을 가진 스코틀랜드 정부(SNP)가 이에 반대하면서 갈등이 발생했습니다.",
+        "outlook": "영국 중앙정부와 스코틀랜드 정부 간의 대립이 불가피해졌으며, 전기차 목표 축소 계획의 통과 여부가 불확실한 상태에 놓이게 되었습니다."
+      },
+      "sentiment": "neutral",
+      "keywords": [
+        "스코틀랜드",
+        "전기차",
+        "목표 축소",
+        "영국 정부",
+        "정책 갈등"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "187",
+      "title": "번햄, 기후위기 규모에 대한 '코로나식 브리핑' 개최 촉구받아",
+      "original_title": "Burnham urged to hold Covid-style briefing on scale of climate crisis",
+      "url": "https://www.theguardian.com/environment/2026/dec/15/calls-for-burnham-covid-style-briefing-climate-crisis",
+      "source": "guardian_climate",
+      "published_at": "2026-12-15T06:00:14",
+      "description": "Seventy-five MPs tell PM that expert-led briefing is best way to explain threat and encourage public to actThe government must “level with people” about the scale of the threat posed by climate and nature breakdown, MPs have said.Seventy-five cross-party MPs have written to the prime minister calling on him to hold a Covid-style briefing on the threat posed by the climate and nature crisis. Continue reading...",
+      "summary": {
+        "phenomenon": "영국의 75개 초당파 의원들이 총리에게 기후 및 자연 파괴 위협에 대응하기 위한 전문가 주도의 '코로나식 대국민 브리핑' 개최를 촉구하는 서한을 보냈습니다.",
+        "cause": "기후와 자연 붕괴 위기의 심각성을 국민들에게 투명하게 알리고 대중의 행동을 이끌어내기 위함입니다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "기후위기",
+        "코로나식 브리핑",
+        "국회의원",
+        "기후 위협",
+        "정부 대책"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "188",
+      "title": "금융 위기의 시대, 영국이 수백만 파운드를 절약할 수 있는 간단한 방법이 있다. 우리는 이에 집중해야 한다 | 미누슈 샤피크",
+      "original_title": "In this time of financial crisis, there is a simple way for Britain to save millions. We must focus on it | Minouche Shafik",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/15/britain-financial-crisis-save-cuts-climate-employment-defence-health",
+      "source": "guardian_climate",
+      "published_at": "2026-12-15T10:00:18",
+      "description": "We pay dearly for short-termism and cuts on climate, employment, defence and health. Prevention isn’t just better than cure – it’s vastly cheaperChancellor John Healey did something bold in his budget – he created a new category of public spending for prevention, to try to overcome governments’ perennial bias towards short-term pressures at the expense of investments that pay off over time.Almost every year, sound investments that would improve the efficiency and performance of the NHS and save ",
+      "summary": {
+        "phenomenon": "영국 재무장관 존 힐리가 예산안에서 장기적 투자 효과를 고려하여 '예방(prevention)'을 위한 새로운 공공 지출 항목을 신설했습니다.",
+        "cause": "기후, 고용, 보건 등의 분야에서 단기적 압박에 치우쳐 예산을 삭감하는 관행이 장기적으로 더 큰 비용을 초래하며, 사후 치료보다 사전 예방이 훨씬 저렴하기 때문입니다.",
+        "outlook": "기사에서 언급되지 않음"
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "재정위기",
+        "예방투자",
+        "단기주의",
+        "기후",
+        "공공지출"
+      ],
+      "language": "en",
+      "category": "international"
+    },
+    {
+      "id": "189",
+      "title": "미 환경보호청(EPA), 기후 위기 및 환경 오염 대응의 핵심 도구인 웹 아카이브 폐쇄",
+      "original_title": "The EPA is shuttering its web archive – a critical tool in fighting the climate crisis and pollution",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
+      "source": "guardian_climate",
+      "published_at": "2026-12-15T16:00:01",
+      "description": "Researchers, historians and activists are calling on the agency to reverse its decision, saying it will make it more difficult to fight for environmental justiceThe US Environmental Protection Agency (EPA) is planning to shut down a massive public archive of records that chronicles decades of the agency’s policies and responses to environmental disasters. The searchable database of more than 116,000 documents published from the 1990s through the 2010s will be wiped from the EPA’s website on 31 D",
+      "summary": {
+        "phenomenon": "미국 환경보호청(EPA)이 1990년대부터 2010년대까지의 정책 및 환경 재난 대응 기록 116,000건 이상이 담긴 대규모 검색형 웹 아카이브를 12월 31일에 폐쇄할 계획입니다.",
+        "cause": "기사에서 언급되지 않음",
+        "outlook": "아카이브가 폐쇄되면 수십 년간의 방대한 공공 데이터가 삭제되어 연구자, 역사학자, 활동가들이 환경 정의를 위해 활동하고 대응하는 데 큰 어려움을 겪을 것으로 보입니다."
+      },
+      "sentiment": "negative",
+      "keywords": [
+        "미국 환경보호청",
+        "웹 아카이브",
+        "기후 위기",
+        "환경 오염",
+        "환경 정의"
+      ],
+      "language": "en",
+      "category": "international"
+    }
+  ],
+  "summary": {
+    "total_count": 189,
+    "domestic_count": 151,
+    "international_count": 38,
+    "top_keywords": [
+      "탄소중립",
+      "재생에너지",
+      "기후변화",
+      "한미약품",
+      "LS전선"
+    ],
+    "sentiment_breakdown": {
+      "positive": 128,
+      "negative": 35,
+      "neutral": 26
+    }
+  },
+  "period": "morning",
+  "period_label": "오전"
+}
