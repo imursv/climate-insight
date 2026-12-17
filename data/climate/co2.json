@@ -3,7 +3,7 @@
   "source": "NOAA_GML",
   "location": "Mauna Loa Observatory, Hawaii",
   "source_url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_daily_mlo.csv",
-  "collected_at": "2026-12-16T18:36:30.564100",
+  "collected_at": "2026-12-17T03:06:55.786584",
   "unit": "ppm",
   "latest_daily": {
     "date": "2026-12-15",
@@ -11,8 +11,8 @@
   },
   "latest_monthly": {
     "year": 2026,
-    "month": 8,
-    "co2_ppm": 424.68
+    "month": 9,
+    "co2_ppm": 425.14
   },
   "daily_data": [
     {
@@ -139,11 +139,6 @@
   "monthly_data": [
     {
       "year": 2024,
-      "month": 9,
-      "co2_ppm": 420.58
-    },
-    {
-      "year": 2024,
       "month": 10,
       "co2_ppm": 422.33
     },
@@ -180,7 +175,7 @@
     {
       "year": 2025,
       "month": 5,
-      "co2_ppm": 427.01
+      "co2_ppm": 427.0
     },
     {
       "year": 2025,
@@ -195,7 +190,7 @@
     {
       "year": 2025,
       "month": 8,
-      "co2_ppm": 422.98
+      "co2_ppm": 422.97
     },
     {
       "year": 2025,
@@ -205,42 +200,42 @@
     {
       "year": 2025,
       "month": 10,
-      "co2_ppm": 424.65
+      "co2_ppm": 424.63
     },
     {
       "year": 2025,
       "month": 11,
-      "co2_ppm": 426.37
+      "co2_ppm": 426.35
     },
     {
       "year": 2025,
       "month": 12,
-      "co2_ppm": 427.29
+      "co2_ppm": 427.28
     },
     {
       "year": 2026,
       "month": 1,
-      "co2_ppm": 427.97
+      "co2_ppm": 427.95
     },
     {
       "year": 2026,
       "month": 2,
-      "co2_ppm": 428.38
+      "co2_ppm": 428.36
     },
     {
       "year": 2026,
       "month": 3,
-      "co2_ppm": 428.46
+      "co2_ppm": 428.47
     },
     {
       "year": 2026,
       "month": 4,
-      "co2_ppm": 428.65
+      "co2_ppm": 428.68
     },
     {
       "year": 2026,
       "month": 5,
-      "co2_ppm": 428.49
+      "co2_ppm": 428.54
     },
     {
       "year": 2026,
@@ -250,12 +245,17 @@
     {
       "year": 2026,
       "month": 7,
-      "co2_ppm": 426.05
+      "co2_ppm": 425.98
     },
     {
       "year": 2026,
       "month": 8,
-      "co2_ppm": 424.68
+      "co2_ppm": 424.76
+    },
+    {
+      "year": 2026,
+      "month": 9,
+      "co2_ppm": 425.14
     }
   ]
 }
