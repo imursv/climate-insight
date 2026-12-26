@@ -1,11 +1,11 @@
 {
   "date": "2026-12-26",
   "metadata": {
-    "collected_at": "2026-12-25T16:10:05.179093",
-    "total_articles": 33,
+    "collected_at": "2026-12-26T03:09:53.725753",
+    "total_articles": 45,
     "sources": {
-      "korean": 24,
-      "international": 9
+      "korean": 33,
+      "international": 12
     },
     "sentiment_distribution": {
       "positive": 0,
@@ -538,6 +538,200 @@
       "published_at": "2026-12-25T06:00:46",
       "collected_at": "2026-12-25T15:25:31.073078",
       "keywords_matched": [],
+      "translation": null,
+      "sentiment": null,
+      "keywords": null
+    },
+    {
+      "id": "e4fb9c10360b6306",
+      "title": "겨울이 사라지고 있다⋯기후변화에 흔들리는 농업의 미래 - 홍성신문",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NazV1bXNYSXpQM3NXaGtfVlpXWWNEdVFzb3MtcEdDQW0tc1VBM3RoRHdoRm5wR0lCcks3X0JwRktENkVMQUVMZUJXYkY2M0lkbFkxMnNKMGJzd0hJakhwUXZsdl9LcTVzTVc2bUhwZWUyVW5f?oc=5",
+      "summary": null,
+      "source": "google_climate_ko",
+      "language": "ko",
+      "published_at": "2026-12-26T02:01:36",
+      "collected_at": "2026-12-26T02:49:53.799770",
+      "keywords_matched": [
+        "기후변화"
+      ],
+      "translation": null,
+      "sentiment": null,
+      "keywords": null
+    },
+    {
+      "id": "5b25b6edbee2d2ef",
+      "title": "[청년발언대] 폭염·홍수 넘어 건강·일자리까지 흔드는 '온난화'…한국 과제는 \"감축과 적응\" - 청년일보",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1maXN0M2RvNl9SU29RSElOWmFyYjV4X2s0ZWJ5bndYR0dCb3IyM21Bel9NZGNTUjA4NTJqTFg1b3l2T3A5Nmd2aDZLQWFGY0tCZmpraEN6QlI3RE1sWWx3TXJaTmlJRThxbmc?oc=5",
+      "summary": null,
+      "source": "google_climate_ko",
+      "language": "ko",
+      "published_at": "2026-12-26T00:00:00",
+      "collected_at": "2026-12-26T02:49:53.800109",
+      "keywords_matched": [
+        "폭염",
+        "홍수"
+      ],
+      "translation": null,
+      "sentiment": null,
+      "keywords": null
+    },
+    {
+      "id": "da522221b9569bed",
+      "title": "연천군 탄소중립지원센터, ‘따숨이와 함께하는 탄소중립 마을 온기나눔 프로젝트’ 개최 > 뉴스 - 더코리아",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5iNy15VllHaUZ1ZThZdnQ0SF9JODRvMVFyQlhMaUtIZTJZYTc3Tk5NdkdSbkZOZ2ZYNHkxSzgxZ09XSWFXR3lHUmc1NA?oc=5",
+      "summary": null,
+      "source": "google_carbon_ko",
+      "language": "ko",
+      "published_at": "2026-12-25T12:02:16",
+      "collected_at": "2026-12-26T02:49:53.704875",
+      "keywords_matched": [
+        "탄소중립"
+      ],
+      "translation": null,
+      "sentiment": null,
+      "keywords": null
+    },
+    {
+      "id": "c0d91f3886fead7e",
+      "title": "의성군, 탄소중립 실천 평가 최우수…온실가스 감축 목표 초과 - 뉴스1",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sV09Yc1Y4cEJ5QlBMMGVSUnZDUURoTlJOTDhLMFAtOXV0S0l5ejFTV09KcWh5bHFjcnROd05NRTI0M2ZnaFg1Nzg4YUkyTkx4azhfbHBoTDdUQTdSLUNF?oc=5",
+      "summary": null,
+      "source": "google_carbon_ko",
+      "language": "ko",
+      "published_at": "2026-12-26T02:00:00",
+      "collected_at": "2026-12-26T02:49:53.704907",
+      "keywords_matched": [
+        "탄소중립",
+        "온실가스"
+      ],
+      "translation": null,
+      "sentiment": null,
+      "keywords": null
+    },
+    {
+      "id": "e42783c75b2d7f3c",
+      "title": "‘청정연료’ 지위 잃은 LNG…친환경 전력·열 생산 요구 커질까 ‘촉각’ - 기후에너지데이터뱅크",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50VWU2b1dmRzhDcFJZNDVWZHg3cXN1U1NZWTJHQVh1YVVUdlBGYzJJWVhRQTdqb2xCRTktanFmeGRocDZYS0x1eUR4Y3dKdjdaVlRmWERjOFRoS2ZPS2c?oc=5",
+      "summary": null,
+      "source": "google_carbon_ko",
+      "language": "ko",
+      "published_at": "2026-12-26T00:10:03",
+      "collected_at": "2026-12-26T02:49:53.704932",
+      "keywords_matched": [
+        "친환경"
+      ],
+      "translation": null,
+      "sentiment": null,
+      "keywords": null
+    },
+    {
+      "id": "328ec0a3719b51ab",
+      "title": "무의도, 분산에너지 특화지역 지정…200가구에 재생에너지 직접 공급 추진 - 영종뉴스",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5URjQybTJSbThJSllDZm44cHQ3cTRaamtfUi1HMTNYTlJ0UjRXUFJrSFNfaThYeU9pN0kxN0FjWXJoTXpTVl9NdWlVZEN5eUpaNGVKcjRlNnl5VEhhbWpoa0VuWFQtaGY3aUFwZA?oc=5",
+      "summary": null,
+      "source": "google_energy_ko",
+      "language": "ko",
+      "published_at": "2026-12-26T00:56:22",
+      "collected_at": "2026-12-26T02:49:53.740161",
+      "keywords_matched": [
+        "재생에너지"
+      ],
+      "translation": null,
+      "sentiment": null,
+      "keywords": null
+    },
+    {
+      "id": "2d83a2bfa15ad9fa",
+      "title": "천안시의회, 재생에너지 활성화 모색…주민 참여·발전수익 공유 논의 > 뉴스 - 천안신문",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5BYzJqY1hsUTlBZ1hYQXRqal9nYkR3Y3ZqcDN2MWRQM3EtQmVNejZuWTBuZnFwRG44QURlWW9PT3lMSzQ?oc=5",
+      "summary": null,
+      "source": "google_energy_ko",
+      "language": "ko",
+      "published_at": "2026-12-26T00:08:08",
+      "collected_at": "2026-12-26T02:49:53.740190",
+      "keywords_matched": [
+        "재생에너지"
+      ],
+      "translation": null,
+      "sentiment": null,
+      "keywords": null
+    },
+    {
+      "id": "c93366135875c5ef",
+      "title": "한솔테크닉스·OCI 나란히 강세…신재생에너지주, 대명에너지 1%대 후반 하락 - CBC뉴스",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKS3h4b1NNSUItNlNLR21VbGJNMHZLZE9BTVdjNGVlRndUc2hEdWtvbjBrSnVYc1FTaG1idU90cGdfZkxhTjBBZDM5WFBkOVNHUnRMNkJsSVFsSHQ5WW9qU3FDbnlIQ3dl?oc=5",
+      "summary": null,
+      "source": "google_energy_ko",
+      "language": "ko",
+      "published_at": "2026-12-25T22:35:00",
+      "collected_at": "2026-12-26T02:49:53.740295",
+      "keywords_matched": [
+        "재생에너지"
+      ],
+      "translation": null,
+      "sentiment": null,
+      "keywords": null
+    },
+    {
+      "id": "ff1ccc45a463c6b3",
+      "title": "천안시의회 박종갑·김세환 의원, ‘천안시 재생에너지 활성화 토론회’ 공동 주관 - m.ctnews.kr",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1PRm1LQld0a195WmhKNks3WHcwUGk5QXNUNW1iekNCS0p4dko0Z3Z2eXhuZEozelpfY1V5ZTBGVVNNM044REo3b25qX3FURzJO?oc=5",
+      "summary": null,
+      "source": "google_energy_ko",
+      "language": "ko",
+      "published_at": "2026-12-26T01:00:48",
+      "collected_at": "2026-12-26T02:49:53.740540",
+      "keywords_matched": [
+        "재생에너지"
+      ],
+      "translation": null,
+      "sentiment": null,
+      "keywords": null
+    },
+    {
+      "id": "e9409fc2d35e0c98",
+      "title": "This Ancient Seaweed Survived 500 Million Years. Climate Change May Be Its Greatest Test - SciTechDaily",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc0Y1LV9CMkNNemNHeDdvVi1nM0pCa1YteW1MZThKc0RBOGc1RGY3UUt4Y2ZOS3g4eDYtZkNUYjljUlFWMlF5NjFRWDYyNEIzZDdpeWZCR3lpZzJMd3J5TXFJM0RpZGZIX2FGeFF5QUs4ekFVUHZ2bGQ2S1k0OUJYelk1TENpNzM1bkVmN2hLUlBodHd5WjlLMW9lTzdITWU5eUpkR0JQQzFNUlVoUm0yeDhoSQ?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-26T01:42:45",
+      "collected_at": "2026-12-26T02:49:55.061572",
+      "keywords_matched": [
+        "climate change"
+      ],
+      "translation": null,
+      "sentiment": null,
+      "keywords": null
+    },
+    {
+      "id": "c69d83246149d254",
+      "title": "Dear Editor: ‘How climate change is affecting our state’ - TheMountainMail.com",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUDVIVnNPVmpTT3gyNU0weVJvME1EckZBWm0tbHFidmpZRlZvdW81Yk1GZGd1NWRiVldjTFB0aFN5R0Y5aWI3SHd1eVNndGg5WmRFQk1XVTl0QlN6eWVORkxVVjNnczRnZXRGRWRiS0dwWnRrRHE5VjhFRnRCTXBOZEREUzNFVDNmSjJ6ZlgwdElIUTlSNjBwM2dLRFV6QlRpSG9fSlRfUkVHeG1QOG13Z1VLbUNTcmh4Z18wcldFVVlPSVhtLTJkc3l4UDVRbXNkUDUxeTRVcFMwZFU?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-25T19:43:00",
+      "collected_at": "2026-12-26T02:49:55.061885",
+      "keywords_matched": [
+        "climate change"
+      ],
+      "translation": null,
+      "sentiment": null,
+      "keywords": null
+    },
+    {
+      "id": "407b1f8d03d97c87",
+      "title": "More Clean Energy, More EVs: Newsom’s Climate Legacy in Numbers - GV Wire",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTllySTIxM2dvTmx2cmxFd3VuYVNpLVhwTDdVRUcydlVwSmF6N2xvWW01RldoVm14bUV1UmdyUUt3R083bHFqaVhXRkFrR3ZqajdHTTJLYjRXT09fRGZRR294MGJ6MG5GTlFHemJEbzA2VXBwdk9Sbzh2Y2xoYTNPdE9tZFFQY1RZWmZZdUlUS05DRTVVZlE?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-25T16:02:22",
+      "collected_at": "2026-12-26T02:49:55.062145",
+      "keywords_matched": [
+        "clean energy"
+      ],
       "translation": null,
       "sentiment": null,
       "keywords": null
