@@ -1,11 +1,11 @@
 {
   "date": "2026-12-27",
   "metadata": {
-    "collected_at": "2026-12-26T15:17:56.031245",
-    "total_articles": 30,
+    "collected_at": "2026-12-27T02:39:27.803846",
+    "total_articles": 41,
     "sources": {
-      "korean": 16,
-      "international": 14
+      "korean": 23,
+      "international": 18
     },
     "sentiment_distribution": {
       "positive": 0,
@@ -483,6 +483,186 @@
       "published_at": "2026-12-26T06:00:15",
       "collected_at": "2026-12-26T14:38:02.696510",
       "keywords_matched": [],
+      "translation": null,
+      "sentiment": null,
+      "keywords": null
+    },
+    {
+      "id": "11e5afc7f5d793f4",
+      "title": "최악의 기후위기, COP31 합의 실패…지구온난화 골든타임 지나간다 - 머니투데이",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEWHptUFFLMmh5TnB1UEl6VC02X0dxWGhCTlNuUV9iZGNyd2F4VW9pdGtzOGtIVGpvUGdCQ3BsWExoQ1Vjb2NFbVM2TUlxa19CZTVkckt4QVFiV1MzR3BTcE9IZENESlIx0gFuQVVfeXFMT0ZTUHcyYWNrOFRZd1RYbUowaGxLakZUV0lNZ1Y2T29RTUxVelhNaFdGSmI4RjhZZWhXR2lqOEM4N3FKV1VuZGRtb2RKRklsZXZEemFJWVlnMHBiSDhmc3dPQ3FOSnhOYUJQTkVwM3c?oc=5",
+      "summary": null,
+      "source": "google_climate_ko",
+      "language": "ko",
+      "published_at": "2026-12-26T21:30:00",
+      "collected_at": "2026-12-27T02:21:48.297607",
+      "keywords_matched": [
+        "기후위기",
+        "지구온난화"
+      ],
+      "translation": null,
+      "sentiment": null,
+      "keywords": null
+    },
+    {
+      "id": "f84d661ef7686640",
+      "title": "하얗게 비명 지르는 바다… 엘니뇨와 기후위기에 무너지는 산호초 [기후 신호등] - 기후에너지데이터뱅크",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FdHQ2aU80cnZzbVNhWUIzajFfQVhZV05kRUJkYl9jMm9mS2h0eUZ6Y2I0SFNrcXVUdnNtNkhPOGJ2UXdHY213U3d5MUE0T1NoWU9TbjJHU0ZPTHlyNGc?oc=5",
+      "summary": null,
+      "source": "google_climate_ko",
+      "language": "ko",
+      "published_at": "2026-12-27T01:10:02",
+      "collected_at": "2026-12-27T02:21:48.297646",
+      "keywords_matched": [
+        "기후위기"
+      ],
+      "translation": null,
+      "sentiment": null,
+      "keywords": null
+    },
+    {
+      "id": "466ef92f84337aff",
+      "title": "폭염·가뭄에 이상고온까지…\"위기대응 대전환 필요\" - 연합뉴스TV",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55YnZqTjlWQ3Z3aEo3QlNZTkJ3NEVLZDZPQ1NxSkdmWUdfaXlmN255aUFTb1BZdndjbFdlZnNJQmU0d0JFb05JZTd5UnZYbjUwdWlwSHhfZGpqUXlzcXpuY2M4TmlkTWs?oc=5",
+      "summary": null,
+      "source": "google_climate_ko",
+      "language": "ko",
+      "published_at": "2026-12-27T00:52:00",
+      "collected_at": "2026-12-27T02:21:48.297727",
+      "keywords_matched": [
+        "폭염",
+        "가뭄"
+      ],
+      "translation": null,
+      "sentiment": null,
+      "keywords": null
+    },
+    {
+      "id": "b6f968367e5eafcd",
+      "title": "냉해·가뭄·호우·장마…연중 이상기후로 경남 농업재해 일상화 - 매일경제 마켓",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAydVFwdFYxOE5SSnFpbTg1M2QwSmtYcnJRVm4wNmNGR2xIWFBacFdoQ3BEaGR4Q1ZUT25DNXhXQVgwZmstWWZkWFhQQVpiWnVJZXc?oc=5",
+      "summary": null,
+      "source": "google_climate_ko",
+      "language": "ko",
+      "published_at": "2026-12-27T00:05:01",
+      "collected_at": "2026-12-27T02:21:48.297849",
+      "keywords_matched": [
+        "가뭄",
+        "이상기후"
+      ],
+      "translation": null,
+      "sentiment": null,
+      "keywords": null
+    },
+    {
+      "id": "862ab3db6ba43231",
+      "title": "상주시, 경상북도 탄소중립 실천 최우수상 수상 - 경북신문",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MUEhZbkhwMHZwb21WYjRWSWxHRFJkVkprb0dfd0dZZFlqTU8yVmNUZWdqcFptUmx2b0o0ZElmU0tjdkVWNVNJTXpSRlJqVzhwSHlWckl3cVk?oc=5",
+      "summary": null,
+      "source": "google_carbon_ko",
+      "language": "ko",
+      "published_at": "2026-12-27T01:54:31",
+      "collected_at": "2026-12-27T02:21:48.359237",
+      "keywords_matched": [
+        "탄소중립"
+      ],
+      "translation": null,
+      "sentiment": null,
+      "keywords": null
+    },
+    {
+      "id": "b8c3aed4f3ec9af2",
+      "title": "전북 소멸을 막기 위해 필요한 송전선과 재생에너지 문제 해결 - 전북도민일보",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91OGZTc2phUzVHQldaUUQ0OW94eUVWejdHVWVlUkh3aFlkcjRDZmFqWVVLcTJ5dEVPQ1BBdVFBb2VxeWZSTWRyRmFZSWFveUYxdUtiX0dGR05FM2gtUl9oeDJCc2FnVmkxcm80?oc=5",
+      "summary": null,
+      "source": "google_energy_ko",
+      "language": "ko",
+      "published_at": "2026-12-27T01:00:00",
+      "collected_at": "2026-12-27T02:21:48.202463",
+      "keywords_matched": [
+        "재생에너지"
+      ],
+      "translation": null,
+      "sentiment": null,
+      "keywords": null
+    },
+    {
+      "id": "657fb28d7030a179",
+      "title": "밀양시, 재생에너지 융복합지원사업 9년 연속 선정 - 신아일보",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sblVILXhXa3Zwc2FzVVRQbUMwUkktOFloc2lhNlBLa0w1elNxTks5ZnVweGpIVXJtOGxJMmROSFFnWEZ0cVFDdE56UFUyLUhHOUVxUkYxbEZveVQ2cl9wZFY0VWJscGhNaFNNakVYRFo?oc=5",
+      "summary": null,
+      "source": "google_energy_ko",
+      "language": "ko",
+      "published_at": "2026-12-26T23:26:22",
+      "collected_at": "2026-12-27T02:21:48.202489",
+      "keywords_matched": [
+        "재생에너지"
+      ],
+      "translation": null,
+      "sentiment": null,
+      "keywords": null
+    },
+    {
+      "id": "e9d0a8c29328eb94",
+      "title": "Climate-Resistant Crops Like Quinoa and Chickpeas Could Help as Climate Change Threatens Major Crops - Discover Magazine",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQM1o0STgtTzJxUGo1VDE4Mm45Z1VTMFo1cVN4eUViaWtqdmpLakZGVWxsLUprNk1tS05GVExnZnNya2xEcWYxZnZTeHRmQm9GRm5GY1NaV013UFNfUVRwQnl2RDRTdnQ4TFl4NkpucEUwZGJOUnRRbnNOeHpoSUFyOXoxN1IyUW9YNDRxMmJEdFN2NmRRTDFrQ2hVWlVGU0dzWEVVSWE5R0VYclJJQTV3d29Sdm53MUhPS0lnYkVpVVBjbWN2T0c3aWR2RmFBS1gyMV83Rzdn?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-26T15:05:46",
+      "collected_at": "2026-12-27T02:21:49.725756",
+      "keywords_matched": [
+        "climate change"
+      ],
+      "translation": null,
+      "sentiment": null,
+      "keywords": null
+    },
+    {
+      "id": "27ebeec604685084",
+      "title": "Less snow, more ice: How climate change is transforming Czech winters - Expats.cz",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNTlHOUo2Z0RkT1lwRU5YSXdNYnc1dEVRSjNqcGQzU05hLXByYVk0RzJnUmdpcS1hMmRVQjgwQkk0amtTOWpIcU50ZUJfOVpxdVpsT2ZJSVpKLU1PTmJwZ3dHT09zSi1qVHpSM2pQeDAyc1JhYnhmMVl0NWJ2U2x0TEVDUjEzaUxZUk5OTEthVGQ1SXlhanBnM25jdGFUb1J3TU1BcFE2QXBRY1Jo?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-26T18:00:00",
+      "collected_at": "2026-12-27T02:21:49.726062",
+      "keywords_matched": [
+        "climate change"
+      ],
+      "translation": null,
+      "sentiment": null,
+      "keywords": null
+    },
+    {
+      "id": "63f589dd9b3e145c",
+      "title": "Extreme Weather And Climate Change: 2026's Environmental Wake-Up Calls - News18",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ1o4c05HdlJtNTIwdEtNaG1qMGduVkN6TU1BZS13Zk5pNEVoekVuNzlxeFRsSHpEUHlQZFF3SkpCeVdTbXU4SzAtaGszM2VjVnZKaGhXOXdtVFV6MUlDdnFJWEhST1FjVEUzLVhRVktTd0dNOHZ5ZzIwLUR1d2JZYjIwM2RpUUwwMm5LbTFRRlpJMVk0cjZVS3BCbllXY2NEOU5TUnZ5ZkxIM1hST2hSd3Yyb2NqaEZodlHSAb8BQVVfeXFMTW1mTElRMXNRQ0ctc3FtbDlEZEFTX1YyTDdFbTdUbjlyUGZQb0U3bW5MT0RRdUE3TVNGTjdDS1kxa3I4b0Ria2JPNk80dXhIcGlBN056eW1xbW9zQWtJNUJZNXNOYUg0dEt4NkR3NXlwX2NZdTUtWjRaUkdubS1GZnYwNjVNTzVHa2tJUTVIMDVPOERydjBRVVBtNEpGMDJaUXJ5RlZ6bG13UDFBdWNlTGc0NlhxZDRYa0Z4TldBVG8?oc=5",
+      "summary": null,
+      "source": "google_climate_en",
+      "language": "en",
+      "published_at": "2026-12-27T01:53:11",
+      "collected_at": "2026-12-27T02:21:49.726755",
+      "keywords_matched": [
+        "climate change",
+        "extreme weather"
+      ],
+      "translation": null,
+      "sentiment": null,
+      "keywords": null
+    },
+    {
+      "id": "8be750692d09afa8",
+      "title": "Chilean court orders extension of shutdown at Anglo American's copper mine - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUTI1SXNLX1cya2lMVWJBSHdPX08tMlRwakZnLXVIcXdsWGFyb243bkZ0Q1dfV3lLUUNFWXNadEdOZlZPaGVNWlVPRGFGY2RsTk5uczNtbFoxeWE5M1dMNWNxU19IM2tNcVFGOWlkcnN2dENZSFhLUFFOaEo0eURNZkJxMnd3ODF4QkxBWDVfcmpha1ZEeVVrWEN1WllwUldhSTE3Z1Bjb0UtbV8tQ0t6RktxdWtUeTJQQ28yVA?oc=5",
+      "summary": null,
+      "source": "reuters_env",
+      "language": "en",
+      "published_at": "2026-12-27T00:39:37",
+      "collected_at": "2026-12-27T02:21:49.879737",
+      "keywords_matched": [
+        "COP"
+      ],
       "translation": null,
       "sentiment": null,
       "keywords": null
